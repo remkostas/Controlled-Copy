@@ -419,6 +419,41 @@ class Repo:
             )
         return [row["file_path"]] if row["file_path"] else []
 
+    def set_source_metadata(
+        self,
+        notebook: OwnedNotebook,
+        source_id: str,
+        metadata: dict[str, Any] | None,
+        origin: str,
+        warnings: list[str],
+        outdates: tuple[str, str],
+    ) -> int:
+        """Replace a source's metadata. `outdates` (Studio template, note) marks that template's
+        stored outputs in this notebook as outdated. Returns how many were marked."""
+        with transaction(self.conn):
+            self.conn.execute(
+                "UPDATE source SET metadata_json = ?, metadata_origin = ?, warnings_json = ? "
+                "WHERE id = ? AND notebook_id = ?",
+                (
+                    json.dumps(metadata) if metadata is not None else None,
+                    origin,
+                    json.dumps(warnings),
+                    source_id,
+                    _owned(notebook),
+                ),
+            )
+            return self.mark_outdated(notebook, *outdates)
+
+    def mark_outdated(
+        self, notebook: OwnedNotebook, template: str, note: str, output_id: str | None = None
+    ) -> int:
+        """Put a note on stored outputs of one template: all in the notebook, or only `output_id`."""
+        return self.conn.execute(
+            "UPDATE studio_output SET output_json = json_set(output_json, '$.outdated', ?) "
+            "WHERE notebook_id = ? AND template = ? AND status = 'ok' AND id = COALESCE(?, id)",
+            (note, _owned(notebook), template, output_id),
+        ).rowcount
+
     def _tombstone_dependents(self, notebook_id: str, source_id: str) -> None:
         depends = "EXISTS (SELECT 1 FROM json_each(lineage_json) WHERE value = ?)"
         # Whole turns: the answer, its search query, and the question (which may be a

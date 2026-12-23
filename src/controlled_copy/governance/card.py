@@ -35,6 +35,11 @@ from controlled_copy.studio.actions import StoredOutput, StudioError
 from controlled_copy.studio.engine import StudioTemplate, load_template, run_template
 
 TEMPLATE_ID = "resolution-card"
+# Names no source: a card that outlives a deleted source must not keep its title.
+OUTDATED_NOTE = (
+    "The document control of a source in this notebook changed after this card was built. "
+    "Build the card again before you rely on it."
+)
 MAX_WARNINGS = 3
 MAX_REFERENCED = 2
 # For a code that no document lists: what is asked of the documents that define its family, and how
@@ -245,7 +250,7 @@ def run_card(services: Services, notebook: OwnedNotebook, card: CardInput, rows:
         excl_relevant = excl is not None and excl.above_floor(floor)
         warnings = _warnings(excl, split, found, floor) if excl else []
         if not auth_relevant and not excl_relevant and not found:
-            return _store(services, notebook, card, rows, _refusal(card, split, rows), [], [])
+            return _store(services, notebook, card, rows, all_rows, _refusal(card, split, rows), [], [])
         context_sources: list[str] = [w["source_id"] for w in warnings]
         if auth_relevant:
             assert auth is not None
@@ -330,7 +335,7 @@ def run_card(services: Services, notebook: OwnedNotebook, card: CardInput, rows:
         warnings=len(warnings),
         removed=int(output.get("removed", 0)),
     )
-    return _store(services, notebook, card, rows, output, citations, context_sources)
+    return _store(services, notebook, card, rows, all_rows, output, citations, context_sources)
 
 
 def _names_role(item: dict[str, Any], quotes: dict[int, str]) -> bool:
@@ -423,6 +428,7 @@ def _store(
     notebook: OwnedNotebook,
     card: CardInput,
     rows: list[Any],
+    all_rows: list[Any],
     output: dict[str, Any],
     citations: list[dict[str, Any]],
     context_sources: list[str],
@@ -432,4 +438,11 @@ def _store(
     stored = services.repo.add_output(notebook, TEMPLATE_ID, card.situation.strip(), output, lineage, "ok")
     if stored.status == TOMBSTONE:
         return StoredOutput(stored.id, {"kind": "tombstone"})  # a source was deleted meanwhile
+    # Document control edited while the card was built: the edit marked only the cards stored
+    # before it. This check runs after the write, so one of the two always marks this card.
+    before = {row["id"]: row["metadata_json"] for row in all_rows}
+    now = services.repo.list_sources(notebook)
+    if any(row["metadata_json"] != before.get(row["id"], row["metadata_json"]) for row in now):
+        services.repo.mark_outdated(notebook, TEMPLATE_ID, OUTDATED_NOTE, stored.id)
+        output["outdated"] = OUTDATED_NOTE
     return StoredOutput(stored.id, output)

@@ -223,6 +223,7 @@ def output_view(
         "meta_label": " · ".join(
             part
             for part in (
+                "Outdated" if output.get("outdated") else None,
                 _plural(sources, "source"),
                 model_label(output.get("model"), bool(output.get("fallback"))),
                 created,

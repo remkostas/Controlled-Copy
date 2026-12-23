@@ -1,0 +1,13 @@
+{% from "governance/doc_fields.html" import doc_fields %}
+<article class="viewer" data-viewer aria-labelledby="viewer-title">
+  <div class="viewer__bar">
+    <button type="button" class="btn btn--sm" data-close-viewer>{{ icon('chevron-left') }} Sources</button>
+    <h3 class="viewer__title" id="viewer-title" title="{{ title }}">Document control: {{ title }}</h3>
+  </div>
+  <form class="doc-control__fields" id="edit-doc-control" hx-post="/sources/{{ source_id }}/document-control" hx-disabled-elt="find button">
+    <p class="muted doc-control__note">Saved as "asserted by uploader". Leave every field empty to remove the document control. Resolution Cards already built in this notebook are marked as outdated.</p>
+    {{ doc_fields('edit', metadata) }}
+    <div id="edit-doc-status" aria-live="polite"></div>
+    <button class="btn btn--primary" type="submit">Save</button>
+  </form>
+</article>

@@ -527,6 +527,13 @@ select {
   font-size: var(--fs-xs);
   color: var(--text-muted);
 }
+.source__edit {
+  justify-self: start;
+  margin-left: calc(-1 * var(--sp-3));
+}
+.output__outdated {
+  margin-top: var(--sp-3);
+}
 .doc-control__fields {
   display: grid;
   gap: var(--sp-2);
@@ -979,6 +986,7 @@ details.paste > summary.btn {
 /* Source viewer (replaces the source list, NotebookLM style) */
 .viewer {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: var(--sp-3);
 }
 .viewer__bar {

@@ -1,0 +1,5 @@
+{# Curated documents stand for the document-control system's own records, so visitors cannot edit them. #}
+{% if s.origin_short != 'curated' %}
+<button type="button" class="btn btn--ghost btn--sm source__edit" hx-get="/sources/{{ s.id }}/document-control" hx-target="#viewer-slot" hx-swap="innerHTML"
+  aria-label="{{ 'Edit' if s.meta else 'Add' }} document control of {{ s.title }}">{{ 'Edit' if s.meta else 'Add' }} document control</button>
+{% endif %}
