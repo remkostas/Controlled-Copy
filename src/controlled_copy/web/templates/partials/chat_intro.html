@@ -1,5 +1,17 @@
 <section class="chat-intro" id="chat-intro"{% if oob is defined and oob %} hx-swap-oob="true"{% endif %}>
-  <h1>{{ nb.title }}</h1>
+  <div class="chat-intro__head">
+    <h1>{{ nb.title }}</h1>
+    {% if nb.kind == 'personal' %}
+    <button type="button" class="btn btn--ghost btn--sm" data-toggle="rename-notebook" aria-controls="rename-notebook" aria-expanded="false">Rename</button>
+    {% endif %}
+  </div>
+  {% if nb.kind == 'personal' %}
+  <form id="rename-notebook" class="chat-intro__rename" hidden hx-post="/notebooks/{{ nb.id }}/title" hx-disabled-elt="find button">
+    <label class="visually-hidden" for="rename-title">New name</label>
+    <input class="input" id="rename-title" name="title" maxlength="{{ limits.notebook_title_chars }}" value="{{ nb.title }}" autocomplete="off" required>
+    <button class="btn" type="submit">Save</button>
+  </form>
+  {% endif %}
   {% if sources %}
   <p>{{ sources|length }} source{{ '' if sources|length == 1 else 's' }}. Ask a question; every statement in the answer links to the passage it came from.</p>
   <button type="button" class="btn btn--sm chat-intro__summary" data-chat-summary hx-post="/notebooks/{{ nb.id }}/studio/summary" hx-include="#source-list-wrap"
