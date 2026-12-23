@@ -109,11 +109,10 @@
       </div>
       <div id="studio-status" aria-live="polite"></div>
       <section class="studio-outputs" aria-labelledby="outputs-title">
-        <h3 class="studio-outputs__title" id="outputs-title">Outputs</h3>
+        <h3 class="studio-outputs__title" id="outputs-title" tabindex="-1">Outputs</h3>
         <div id="studio-outputs" class="studio-outputs">
-          {% for o in outputs %}{% include "partials/output.html" %}{% else %}
-          <p class="empty" id="outputs-empty"><strong>Nothing generated yet</strong><span>Studio outputs use the selected sources and cite every statement.</span></p>
-          {% endfor %}
+          {% for o in outputs %}{% include "partials/output.html" %}{% endfor %}
+          <p class="empty" id="outputs-empty"{% if outputs %} hidden{% endif %}><strong>Nothing generated yet</strong><span>Studio outputs use the selected sources and cite every statement.</span></p>
         </div>
       </section>
     </div>

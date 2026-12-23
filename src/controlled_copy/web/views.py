@@ -177,6 +177,7 @@ def output_view(
         "removed": 0,
         "sections": [],
         "partial": None,
+        "url": f"/notebooks/{row['notebook_id']}/outputs/{row['id']}",
         "md_url": f"/notebooks/{row['notebook_id']}/outputs/{row['id']}.md",
         "print_url": f"/notebooks/{row['notebook_id']}/outputs/{row['id']}/print",
     }

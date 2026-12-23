@@ -338,7 +338,7 @@
     if (target.id === "studio-outputs") {
       const made = event.detail.xhr && event.detail.xhr.status < 300;
       const empty = $("#outputs-empty");
-      if (empty) empty.remove();
+      if (empty) empty.hidden = true;
       // Asked for from the chat: on the phone layout, show the Studio tab where it landed.
       const asker = event.detail.requestConfig && event.detail.requestConfig.elt;
       if (asker && asker.matches("[data-chat-summary]")) showTab("studio");
@@ -380,7 +380,8 @@
       .join(" · ");
     const copy = body.cloneNode(true);
     $$("[id]", copy).forEach((el) => el.removeAttribute("id"));
-    $$("[data-read-output]", copy).forEach((el) => el.remove());
+    // Open and Delete act on the output in the Studio list, so the copy does not repeat them.
+    $$("[data-read-output], [data-delete-output]", copy).forEach((el) => el.remove());
     $(".reader__body", reader).replaceChildren(copy);
     if (window.htmx) window.htmx.process(copy);
     // What it covers cannot be reached by keyboard or screen reader while it is open, and focus
@@ -421,6 +422,19 @@
     const target = [readerOpener, summary, question].find(usable);
     if (target) target.focus();
   }
+
+  // An output was deleted: close it if it was being read, show the empty state after the last one,
+  // and keep the keyboard focus in the list, because the button that had it is gone.
+  document.addEventListener("htmx:afterRequest", (event) => {
+    // The button left the page with its output, so detail.elt names a parent instead.
+    const elt = event.detail.requestConfig && event.detail.requestConfig.elt;
+    if (!event.detail.successful || !elt || !elt.matches("[data-delete-output]")) return;
+    const item = elt.closest(".output-item");
+    if (item && readerReturn && item.contains(readerReturn)) closeReader();
+    const left = $$("#studio-outputs .output-item").filter((other) => other !== item);
+    $("#outputs-empty").hidden = left.length > 0;
+    $("#outputs-title").focus();
+  });
 
   document.addEventListener("click", (event) => {
     const open = event.target.closest("[data-read-output]");
