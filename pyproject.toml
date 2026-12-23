@@ -12,7 +12,9 @@ dependencies = [
     "python-multipart>=0.0.20",
     "pydantic>=2.11",
     "pydantic-settings>=2.10",
-    "httpx>=0.28",
+    "openai>=3.76",
+    "httpx2>=2.18",
+    "tenacity>=9.2",
     "pypdf>=6.0",
     "pyyaml>=6.0.2",
     "numpy>=2.3",
@@ -45,7 +47,6 @@ controlled_copy = [
 [tool.pytest.ini_options]
 testpaths = ["tests"]
 addopts = "-ra --strict-markers -p no:cacheprovider"
-filterwarnings = ["ignore:Using `httpx` with `starlette.testclient` is deprecated:DeprecationWarning"]
 markers = [
     "unit: pure functions, no I/O beyond memory",
     "integration: several components with a temporary database and the fake model",

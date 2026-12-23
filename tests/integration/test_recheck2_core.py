@@ -5,7 +5,7 @@ from __future__ import annotations
 
 import json
 
-import httpx
+import httpx2
 import pytest
 from pydantic import BaseModel
 
@@ -26,15 +26,15 @@ TEXT = "Wet cartons go to quarantine area Q-01 at once."
 def _openrouter(handler) -> OpenRouterProvider:
     provider = OpenRouterProvider("not-a-real-key", "https://example.invalid/api/v1", 5.0, {"prompt": 3})
     provider.max_price_embedding = 0.1
-    provider._client = httpx.Client(
-        transport=httpx.MockTransport(handler), base_url="https://example.invalid/api/v1"
+    provider._client = provider._client.with_options(
+        http_client=httpx2.Client(transport=httpx2.MockTransport(handler))
     )
     return provider
 
 
-def _embedding(cost) -> httpx.Response:
+def _embedding(cost) -> httpx2.Response:
     body = {"data": [{"index": 0, "embedding": [0.1, 0.2]}], "usage": {"prompt_tokens": 12, "cost": cost}}
-    return httpx.Response(200, json=body)
+    return httpx2.Response(200, json=body)
 
 
 def _one_request(settings, text: str = TEXT) -> float:
@@ -51,10 +51,10 @@ def test_rck2_02_a_success_after_lost_replies_keeps_the_earlier_requests(service
     answers: the batch is booked at the reported cost plus the worst case of the two others."""
     sent = []
 
-    def handler(request: httpx.Request) -> httpx.Response:
+    def handler(request: httpx2.Request) -> httpx2.Response:
         sent.append(1)
         if len(sent) < 3:
-            raise httpx.ReadTimeout("the reply was lost", request=request)
+            raise httpx2.ReadTimeout("the reply was lost", request=request)
         return _embedding(0.00005)
 
     services.provider = _openrouter(handler)
@@ -71,7 +71,7 @@ def test_rck2_02_a_first_time_success_is_booked_at_its_reported_cost(services, n
 
 
 def test_rck2_02_retries_that_all_fail_keep_the_whole_reservation(services, no_backoff):
-    services.provider = _openrouter(lambda request: httpx.Response(503, json={}))
+    services.provider = _openrouter(lambda request: httpx2.Response(503, json={}))
     with pytest.raises(ProviderError):
         pipeline.embed_texts(services, [TEXT])
     expected = EMBED_ATTEMPTS * _one_request(services.settings)
@@ -130,13 +130,13 @@ def test_rck2_06_an_impossible_reported_cost_is_ignored(cost):
     """Only a non-negative number counts as a reported cost; anything else leaves the call's
     reservation in place (a negative cost would lower the day's total)."""
 
-    def chat(request: httpx.Request) -> httpx.Response:
+    def chat(request: httpx2.Request) -> httpx2.Response:
         body = {"choices": [{"message": {"content": '{"ok": true}'}}], "usage": {"cost": cost}}
-        return httpx.Response(200, content=json.dumps(body))
+        return httpx2.Response(200, content=json.dumps(body))
 
     assert _openrouter(chat).chat_json([], schema={}, schema_name="x", model="m", timeout=5).cost_usd is None
     embedded = _openrouter(
-        lambda request: httpx.Response(
+        lambda request: httpx2.Response(
             200, content=json.dumps({"data": [{"index": 0, "embedding": [0.1]}], "usage": {"cost": cost}})
         )
     ).embed(["one"], model="baai/bge-m3")

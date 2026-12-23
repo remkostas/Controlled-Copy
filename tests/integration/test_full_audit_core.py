@@ -115,7 +115,7 @@ def test_sec_01_a_reservation_covers_the_most_a_call_can_cost(settings):
     messages = [{"role": "user", "content": "Ä" * 5000}]  # two bytes per character
     request = build_chat_request(messages, {"type": "object"}, "answer", "m", {"prompt": 3, "completion": 15})
     assert request["max_tokens"] == MAX_COMPLETION_TOKENS
-    assert request["provider"]["max_price"] == {"prompt": 3, "completion": 15}
+    assert request["extra_body"]["provider"]["max_price"] == {"prompt": 3, "completion": 15}
     reserve = worst_case_usd(10_000, 3.0, MAX_COMPLETION_TOKENS, 15.0)
     most = (10_000 * 3.0 + MAX_COMPLETION_TOKENS * 15.0) / 1_000_000
     assert reserve >= most
@@ -134,15 +134,15 @@ def test_sec_01_a_cost_above_the_reservation_is_recorded_in_full(settings, servi
 def test_sec_01_embedding_requests_carry_a_price_cap_and_report_their_cost(settings):
     import json
 
-    import httpx
+    import httpx2
 
     seen = {}
 
-    def handler(request: httpx.Request) -> httpx.Response:
+    def handler(request: httpx2.Request) -> httpx2.Response:
         seen.update(json.loads(request.content))
         usage = {"prompt_tokens": 3, "cost": 0.00002}
         body = {"data": [{"index": 0, "embedding": [0.1, 0.2]}], "usage": usage}
-        return httpx.Response(200, json=body)
+        return httpx2.Response(200, json=body)
 
     provider = _openrouter_with(handler)
     provider.max_price_embedding = 0.1
@@ -153,13 +153,13 @@ def test_sec_01_embedding_requests_carry_a_price_cap_and_report_their_cost(setti
 
 
 def _openrouter_with(handler):
-    import httpx
+    import httpx2
 
     from controlled_copy.providers.openrouter import OpenRouterProvider
 
     provider = OpenRouterProvider("not-a-real-key", "https://example.invalid/api/v1", 5.0)
-    provider._client = httpx.Client(
-        transport=httpx.MockTransport(handler), base_url="https://example.invalid/api/v1"
+    provider._client = provider._client.with_options(
+        http_client=httpx2.Client(transport=httpx2.MockTransport(handler))
     )
     return provider
 
@@ -167,7 +167,7 @@ def _openrouter_with(handler):
 def test_model_01_a_null_message_is_bad_output_with_its_cost_and_the_fallback_answers(services):
     import json
 
-    import httpx
+    import httpx2
     from pydantic import BaseModel
 
     from controlled_copy.answering.generate import generate
@@ -176,12 +176,12 @@ def test_model_01_a_null_message_is_bad_output_with_its_cost_and_the_fallback_an
     class Out(BaseModel):
         ok: bool
 
-    def handler(request: httpx.Request) -> httpx.Response:
+    def handler(request: httpx2.Request) -> httpx2.Response:
         model = json.loads(request.content)["model"]
         if model == services.settings.model_generation:
-            return httpx.Response(200, json={"choices": [{"message": None}], "usage": {"cost": 0.01}})
+            return httpx2.Response(200, json={"choices": [{"message": None}], "usage": {"cost": 0.01}})
         answer = {"choices": [{"message": {"content": '{"ok": true}'}}], "model": model}
-        return httpx.Response(200, json=answer)
+        return httpx2.Response(200, json=answer)
 
     provider = _openrouter_with(handler)
     with pytest.raises(ProviderBadOutput) as error:
@@ -204,11 +204,11 @@ def test_model_01_a_null_message_is_bad_output_with_its_cost_and_the_fallback_an
     ],
 )
 def test_model_01_malformed_embeddings_are_bad_output(body):
-    import httpx
+    import httpx2
 
     from controlled_copy.providers.base import ProviderBadOutput
 
-    provider = _openrouter_with(lambda request: httpx.Response(200, content=__import__("json").dumps(body)))
+    provider = _openrouter_with(lambda request: httpx2.Response(200, content=__import__("json").dumps(body)))
     with pytest.raises(ProviderBadOutput):
         provider.embed(["one"], model="baai/bge-m3")
 

@@ -1,7 +1,7 @@
 """FR-IDX-03 under load: embedding rate limits are retried long enough for a daytime upload,
 within a time budget, and a failure says the service is busy (stage 1)."""
 
-import httpx
+import httpx2
 import pytest
 
 from controlled_copy.providers import openrouter
@@ -20,8 +20,8 @@ def provider_with(replies, timeout=60.0):
         sent.append(request)
         return next(replies)
 
-    provider._client = httpx.Client(
-        transport=httpx.MockTransport(handler), base_url="https://example.invalid/api/v1"
+    provider._client = provider._client.with_options(
+        http_client=httpx2.Client(transport=httpx2.MockTransport(handler))
     )
     return provider, sent
 
@@ -34,7 +34,7 @@ def waits(monkeypatch):
 
 
 def test_tc_idx_003_a_burst_of_rate_limits_is_ridden_out(waits):
-    replies = iter([httpx.Response(429)] * (EMBED_ATTEMPTS - 1) + [httpx.Response(200, json=OK)])
+    replies = iter([httpx2.Response(429)] * (EMBED_ATTEMPTS - 1) + [httpx2.Response(200, json=OK)])
     provider, sent = provider_with(replies)
     result = provider.embed(["x"], model="baai/bge-m3")
     assert result.vectors == [[1.0]] and result.requests == EMBED_ATTEMPTS == len(sent)
@@ -45,9 +45,9 @@ def test_tc_idx_003_a_burst_of_rate_limits_is_ridden_out(waits):
 def test_tc_idx_003_retry_after_is_honoured_and_capped(waits):
     replies = iter(
         [
-            httpx.Response(429, headers={"Retry-After": "7"}),
-            httpx.Response(429, headers={"Retry-After": "120"}),
-            httpx.Response(200, json=OK),
+            httpx2.Response(429, headers={"Retry-After": "7"}),
+            httpx2.Response(429, headers={"Retry-After": "120"}),
+            httpx2.Response(200, json=OK),
         ]
     )
     provider, _ = provider_with(replies)
@@ -56,7 +56,7 @@ def test_tc_idx_003_retry_after_is_honoured_and_capped(waits):
 
 
 def test_tc_idx_003_persistent_rate_limits_end_with_the_status(waits):
-    replies = iter([httpx.Response(429)] * EMBED_ATTEMPTS)
+    replies = iter([httpx2.Response(429)] * EMBED_ATTEMPTS)
     provider, sent = provider_with(replies)
     with pytest.raises(ProviderError) as failure:
         provider.embed(["x"], model="baai/bge-m3")
@@ -64,7 +64,7 @@ def test_tc_idx_003_persistent_rate_limits_end_with_the_status(waits):
 
 
 def test_tc_idx_003_a_non_transient_error_is_not_retried(waits):
-    provider, sent = provider_with(iter([httpx.Response(400)]))
+    provider, sent = provider_with(iter([httpx2.Response(400)]))
     with pytest.raises(ProviderError) as failure:
         provider.embed(["x"], model="baai/bge-m3")
     assert failure.value.status == 400 and len(sent) == 1 and waits == []
