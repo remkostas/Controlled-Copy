@@ -14,6 +14,7 @@ from typing import Any
 
 from controlled_copy.web.views import TYPE_LABELS, model_label, time_label
 
+# Hand-written on purpose (D-056): no maintained library we found escapes all of this.
 # Characters that start Markdown or HTML syntax. Text from documents and from the model is
 # escaped, so a pasted export cannot render links, images or HTML that a hostile source
 # steered the model into writing.
