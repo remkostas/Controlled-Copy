@@ -105,6 +105,7 @@ Expected results are written as observable outcomes. "Fake" means the fake model
 | FR-FUP-02 | The rewritten question is shown | TC-FUP-002 | api | Same | Response fragment shows the search question |
 | FR-FUP-03 | Citations only from the current retrieval | TC-FUP-003 | unit | Fake answer citing a passage from turn 1 not retrieved now | Citation removed |
 | FR-FUP-04 | New chat starts over; a new topic is searched as asked | TC-FUP-004 | unit, integration, e2e | Two turns, then New chat; New chat while an answer is generated; a new topic after earlier turns; first answer in a browser | Turns deleted, sources kept, no rewrite afterwards; an answer that started before New chat is not stored; only the owner can clear; the button appears with the first answer without a reload; the rewrite prompt keeps a new topic unchanged (the real model's behaviour is a live check); an answer that arrives after New chat says it was not kept (not that a source was deleted) |
+| FR-FUP-05 | A weak rewrite does not refuse a question that matches as typed | TC-FUP-005 | integration | A follow-up rewritten in other words; the same with a question no source covers (issue #67) | Answered from the passages the typed question finds; the uncovered question is refused without an answer call |
 
 ### Studio (stage 1)
 

@@ -9,7 +9,8 @@ browser ──htmx POST /notebooks/{id}/ask──> FastAPI route (session + CSRF
   1. follow-up?  last two turns + question ──model──> standalone search question
   2. retrieval:  FTS5 top 20  +  vector top 20 (exact cosine, numpy)  ──RRF──> top 6, plus the best 2 of each search if missing
   3. evidence floor: weak best match and no exact identifier hit ──> refusal before any answer is generated
-                 (only the question has been embedded)
+                 (only the question has been embedded; a rewritten follow-up that
+                 fails here is searched once more as it was typed)
   4. answer:     question + the delimited passages ──model, JSON schema──> statements + quotes
   5. verify:     every quote must occur in its cited passage (normalised); failed citations removed
   6. render:     statements with numbered citation chips, or the refusal
