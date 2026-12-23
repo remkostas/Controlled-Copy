@@ -6,21 +6,21 @@
     <span class="studio-action__name">Resolution Card</span>
     <span class="studio-action__desc">What the applicable approved instructions require for a situation, what is missing, who decides</span>
   </div>
-  {% if g.scenarios %}
-  <div class="field">
-    <label for="scenario">Scenario</label>
-    <select class="input" id="scenario" data-fill-target="situation">
-      <option value="">Choose a scenario or describe your own…</option>
-      {% for sc in g.scenarios %}<option value="{{ sc.situation }}">{{ sc.title }}</option>{% endfor %}
-    </select>
-  </div>
-  {% endif %}
   <div class="field">
     <label for="situation">Situation</label>
     <textarea class="textarea" id="situation" name="situation" rows="3" maxlength="{{ limits.situation_chars }}" data-counter="situation-counter" required
       placeholder="Describe the situation, with any codes or document IDs"></textarea>
     <span class="counter muted" id="situation-counter" data-max="{{ limits.situation_chars }}">0 / {{ '{:,}'.format(limits.situation_chars) }}</span>
   </div>
+  {% if g.scenarios %}
+  <div class="field">
+    <label for="scenario">Or try an example</label>
+    <select class="input" id="scenario" data-fill-target="situation" autocomplete="off">
+      <option value="">Choose an example…</option>
+      {% for sc in g.scenarios %}<option value="{{ sc.situation }}">{{ sc.title }}</option>{% endfor %}
+    </select>
+  </div>
+  {% endif %}
   <div class="context-bar">
     <div class="field">
       <label for="card-site">Site</label>

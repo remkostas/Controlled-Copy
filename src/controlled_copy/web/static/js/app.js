@@ -234,6 +234,9 @@
   }
   document.addEventListener("input", (event) => {
     if (event.target.dataset && event.target.dataset.counter) updateCounter(event.target);
+    // An edited text is no longer the example it came from.
+    const example = event.target.id && $(`select[data-fill-target="${event.target.id}"]`);
+    if (example) example.value = "";
   });
 
   function scrollChat() {
