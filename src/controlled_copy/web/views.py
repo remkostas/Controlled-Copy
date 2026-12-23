@@ -140,6 +140,7 @@ def turn_view(
 ) -> dict[str, Any]:
     return {
         "id": turn_id,
+        "notebook_id": notebook_id,
         "md_url": f"/notebooks/{notebook_id}/turns/{turn_id}.md",
         "question": question,
         "search_query": search_query,
