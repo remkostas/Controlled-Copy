@@ -43,5 +43,5 @@ reports/
 # Evaluation downloads and raw runs
 eval/.cache/
 
-# Evaluation runs (summarised in eval/README.md)
+# Evaluation runs (the published ones are added with git add -f, see eval/README.md)
 eval/results/

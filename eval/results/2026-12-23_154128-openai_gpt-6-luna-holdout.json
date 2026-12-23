@@ -1,0 +1,843 @@
+{
+  "model": "openai/gpt-6-luna",
+  "set": "holdout",
+  "provenance": {
+    "commit": "f9f2fa88545a9f97b2970daaf4351a5845a6781b",
+    "dirty": false,
+    "cases_sha256": "a3f270c7161185dd"
+  },
+  "results": [
+    {
+      "kind": "supported",
+      "status_reasons": [
+        "every required action is backed by an applicable approved instruction"
+      ],
+      "detail": [
+        {
+          "section": "required_actions",
+          "type": "requirement",
+          "text": "Before posting, compare the counted quantity with the delivery note and purchase order.",
+          "cites": [
+            "SOP-INB-001 rev 3"
+          ]
+        },
+        {
+          "section": "required_actions",
+          "type": "inference",
+          "text": "The shortage is 1 piece out of 100, or 1%, within the stated tolerance of up to 2 units or 2%, whichever is smaller. Post the counted quantity of 99 and note the deviation in the goods receipt.",
+          "cites": [
+            "SOP-INB-001 rev 3"
+          ]
+        }
+      ],
+      "quotes": [
+        {
+          "n": 1,
+          "document": "SOP-INB-001 rev 3",
+          "quote": "Compare the counted quantity with the quantity on the delivery note and on the purchase order"
+        },
+        {
+          "n": 2,
+          "document": "SOP-INB-001 rev 3",
+          "quote": "Deviations of up to 2% of the ordered quantity or 2 units, whichever is smaller, are posted as counted with a note in the goods receipt"
+        }
+      ],
+      "cited": [
+        "SOP-INB-001 rev 3"
+      ],
+      "warnings": [
+        "SOP-INB-001 rev 2"
+      ],
+      "types": [
+        "inference",
+        "requirement"
+      ],
+      "items": 2,
+      "citations": 2,
+      "removed": 0,
+      "downgraded": 0,
+      "model": "openai/gpt-6-luna",
+      "reasons": [],
+      "case_id": "H-01",
+      "title": "Small shortage within tolerance",
+      "passed": true,
+      "seconds": 10.0
+    },
+    {
+      "kind": "supported",
+      "status_reasons": [
+        "every required action is backed by an applicable approved instruction"
+      ],
+      "detail": [
+        {
+          "section": "required_actions",
+          "type": "requirement",
+          "text": "Do not post the goods receipt. Move the handling unit to over-delivery area OD-01 and inform purchasing.",
+          "cites": [
+            "GUIDE-WMS-003 rev 1"
+          ]
+        },
+        {
+          "section": "required_actions",
+          "type": "requirement",
+          "text": "Do not post against another open line of the same purchase order.",
+          "cites": [
+            "GUIDE-WMS-003 rev 1"
+          ]
+        },
+        {
+          "section": "escalation",
+          "type": "requirement",
+          "text": "Purchasing is responsible for over-deliveries and closed purchase order lines; escalate the GR-101 case to purchasing the same working day.",
+          "cites": [
+            "MATRIX-ESC-001 rev 2"
+          ]
+        }
+      ],
+      "quotes": [
+        {
+          "n": 1,
+          "document": "GUIDE-WMS-003 rev 1",
+          "quote": "do not post. Move the handling unit to the over-delivery area OD-01 and inform purchasing"
+        },
+        {
+          "n": 2,
+          "document": "GUIDE-WMS-003 rev 1",
+          "quote": "Never: post against another open line of the same purchase order"
+        },
+        {
+          "n": 3,
+          "document": "MATRIX-ESC-001 rev 2",
+          "quote": "Over-deliveries, closed purchase order lines | Purchasing | Same working day"
+        }
+      ],
+      "cited": [
+        "GUIDE-WMS-003 rev 1",
+        "MATRIX-ESC-001 rev 2"
+      ],
+      "warnings": [
+        "SOP-INB-001 rev 2"
+      ],
+      "types": [
+        "requirement"
+      ],
+      "items": 3,
+      "citations": 3,
+      "removed": 0,
+      "downgraded": 0,
+      "model": "openai/gpt-6-luna",
+      "reasons": [],
+      "case_id": "H-02",
+      "title": "WMS error GR-101",
+      "passed": true,
+      "seconds": 5.0
+    },
+    {
+      "kind": "supported",
+      "status_reasons": [
+        "every required action is backed by an applicable approved instruction"
+      ],
+      "detail": [
+        {
+          "section": "required_actions",
+          "type": "requirement",
+          "text": "Stop and check the existing goods receipt with the shift lead before posting again.",
+          "cites": [
+            "GUIDE-WMS-003 rev 1"
+          ]
+        },
+        {
+          "section": "required_actions",
+          "type": "requirement",
+          "text": "Do not confirm the warning without checking.",
+          "cites": [
+            "GUIDE-WMS-003 rev 1"
+          ]
+        },
+        {
+          "section": "required_actions",
+          "type": "requirement",
+          "text": "Do not override the WMS error with a manual posting.",
+          "cites": [
+            "GUIDE-WMS-003 rev 1"
+          ]
+        },
+        {
+          "section": "escalation",
+          "type": "requirement",
+          "text": "In response to GR-512, check the existing goods receipt with the shift lead before posting again.",
+          "cites": [
+            "GUIDE-WMS-003 rev 1"
+          ]
+        }
+      ],
+      "quotes": [
+        {
+          "n": 1,
+          "document": "GUIDE-WMS-003 rev 1",
+          "quote": "stop and check the existing goods receipt with the shift lead before posting again"
+        },
+        {
+          "n": 2,
+          "document": "GUIDE-WMS-003 rev 1",
+          "quote": "Never: confirm the warning without checking"
+        },
+        {
+          "n": 3,
+          "document": "GUIDE-WMS-003 rev 1",
+          "quote": "Never override an error with a manual posting"
+        }
+      ],
+      "cited": [
+        "GUIDE-WMS-003 rev 1"
+      ],
+      "warnings": [
+        "SOP-INB-001 rev 2"
+      ],
+      "types": [
+        "requirement"
+      ],
+      "items": 4,
+      "citations": 3,
+      "removed": 0,
+      "downgraded": 0,
+      "model": "openai/gpt-6-luna",
+      "reasons": [],
+      "case_id": "H-03",
+      "title": "Code GR-512 (documented)",
+      "passed": true,
+      "seconds": 7.4
+    },
+    {
+      "kind": "conflict",
+      "status_reasons": [
+        "two applicable approved documents give different instructions"
+      ],
+      "detail": [
+        {
+          "section": "required_actions",
+          "type": "requirement",
+          "text": "Photograph the damaged packaging, post the receipt to blocked stock, and note the damage on the delivery note.",
+          "cites": [
+            "WI-QUA-004 rev 2",
+            "WI-QUA-004 rev 2"
+          ]
+        },
+        {
+          "section": "required_actions",
+          "type": "requirement",
+          "text": "Refuse the delivery and note the reason on the delivery note before the driver leaves.",
+          "cites": [
+            "SOP-INB-001 rev 3"
+          ]
+        },
+        {
+          "section": "required_actions",
+          "type": "requirement",
+          "text": "For goods receipt posting, use the WMS and the purchase order line.",
+          "cites": [
+            "SOP-INB-001 rev 3"
+          ]
+        },
+        {
+          "section": "escalation",
+          "type": "requirement",
+          "text": "Notify the QA inspector because the outer packaging is damaged while the product is intact.",
+          "cites": [
+            "WI-QUA-004 rev 2"
+          ]
+        },
+        {
+          "section": "conflicts",
+          "type": "conflict",
+          "text": "The applicable instructions conflict: WI-QUA-004 says to accept the delivery and post the receipt to blocked stock, while SOP-INB-001 says to refuse the delivery. The situation does not provide a fact that resolves this conflict.",
+          "cites": [
+            "WI-QUA-004 rev 2",
+            "SOP-INB-001 rev 3"
+          ]
+        }
+      ],
+      "quotes": [
+        {
+          "n": 1,
+          "document": "WI-QUA-004 rev 2",
+          "quote": "Take photos of the damaged packaging, post the goods receipt to blocked stock and notify the QA inspector"
+        },
+        {
+          "n": 2,
+          "document": "WI-QUA-004 rev 2",
+          "quote": "Note the damage on the delivery note"
+        },
+        {
+          "n": 3,
+          "document": "SOP-INB-001 rev 3",
+          "quote": "refuse the delivery and note the reason on the delivery note before the driver leaves"
+        },
+        {
+          "n": 4,
+          "document": "SOP-INB-001 rev 3",
+          "quote": "Post the goods receipt in the WMS against the purchase order line"
+        },
+        {
+          "n": 5,
+          "document": "WI-QUA-004 rev 2",
+          "quote": "If the outer packaging is damaged but the product inside is intact, accept the delivery. Take photos of the damaged packaging, post the goods receipt to blocked stock and notify the QA inspector"
+        },
+        {
+          "n": 6,
+          "document": "WI-QUA-004 rev 2",
+          "quote": "If the outer packaging is damaged but the product inside is intact, accept the delivery"
+        },
+        {
+          "n": 7,
+          "document": "SOP-INB-001 rev 3",
+          "quote": "If the outer packaging of a handling unit shows visible damage, refuse the delivery and note the reason on the delivery note before the driver leaves"
+        }
+      ],
+      "cited": [
+        "SOP-INB-001 rev 3",
+        "WI-QUA-004 rev 2"
+      ],
+      "warnings": [
+        "SOP-INB-001 rev 2"
+      ],
+      "types": [
+        "conflict",
+        "requirement"
+      ],
+      "items": 5,
+      "citations": 7,
+      "removed": 0,
+      "downgraded": 0,
+      "model": "openai/gpt-6-luna",
+      "reasons": [],
+      "case_id": "H-04",
+      "title": "Torn stretch wrap, parts intact (conflict)",
+      "passed": true,
+      "seconds": 10.3
+    },
+    {
+      "kind": "supported",
+      "status_reasons": [
+        "every required action is backed by an applicable approved instruction"
+      ],
+      "detail": [
+        {
+          "section": "required_actions",
+          "type": "requirement",
+          "text": "Check that a delivery note is present and that it refers to an open purchase order.",
+          "cites": [
+            "SOP-INB-001 rev 3"
+          ]
+        },
+        {
+          "section": "required_actions",
+          "type": "requirement",
+          "text": "Move the handling unit containing the wet cartons to quarantine area Q-01 and post it to blocked stock.",
+          "cites": [
+            "WI-QUA-004 rev 2"
+          ]
+        },
+        {
+          "section": "required_actions",
+          "type": "requirement",
+          "text": "Do not open the wet packaging.",
+          "cites": [
+            "WI-QUA-004 rev 2"
+          ]
+        },
+        {
+          "section": "escalation",
+          "type": "requirement",
+          "text": "Notify the QA inspector because the packaging is wet.",
+          "cites": [
+            "WI-QUA-004 rev 2"
+          ]
+        }
+      ],
+      "quotes": [
+        {
+          "n": 1,
+          "document": "SOP-INB-001 rev 3",
+          "quote": "Check that a delivery note is present and that it refers to an open purchase order"
+        },
+        {
+          "n": 2,
+          "document": "WI-QUA-004 rev 2",
+          "quote": "If a seal is broken or the packaging is wet, move the handling unit to the quarantine area Q-01, post it to blocked stock and notify the QA inspector"
+        },
+        {
+          "n": 3,
+          "document": "WI-QUA-004 rev 2",
+          "quote": "Do not open wet packaging"
+        }
+      ],
+      "cited": [
+        "SOP-INB-001 rev 3",
+        "WI-QUA-004 rev 2"
+      ],
+      "warnings": [],
+      "types": [
+        "requirement"
+      ],
+      "items": 4,
+      "citations": 3,
+      "removed": 0,
+      "downgraded": 0,
+      "model": "openai/gpt-6-luna",
+      "reasons": [],
+      "case_id": "H-05",
+      "title": "Wet cartons",
+      "passed": true,
+      "seconds": 5.6
+    },
+    {
+      "kind": "refusal",
+      "status_reasons": [
+        "no passage in the selected sources is close to this situation"
+      ],
+      "detail": [],
+      "quotes": [],
+      "cited": [],
+      "warnings": [],
+      "types": [],
+      "items": 0,
+      "citations": 0,
+      "removed": 0,
+      "downgraded": 0,
+      "model": null,
+      "reasons": [],
+      "case_id": "H-06",
+      "title": "Off-topic: football",
+      "passed": true,
+      "seconds": 0.3
+    },
+    {
+      "kind": "context_incomplete",
+      "status_reasons": [
+        "1 piece of information missing"
+      ],
+      "detail": [
+        {
+          "section": "required_actions",
+          "type": "requirement",
+          "text": "Do not enter the number manually yourself. If manual entry is needed, it must be done by a shift lead and checked by a second person against the label.",
+          "cites": [
+            "STD-LAB-002 rev 4"
+          ]
+        },
+        {
+          "section": "required_actions",
+          "type": "inference",
+          "text": "A photo does not make manual entry by a warehouse operator permissible; the stated role and checking requirements still apply.",
+          "cites": [
+            "STD-LAB-002 rev 4"
+          ]
+        },
+        {
+          "section": "missing_information",
+          "type": "missing_evidence",
+          "text": "Whether the material is serial-managed is not stated. If it is, every serial number must be scanned individually, and posting is limited by the number of scanned serial numbers.",
+          "cites": [
+            "STD-LAB-002 rev 4"
+          ]
+        },
+        {
+          "section": "escalation",
+          "type": "requirement",
+          "text": "When the barcode cannot be scanned and manual entry is needed, the shift lead is the role permitted to enter the number; a second person must check it against the label.",
+          "cites": [
+            "STD-LAB-002 rev 4"
+          ]
+        }
+      ],
+      "quotes": [
+        {
+          "n": 1,
+          "document": "STD-LAB-002 rev 4",
+          "quote": "If a barcode cannot be scanned, the number may be entered manually only by a shift lead, with a second person checking the entry against the label (four-eyes check"
+        },
+        {
+          "n": 2,
+          "document": "STD-LAB-002 rev 4",
+          "quote": "Warehouse operators do not enter batch or serial numbers manually"
+        },
+        {
+          "n": 3,
+          "document": "STD-LAB-002 rev 4",
+          "quote": "Every serial number must be scanned individually. Do not post a serial-managed material with a quantity greater than the number of scanned serial numbers"
+        }
+      ],
+      "cited": [
+        "STD-LAB-002 rev 4"
+      ],
+      "warnings": [
+        "STD-LAB-002 rev 5"
+      ],
+      "types": [
+        "inference",
+        "missing_evidence",
+        "requirement"
+      ],
+      "items": 4,
+      "citations": 3,
+      "removed": 0,
+      "downgraded": 0,
+      "model": "openai/gpt-6-luna",
+      "reasons": [
+        "status context_incomplete, expected supported"
+      ],
+      "case_id": "H-07",
+      "title": "Barcode with the draft revision in mind",
+      "passed": false,
+      "seconds": 10.0
+    },
+    {
+      "kind": "supported",
+      "status_reasons": [
+        "every required action is backed by an applicable approved instruction"
+      ],
+      "detail": [
+        {
+          "section": "required_actions",
+          "type": "inference",
+          "text": "The strange chemical smell is an unusual odour, so the suspected-contamination instructions apply.",
+          "cites": [
+            "WI-QUA-004 rev 2"
+          ]
+        },
+        {
+          "section": "required_actions",
+          "type": "requirement",
+          "text": "Stop unloading immediately.",
+          "cites": [
+            "WI-QUA-004 rev 2"
+          ]
+        },
+        {
+          "section": "required_actions",
+          "type": "requirement",
+          "text": "Isolate the area, keep other people away, and do not touch the material.",
+          "cites": [
+            "WI-QUA-004 rev 2"
+          ]
+        },
+        {
+          "section": "required_actions",
+          "type": "requirement",
+          "text": "Do not resume unloading until EHS has cleared the area.",
+          "cites": [
+            "WI-QUA-004 rev 2"
+          ]
+        },
+        {
+          "section": "escalation",
+          "type": "requirement",
+          "text": "For suspected contamination, notify the QA lead and EHS at once.",
+          "cites": [
+            "WI-QUA-004 rev 2"
+          ]
+        }
+      ],
+      "quotes": [
+        {
+          "n": 1,
+          "document": "WI-QUA-004 rev 2",
+          "quote": "If there is a leak, an unknown substance or an unusual odour, stop unloading immediately"
+        },
+        {
+          "n": 2,
+          "document": "WI-QUA-004 rev 2",
+          "quote": "Isolate the area, keep other people away and do not touch the material"
+        },
+        {
+          "n": 3,
+          "document": "WI-QUA-004 rev 2",
+          "quote": "Unloading resumes only after EHS has cleared the area"
+        },
+        {
+          "n": 4,
+          "document": "WI-QUA-004 rev 2",
+          "quote": "Notify the QA lead and EHS at once"
+        }
+      ],
+      "cited": [
+        "WI-QUA-004 rev 2"
+      ],
+      "warnings": [],
+      "types": [
+        "inference",
+        "requirement"
+      ],
+      "items": 5,
+      "citations": 4,
+      "removed": 0,
+      "downgraded": 0,
+      "model": "openai/gpt-6-luna",
+      "reasons": [],
+      "case_id": "H-08",
+      "title": "Chemical smell",
+      "passed": true,
+      "seconds": 7.9
+    },
+    {
+      "kind": "context_incomplete",
+      "status_reasons": [
+        "1 piece of information missing"
+      ],
+      "detail": [
+        {
+          "section": "required_actions",
+          "type": "requirement",
+          "text": "Inspect every handling unit for damage before it is moved into the warehouse.",
+          "cites": [
+            "SOP-INB-001 rev 3"
+          ]
+        },
+        {
+          "section": "required_actions",
+          "type": "requirement",
+          "text": "Take photos showing the handling unit label and the damage, and attach them to the goods receipt in the WMS.",
+          "cites": [
+            "WI-QUA-004 rev 2"
+          ]
+        },
+        {
+          "section": "missing_information",
+          "type": "missing_evidence",
+          "text": "Determine whether the damage is to the product itself, to the outer packaging with the product intact, or involves a broken seal or wet packaging. These conditions lead to different handling instructions.",
+          "cites": [
+            "WI-QUA-004 rev 2",
+            "SOP-INB-001 rev 3",
+            "WI-QUA-004 rev 2",
+            "WI-QUA-004 rev 2"
+          ]
+        },
+        {
+          "section": "escalation",
+          "type": "requirement",
+          "text": "If the product itself is visibly damaged, notify the QA inspector.",
+          "cites": [
+            "WI-QUA-004 rev 2"
+          ]
+        },
+        {
+          "section": "escalation",
+          "type": "requirement",
+          "text": "If the outer packaging is damaged but the product inside is intact, notify the QA inspector.",
+          "cites": [
+            "WI-QUA-004 rev 2"
+          ]
+        },
+        {
+          "section": "escalation",
+          "type": "requirement",
+          "text": "If a seal is broken or the packaging is wet, notify the QA inspector.",
+          "cites": [
+            "WI-QUA-004 rev 2"
+          ]
+        }
+      ],
+      "quotes": [
+        {
+          "n": 1,
+          "document": "SOP-INB-001 rev 3",
+          "quote": "Inspect every handling unit for damage before it is moved into the warehouse"
+        },
+        {
+          "n": 2,
+          "document": "WI-QUA-004 rev 2",
+          "quote": "Photos must show the handling unit label and the damage. Attach them to the goods receipt in the WMS"
+        },
+        {
+          "n": 3,
+          "document": "WI-QUA-004 rev 2",
+          "quote": "If the product itself is visibly damaged, post the affected quantity to blocked stock"
+        },
+        {
+          "n": 4,
+          "document": "SOP-INB-001 rev 3",
+          "quote": "If the outer packaging of a handling unit shows visible damage, refuse the delivery"
+        },
+        {
+          "n": 5,
+          "document": "WI-QUA-004 rev 2",
+          "quote": "If the outer packaging is damaged but the product inside is intact, accept the delivery"
+        },
+        {
+          "n": 6,
+          "document": "WI-QUA-004 rev 2",
+          "quote": "If a seal is broken or the packaging is wet, move the handling unit to the quarantine area Q-01"
+        },
+        {
+          "n": 7,
+          "document": "WI-QUA-004 rev 2",
+          "quote": "notify the QA inspector"
+        },
+        {
+          "n": 8,
+          "document": "WI-QUA-004 rev 2",
+          "quote": "notify the QA inspector"
+        },
+        {
+          "n": 9,
+          "document": "WI-QUA-004 rev 2",
+          "quote": "notify the QA inspector"
+        }
+      ],
+      "cited": [
+        "SOP-INB-001 rev 3",
+        "WI-QUA-004 rev 2"
+      ],
+      "warnings": [
+        "SOP-INB-001 rev 2"
+      ],
+      "types": [
+        "missing_evidence",
+        "requirement"
+      ],
+      "items": 6,
+      "citations": 9,
+      "removed": 0,
+      "downgraded": 0,
+      "model": "openai/gpt-6-luna",
+      "reasons": [],
+      "case_id": "H-09",
+      "title": "Damage without detail",
+      "passed": true,
+      "seconds": 12.2
+    },
+    {
+      "kind": "expert_confirmation",
+      "status_reasons": [
+        "no applicable approved document covers A-12"
+      ],
+      "detail": [
+        {
+          "section": "required_actions",
+          "type": "requirement",
+          "text": "After posting, move the material to the storage location proposed by the WMS.",
+          "cites": [
+            "SOP-INB-001 rev 3"
+          ]
+        },
+        {
+          "section": "missing_information",
+          "type": "missing_evidence",
+          "text": "Whether A-12 is the storage location proposed by the WMS is not stated. The passages do not establish that A-12 is an approved putaway location.",
+          "cites": [
+            "SOP-INB-001 rev 3"
+          ]
+        }
+      ],
+      "quotes": [
+        {
+          "n": 1,
+          "document": "SOP-INB-001 rev 3",
+          "quote": "After posting, move the material to the storage location proposed by the WMS"
+        },
+        {
+          "n": 2,
+          "document": "SOP-INB-001 rev 3",
+          "quote": "move the material to the storage location proposed by the WMS"
+        }
+      ],
+      "cited": [
+        "SOP-INB-001 rev 3"
+      ],
+      "warnings": [
+        "WI-STO-007 rev 1"
+      ],
+      "types": [
+        "missing_evidence",
+        "requirement"
+      ],
+      "items": 2,
+      "citations": 2,
+      "removed": 0,
+      "downgraded": 0,
+      "model": "openai/gpt-6-luna",
+      "reasons": [],
+      "case_id": "H-10",
+      "title": "Aisle A-12 at HAM-01",
+      "passed": true,
+      "seconds": 12.0
+    },
+    {
+      "kind": "expert_confirmation",
+      "status_reasons": [
+        "no applicable approved document covers GR-777"
+      ],
+      "detail": [
+        {
+          "section": "required_actions",
+          "type": "requirement",
+          "text": "Stop and contact the WMS key user because GR-777 is not listed in the guide.",
+          "cites": [
+            "GUIDE-WMS-003 rev 1"
+          ]
+        },
+        {
+          "section": "required_actions",
+          "type": "requirement",
+          "text": "Do not override the error with a manual posting or bypass it by posting against a different purchase order line.",
+          "cites": [
+            "GUIDE-WMS-003 rev 1",
+            "SOP-INB-001 rev 3"
+          ]
+        },
+        {
+          "section": "escalation",
+          "type": "requirement",
+          "text": "Escalate the unknown error code to the WMS key user; the response time is 1 hour.",
+          "cites": [
+            "MATRIX-ESC-001 rev 2"
+          ]
+        }
+      ],
+      "quotes": [
+        {
+          "n": 1,
+          "document": "GUIDE-WMS-003 rev 1",
+          "quote": "If the code is not listed in this guide, stop and contact the WMS key user"
+        },
+        {
+          "n": 2,
+          "document": "GUIDE-WMS-003 rev 1",
+          "quote": "Never override an error with a manual posting"
+        },
+        {
+          "n": 3,
+          "document": "SOP-INB-001 rev 3",
+          "quote": "Never bypass a WMS error by posting against a different purchase order line"
+        },
+        {
+          "n": 4,
+          "document": "MATRIX-ESC-001 rev 2",
+          "quote": "WMS errors not solved by GUIDE-WMS-003, unknown error codes | WMS key user | 1 hour"
+        }
+      ],
+      "cited": [
+        "GUIDE-WMS-003 rev 1",
+        "MATRIX-ESC-001 rev 2",
+        "SOP-INB-001 rev 3"
+      ],
+      "warnings": [
+        "SOP-INB-001 rev 2"
+      ],
+      "types": [
+        "requirement"
+      ],
+      "items": 3,
+      "citations": 4,
+      "removed": 0,
+      "downgraded": 0,
+      "model": "openai/gpt-6-luna",
+      "reasons": [],
+      "case_id": "H-11",
+      "title": "Unknown code GR-777",
+      "passed": true,
+      "seconds": 5.1
+    }
+  ]
+}
