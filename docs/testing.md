@@ -42,6 +42,7 @@ Expected results are written as observable outcomes. "Fake" means the fake model
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | FR-NB-01 | Create a blank notebook | TC-NB-001 | api | POST `/notebooks` with a title | Notebook listed, empty; a title has at most 60 characters (61 is refused) |
 | FR-NB-02 | At most 5 personal notebooks per visitor | TC-NB-002 | api | Create a sixth | Clear refusal; nothing created |
+| FR-NB-04 | Rename a personal notebook | TC-NB-004 | integration, e2e | A new name; an empty name; 61 characters; the curated workspace; another visitor's notebook | The menu and the heading show the new name, also after a reload; 422, 422, 409 and 404 for the others, nothing changed |
 | FR-NB-03 | Delete a notebook with everything in it | TC-NB-003 | integration | Notebook with 2 sources, chat and a Briefing; delete | No rows or files remain for it |
 
 ### Sources (stage 1)

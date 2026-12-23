@@ -329,6 +329,26 @@ def create_notebook(
     return json_or_redirect(request, {"notebook_id": notebook_id}, f"/app?nb={notebook_id}", 201)
 
 
+@router.post("/notebooks/{notebook_id}/title")
+def rename_notebook(
+    request: Request,
+    notebook_id: str,
+    services: WriteDep,
+    title: Annotated[str, Form(max_length=NOTEBOOK_TITLE_CHARS)] = "",
+) -> Response:
+    notebook = owned_notebook(services, notebook_id)
+    if notebook is None:
+        return notice(request, "Notebook not found.", 404, "#toast")
+    if notebook.kind != "personal":
+        return notice(request, "This workspace keeps its name.", 409, "#toast")
+    cleaned = " ".join(title.split())
+    if not cleaned:
+        return notice(request, "Type a name for the notebook.", 422, "#toast")
+    services.repo.rename_notebook(notebook, cleaned)
+    log_event("notebook_renamed", session=services.sid, notebook=notebook_id)
+    return json_or_redirect(request, {"notebook_id": notebook_id, "title": cleaned}, f"/app?nb={notebook_id}")
+
+
 @router.delete("/notebooks/{notebook_id}")
 def delete_notebook(request: Request, notebook_id: str, services: WriteDep) -> Response:
     notebook = owned_notebook(services, notebook_id)
@@ -369,7 +389,14 @@ def _source_list_response(
     intro = fragment(
         request,
         "partials/chat_intro.html",
-        {"nb": notebook, "sources": sources, "pending": True, "questions": [], "oob": True},
+        {
+            "nb": notebook,
+            "sources": sources,
+            "pending": True,
+            "questions": [],
+            "oob": True,
+            "limits": limits,
+        },
     )
     return HTMLResponse(html + count + intro, status_code=201)
 

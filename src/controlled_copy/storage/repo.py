@@ -227,6 +227,9 @@ class Repo:
             )
         return notebook_id
 
+    def rename_notebook(self, notebook: OwnedNotebook, title: str) -> None:
+        self.conn.execute("UPDATE notebook SET title = ? WHERE id = ?", (title, _owned(notebook)))
+
     def delete_notebook(self, sid: str, notebook_id: str) -> list[str] | None:
         """Delete a notebook and everything in it. Returns file paths to unlink."""
         with transaction(self.conn):

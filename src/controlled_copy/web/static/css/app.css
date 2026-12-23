@@ -1121,6 +1121,22 @@ details.paste > summary.btn {
   overflow-wrap: anywhere;
   font-size: var(--fs-2xl);
 }
+.chat-intro__head {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-2);
+}
+.chat-intro__head h1 {
+  min-width: 0;
+}
+.chat-intro__rename {
+  display: flex;
+  gap: var(--sp-2);
+  max-width: 60ch;
+}
+.chat-intro__rename[hidden] {
+  display: none;
+}
 .chat-intro p {
   color: var(--text-muted);
   max-width: 60ch;
