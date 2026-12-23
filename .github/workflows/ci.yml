@@ -20,7 +20,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with:
-          python-version: "3.14"
+          python-version: "3.15"
       - run: pip install --require-hashes -r requirements-dev.lock
       - run: ruff check src tests scripts eval
       - run: ruff format --check src tests scripts eval
@@ -48,7 +48,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with:
-          python-version: "3.14"
+          python-version: "3.15"
       - run: pip install --require-hashes -r requirements-dev.lock
       - run: python -m playwright install --with-deps chromium
       - name: gitleaks for TC-SEC-007
@@ -77,7 +77,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with:
-          python-version: "3.14"
+          python-version: "3.15"
       - run: pip install --require-hashes -r requirements-dev.lock
       - run: python -m playwright install --with-deps chromium
       - run: python -m pytest -m "(stage1 or stage2) and not eval and not smoke_live" --junitxml=reports/junit-stage2.xml
@@ -99,7 +99,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with:
-          python-version: "3.14"
+          python-version: "3.15"
       - run: pip install --require-hashes -r requirements-dev.lock
       - run: python -m playwright install --with-deps chromium
       - run: python -m pytest -m "(stage1 or stage2 or stage3) and not eval and not smoke_live" --junitxml=reports/junit-stage3.xml
@@ -118,7 +118,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with:
-          python-version: "3.14"
+          python-version: "3.15"
       - run: pip install --require-hashes -r requirements-dev.lock
       - name: Settings for a throwaway deploy-mode stack (TC-LIVE-001 makes no model calls)
         run: |
