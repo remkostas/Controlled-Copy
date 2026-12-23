@@ -1,4 +1,9 @@
-"""OpenRouter adapter (OpenAI-compatible HTTP API, called with httpx).
+"""OpenRouter adapter: the official OpenAI SDK, pointed at OpenRouter's compatible API.
+
+The SDK builds and sends the requests; OpenRouter's own fields travel in `extra_body`. Embedding
+retries use tenacity instead of the SDK's own: those wait at most 8 seconds, have no limit on the
+total time and miss an error that OpenRouter reports inside a 200 response. The reply is read as
+JSON and checked here, because the SDK does not validate it and the budget depends on its cost.
 
 Privacy routing on every request: `provider.zdr = true` (zero-data-retention
 endpoints only) and `provider.data_collection = "deny"`. Generation requests
@@ -17,9 +22,12 @@ from __future__ import annotations
 import math
 import random
 import time
+from collections.abc import Callable
 from typing import Any
 
-import httpx
+import httpx2
+import openai
+import tenacity
 
 from controlled_copy.logs import log_event
 from controlled_copy.providers.base import (
@@ -48,6 +56,12 @@ def _retry_wait(attempt: int, retry_after: float | None) -> float:
     return base + random.uniform(0, base / 2)  # noqa: S311 - jitter, not security
 
 
+def _failure(state: tenacity.RetryCallState) -> ProviderError:
+    failure = state.outcome.exception() if state.outcome else None
+    assert isinstance(failure, ProviderError)
+    return failure
+
+
 def _retry_after(value: str | None) -> float | None:
     """Seconds from a Retry-After header in its seconds form; dates are ignored."""
     try:
@@ -60,10 +74,12 @@ def _retry_after(value: str | None) -> float | None:
 def build_embedding_request(
     texts: list[str], model: str, max_price_prompt: float | None = None
 ) -> dict[str, Any]:
+    """Arguments of the SDK's `embeddings.create`."""
     provider: dict[str, Any] = dict(PRIVACY)
     if max_price_prompt:
         provider["max_price"] = {"prompt": max_price_prompt}
-    return {"model": model, "input": texts, "provider": provider}
+    # Without a format the SDK asks for base64, which not every endpoint supports.
+    return {"model": model, "input": texts, "encoding_format": "float", "extra_body": {"provider": provider}}
 
 
 def build_chat_request(
@@ -73,6 +89,7 @@ def build_chat_request(
     model: str,
     max_price: dict[str, float] | None = None,
 ) -> dict[str, Any]:
+    """Arguments of the SDK's `chat.completions.create`."""
     provider: dict[str, Any] = {**PRIVACY, "require_parameters": True}
     if max_price:
         provider["max_price"] = dict(max_price)
@@ -83,9 +100,8 @@ def build_chat_request(
             "type": "json_schema",
             "json_schema": {"name": schema_name, "strict": True, "schema": schema},
         },
-        "provider": provider,
         "max_tokens": MAX_COMPLETION_TOKENS,
-        "usage": {"include": True},
+        "extra_body": {"provider": provider, "usage": {"include": True}},
     }
 
 
@@ -130,81 +146,91 @@ class OpenRouterProvider:
         self.timeout = timeout
         self.max_price = max_price
         self.max_price_embedding = max_price_embedding
-        self._client = httpx.Client(
-            base_url=base_url.rstrip("/"),
-            headers={"Authorization": f"Bearer {api_key}"},
-            timeout=httpx.Timeout(timeout, connect=10.0),
+        self._client = openai.OpenAI(
+            api_key=api_key,
+            base_url=base_url,
+            max_retries=0,  # see _embed_with_retry
+            # A redirect would send the documents' text to another address.
+            http_client=openai.DefaultHttpx2Client(follow_redirects=False),
         )
 
     def close(self) -> None:
         self._client.close()
 
-    def _post_with_retry(self, path: str, body: dict[str, Any], retries: int) -> tuple[dict[str, Any], int]:
+    def _embed_with_retry(self, request: dict[str, Any]) -> tuple[dict[str, Any], int]:
         """Retry transient failures (rate limits, 5xx, network) with a short backoff, but never
-        beyond the caller's time limit: a retry that could not finish in time is not started.
-        Returns the response and how many requests were sent."""
+        beyond the time limit: a retry that could not finish in time is not started. Returns the
+        response and how many requests were sent."""
+
+        def log_retry(state: tenacity.RetryCallState) -> None:
+            log_event(
+                "provider_retry",
+                path="/embeddings",
+                attempt=state.attempt_number,
+                status=str(_failure(state).status),
+                wait_ms=int(state.upcoming_sleep * 1000),
+                model=str(request["model"]),
+            )
+
         started = time.monotonic()
-        for attempt in range(retries + 1):
-            remaining = self.timeout - (time.monotonic() - started)
-            try:
-                return self._post(path, body, timeout=max(1.0, remaining)), attempt + 1
-            except ProviderError as exc:
-                if not isinstance(exc, ProviderTransient) or attempt == retries:
-                    raise
-                wait = _retry_wait(attempt, exc.retry_after)
-                if time.monotonic() - started + wait >= self.timeout:
-                    raise
-                log_event(
-                    "provider_retry",
-                    path=path,
-                    attempt=attempt + 1,
-                    status=str(exc.status),
-                    wait_ms=int(wait * 1000),
-                    model=str(body.get("model")),
-                )
-                time.sleep(wait)
+        attempts = tenacity.Retrying(
+            retry=tenacity.retry_if_exception_type(ProviderTransient),
+            stop=tenacity.stop_after_attempt(EMBED_ATTEMPTS) | tenacity.stop_before_delay(self.timeout),
+            wait=lambda state: _retry_wait(state.attempt_number - 1, _failure(state).retry_after),
+            sleep=lambda seconds: time.sleep(seconds),
+            before_sleep=log_retry,
+            reraise=True,
+        )
+        for attempt in attempts:
+            with attempt:
+                remaining = max(1.0, self.timeout - (time.monotonic() - started))
+                create = self._client.embeddings.with_raw_response.create
+                return self._send(
+                    "/embeddings", create, request, remaining
+                ), attempt.retry_state.attempt_number
         raise AssertionError("unreachable")
 
-    def _post(self, path: str, body: dict[str, Any], timeout: float | None = None) -> dict[str, Any]:
+    def _send(
+        self, path: str, create: Callable[..., Any], request: dict[str, Any], timeout: float
+    ) -> dict[str, Any]:
+        """One request through the SDK: its errors become ours, and the body is returned as JSON."""
+        model = str(request["model"])
         started = time.monotonic()
         try:
-            kwargs: dict[str, Any] = {"json": body}
-            if timeout is not None:
-                kwargs["timeout"] = httpx.Timeout(timeout, connect=10.0)
-            response = self._client.post(path, **kwargs)
-        except httpx.TimeoutException as exc:
+            response = create(**request, timeout=httpx2.Timeout(timeout, connect=10.0)).http_response
+        except openai.APITimeoutError as exc:
             raise ProviderTimeout("provider timed out") from exc
-        except httpx.HTTPError as exc:
-            raise ProviderTransient(f"provider request failed: {type(exc).__name__}") from exc
-        duration_ms = int((time.monotonic() - started) * 1000)
-        if response.status_code >= 400:
+        except openai.APIStatusError as exc:
             log_event(
                 "provider_http_error",
                 path=path,
-                status=response.status_code,
-                model=str(body.get("model")),
-                duration_ms=duration_ms,
+                status=exc.status_code,
+                model=model,
+                duration_ms=int((time.monotonic() - started) * 1000),
             )
-            kind = ProviderTransient if response.status_code in TRANSIENT_STATUS else ProviderError
+            kind = ProviderTransient if exc.status_code in TRANSIENT_STATUS else ProviderError
             raise kind(
-                f"provider returned HTTP {response.status_code}",
-                status=response.status_code,
-                retry_after=_retry_after(response.headers.get("retry-after")),
-            )
+                f"provider returned HTTP {exc.status_code}",
+                status=exc.status_code,
+                retry_after=_retry_after(exc.response.headers.get("retry-after")),
+            ) from exc
+        except openai.APIConnectionError as exc:
+            raise ProviderTransient(f"provider request failed: {type(exc).__name__}") from exc
         try:
             data = response.json()
         except ValueError as exc:
             raise ProviderBadOutput("provider returned non-JSON") from exc
         if isinstance(data, dict) and data.get("error"):
             code = data["error"].get("code") if isinstance(data["error"], dict) else None
-            log_event("provider_error_body", path=path, status=str(code), model=str(body.get("model")))
+            log_event("provider_error_body", path=path, status=str(code), model=model)
             kind = ProviderTransient if code in TRANSIENT_STATUS else ProviderError
             raise kind(f"provider error {code}", status=code if isinstance(code, int) else None)
         return data
 
     def embed(self, texts: list[str], *, model: str) -> EmbedResult:
-        body = build_embedding_request(texts, model, self.max_price_embedding)
-        reply, requests = self._post_with_retry("/embeddings", body, retries=EMBED_ATTEMPTS - 1)
+        reply, requests = self._embed_with_retry(
+            build_embedding_request(texts, model, self.max_price_embedding)
+        )
         data = _envelope(reply)
         items = data.get("data")
         if not isinstance(items, list) or len(items) != len(texts):
@@ -236,8 +262,9 @@ class OpenRouterProvider:
         model: str,
         timeout: float,
     ) -> ChatResult:
-        data = self._post(
+        data = self._send(
             "/chat/completions",
+            self._client.chat.completions.with_raw_response.create,
             build_chat_request(messages, schema, schema_name, model, self.max_price),
             timeout,
         )

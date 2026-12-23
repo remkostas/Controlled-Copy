@@ -12,7 +12,7 @@ import os
 import re
 from urllib.parse import urlsplit
 
-import httpx
+import httpx2
 import pytest
 
 pytestmark = [pytest.mark.smoke_live]
@@ -26,7 +26,7 @@ needs_live = pytest.mark.skipif(not URL or not CODE, reason="set LIVE_URL and LI
 
 @needs_live
 def test_tc_live_001_health_landing_headers_and_certificate():
-    with httpx.Client(timeout=20) as client:  # verifies the TLS certificate for https URLs
+    with httpx2.Client(timeout=20) as client:  # verifies the TLS certificate for https URLs
         assert client.get(URL + "/healthz").status_code == 200
         landing = client.get(URL + "/")
         assert landing.status_code == 200
