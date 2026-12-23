@@ -648,6 +648,12 @@ class Repo:
             "SELECT * FROM studio_output WHERE id = ? AND notebook_id = ?", (output_id, _owned(notebook))
         ).fetchone()
 
+    def delete_output(self, notebook: OwnedNotebook, output_id: str) -> bool:
+        cursor = self.conn.execute(
+            "DELETE FROM studio_output WHERE id = ? AND notebook_id = ?", (output_id, _owned(notebook))
+        )
+        return cursor.rowcount > 0
+
     # Model-call accounting ------------------------------------------------------
     def record_model_call(self, sid: str | None, kind: str) -> int:
         cursor = self.conn.execute(

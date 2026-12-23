@@ -663,6 +663,17 @@ def output_for_print(request: Request, notebook_id: str, output_id: str, service
     return response
 
 
+@router.delete("/notebooks/{notebook_id}/outputs/{output_id}")
+def delete_output(request: Request, notebook_id: str, output_id: str, services: WriteDep) -> Response:
+    """Delete one Studio output, or the placeholder of a removed one. Everything else stays."""
+    notebook = owned_notebook(services, notebook_id)
+    if notebook is None or not services.repo.delete_output(notebook, output_id):
+        return notice(request, "Output not found.", 404, "#toast")
+    _discard(services, [])
+    log_event("output_deleted", session=services.sid, notebook=notebook_id, output=output_id)
+    return JSONResponse({"deleted": output_id}) if wants_json(request) else HTMLResponse("")
+
+
 def render_output(request: Request, services: Services, notebook: OwnedNotebook, output_id: str) -> Response:
     row = services.repo.get_output(notebook, output_id)
     partials = request.app.state.registry.output_partials

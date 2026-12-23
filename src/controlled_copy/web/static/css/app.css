@@ -968,6 +968,9 @@ details.paste > summary.btn {
   font-size: var(--fs-sm);
   color: var(--text-muted);
 }
+.empty[hidden] {
+  display: none;
+}
 .empty strong {
   color: var(--text);
   font-weight: 600;

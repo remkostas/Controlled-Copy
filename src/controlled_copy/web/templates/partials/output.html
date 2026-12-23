@@ -8,14 +8,16 @@
   </summary>
   <div class="output__body">
     {% include "partials/output_body.html" %}
-    {% if o.kind == 'ok' %}
     <p class="output__actions">
+      {% if o.kind == 'ok' %}
       <button type="button" class="btn btn--sm" data-read-output>{{ icon('book-open') }} Open</button>
       <button type="button" class="btn btn--sm" data-copy-markdown="{{ o.md_url }}">{{ icon('copy') }} Copy as Markdown</button>
       <a class="btn btn--sm btn--ghost" href="{{ o.md_url }}?download=true" download>{{ icon('file-text') }} Download .md</a>
       <a class="btn btn--sm btn--ghost" href="{{ o.print_url }}" target="_blank" rel="noopener" data-print-frame>{{ icon('printer') }} Print</a>
+      {% endif %}
+      <button type="button" class="btn btn--sm btn--ghost" data-delete-output hx-delete="{{ o.url }}" hx-target="closest .output-item" hx-swap="delete"
+        data-confirm-label="Delete" hx-confirm="Delete “{{ o.title }}”{% if o.kind == 'ok' %} ({{ o.meta_label }}){% endif %}? This cannot be undone.">{{ icon('trash-2') }} Delete</button>
     </p>
-    {% endif %}
   </div>
 </details>
 {% if o.kind == 'ok' %}
