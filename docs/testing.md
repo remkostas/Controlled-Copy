@@ -77,6 +77,7 @@ Expected results are written as observable outcomes. "Fake" means the fake model
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | FR-RET-01 | Hybrid search with rank fusion | TC-RET-001 | unit | Ranked lists from full-text and vector search | Fused order matches the reciprocal-rank formula |
 | FR-RET-02 | Exact terms found by full-text search | TC-RET-002 | integration | Question containing a code that appears once | That chunk is in the top results |
+| FR-RET-04 | A second source does not hide a passage found before | TC-RET-004 | unit, integration | A quote found by meaning only; then a second PDF with eight pages that share words with the question (issue #67) | The best two hits of each search are added to the top six when missing, and none of the six is lost; the same question gets the same quote |
 | FR-RET-03 | Evidence floor refuses before answer generation (the question itself is embedded) | TC-RET-003 | integration | Off-topic question | Refusal; no generation call |
 
 ### Answers (stage 1)

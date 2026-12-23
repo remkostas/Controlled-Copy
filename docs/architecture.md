@@ -7,10 +7,10 @@ One FastAPI process renders the pages (Jinja and htmx), keeps everything in one 
 ```
 browser ──htmx POST /notebooks/{id}/ask──> FastAPI route (session + CSRF checked)
   1. follow-up?  last two turns + question ──model──> standalone search question
-  2. retrieval:  FTS5 top 20  +  vector top 20 (exact cosine, numpy)  ──RRF──> top 6
+  2. retrieval:  FTS5 top 20  +  vector top 20 (exact cosine, numpy)  ──RRF──> top 6, plus the best 2 of each search if missing
   3. evidence floor: weak best match and no exact identifier hit ──> refusal before any answer is generated
                  (only the question has been embedded)
-  4. answer:     question + 6 delimited passages ──model, JSON schema──> statements + quotes
+  4. answer:     question + the delimited passages ──model, JSON schema──> statements + quotes
   5. verify:     every quote must occur in its cited passage (normalised); failed citations removed
   6. render:     statements with numbered citation chips, or the refusal
 ```
