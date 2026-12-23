@@ -2,7 +2,7 @@
 
 import pytest
 
-from controlled_copy.retrieval.search import RRF_K, extract_identifiers, fts_query, rrf
+from controlled_copy.retrieval.search import RRF_K, extract_identifiers, fts_query, rrf, select_top
 
 pytestmark = [pytest.mark.unit, pytest.mark.stage1]
 
@@ -18,6 +18,19 @@ def test_tc_ret_001_fused_order_matches_reciprocal_rank_formula():
     order = [item for item, _ in rrf([fts, vec])]
     assert order[:2] == [10, 30]  # tie broken by ID, deterministic
     assert set(order) == {10, 20, 30, 40}
+
+
+def test_tc_ret_004_the_best_hits_of_each_search_are_added():
+    both = [11, 12, 13, 14, 15, 16, 17]
+    only_vector = [1, 2, *both]
+    fused = rrf([both, only_vector])
+    assert 1 not in [item for item, _ in fused[:6]], "plain fusion drops it"
+    chosen = select_top([both, only_vector], 6)
+    assert set(fused[:6]) < set(chosen), "nothing that was found before is lost"
+    assert {item for item, _ in chosen} - {item for item, _ in fused[:6]} == {1, 2}
+    assert chosen == [pair for pair in fused if pair in chosen], "fused order"
+    assert select_top([both, both], 6) == rrf([both, both])[:6], "usually nothing is added"
+    assert [item for item, _ in select_top([[5, 7], [6, 5]], 1)] == [5, 6]
 
 
 def test_tc_ret_001_fts_query_is_quoted_and_safe():

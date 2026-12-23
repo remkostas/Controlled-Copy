@@ -4,7 +4,8 @@ Full-text search (SQLite FTS5, BM25) finds exact terms such as error codes;
 vector search (exact cosine over stored embeddings) finds paraphrases. Both
 ranked lists are fused with reciprocal rank fusion (RRF). The evidence floor
 decides, before any generation call, whether the best match is strong enough
-to answer at all.
+to answer at all. The best hits of each search are always included, so a passage
+that only one search finds is not pushed out by weaker ones that both find.
 """
 
 from __future__ import annotations
@@ -20,6 +21,8 @@ from controlled_copy.ingestion.pipeline import embed_texts
 from controlled_copy.services import Services
 
 RRF_K = 60
+# The best hits of each search that are always included (issue #67).
+RESERVED_PER_SEARCH = 2
 # Letters and digits of any script, so "Größere" stays one search term instead of "gr" and "ere".
 TOKEN = re.compile(r"[^\W_]+(?:[-_./][^\W_]+)*")
 IDENTIFIER = re.compile(r"\b[A-Za-z]{2,}(?:-[A-Za-z0-9]+)*-[A-Za-z0-9]*\d[A-Za-z0-9]*\b")
@@ -179,6 +182,18 @@ def rrf(rankings: list[list[int]], k: int = RRF_K) -> list[tuple[int, float]]:
     return sorted(scores.items(), key=lambda pair: (-pair[1], pair[0]))
 
 
+def select_top(rankings: list[list[int]], top_k: int) -> list[tuple[int, float]]:
+    """The first `top_k` fused items plus the best hits of each ranking, in fused order.
+
+    An item in both rankings scores up to twice as much as the best item of only one, so adding a
+    source could fill every place with middling matches. The first `RESERVED_PER_SEARCH` of each
+    ranking are therefore added when they are missing: at most four more items, usually none.
+    They come on top, because taking a place would cost another passage its place."""
+    fused = rrf(rankings)
+    best = {item for ranking in rankings for item in ranking[: min(RESERVED_PER_SEARCH, top_k)]}
+    return [pair for place, pair in enumerate(fused) if place < top_k or pair[0] in best]
+
+
 def extract_identifiers(text: str) -> list[str]:
     return list(dict.fromkeys(match.group(0).upper() for match in IDENTIFIER.finditer(text)))
 
@@ -215,7 +230,7 @@ def retrieve(
         vector_ids = [chunk_ids[i] for i in order]
         cosines = {chunk_ids[i]: float(scores[i]) for i in range(len(chunk_ids))}
 
-    fused = rrf([fts_ids, vector_ids])[:top_k]
+    fused = select_top([fts_ids, vector_ids], top_k)
     rows = repo.chunks_by_ids([chunk_id for chunk_id, _ in fused])
     passages = [
         Passage.from_row(rows[chunk_id], cosines.get(chunk_id, 0.0), score)
