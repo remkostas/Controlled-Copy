@@ -120,8 +120,19 @@ def test_tc_gov_007_statement_types_are_enforced():
                 "authoritative_evidence": 0,
                 "only_unknown_sources": False,
                 "missing": 1,
+                "unverified": 1,
             },
             "expert_confirmation",
+        ),
+        (
+            {
+                "conflict": False,
+                "undocumented": [],
+                "authoritative_evidence": 0,
+                "only_unknown_sources": False,
+                "missing": 1,
+            },
+            "context_incomplete",
         ),
         (
             {

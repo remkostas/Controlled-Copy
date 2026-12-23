@@ -380,7 +380,10 @@ def result_status(
         reasons.append(f"{code} is covered by {', '.join(labels)}, which is not selected")
     if only_unknown_sources:
         reasons.append("only sources without document-control metadata match")
-    if authoritative_evidence == 0:
+    # A missing fact counts only with a verified quote from an applicable approved document, so an
+    # instruction was found: ask for the fact first. A requirement that did not verify still needs a
+    # person (D-059).
+    if authoritative_evidence == 0 and (unverified or not missing):
         reasons.append("no applicable approved instruction was found")
     if reasons:
         return "expert_confirmation", reasons
