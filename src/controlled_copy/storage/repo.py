@@ -597,7 +597,7 @@ class Repo:
         """One row per turn: question, answer JSON, search query, lineage and status."""
         return self.conn.execute(
             "SELECT a.turn_id, u.content AS question, a.content AS answer_json, a.search_query, "
-            "a.lineage_json, a.status FROM chat_message a "
+            "a.lineage_json, a.status, a.created_at FROM chat_message a "
             "JOIN chat_message u ON u.turn_id = a.turn_id AND u.role = 'user' "
             "WHERE a.notebook_id = ? AND a.role = 'assistant' ORDER BY a.created_at, a.rowid",
             (_owned(notebook),),

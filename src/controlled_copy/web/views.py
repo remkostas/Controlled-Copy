@@ -131,20 +131,27 @@ def error_turn(question: str, message: str) -> dict[str, Any]:
 
 
 def turn_view(
-    turn_id: str, question: str, search_query: str | None, answer: dict[str, Any], status: str = "ok"
+    notebook_id: str,
+    turn_id: str,
+    question: str,
+    search_query: str | None,
+    answer: dict[str, Any],
+    status: str = "ok",
 ) -> dict[str, Any]:
     return {
         "id": turn_id,
+        "md_url": f"/notebooks/{notebook_id}/turns/{turn_id}.md",
         "question": question,
         "search_query": search_query,
         "answer": answer_view(answer, status),
     }
 
 
-def turn_views(turns: list[sqlite3.Row]) -> list[dict[str, Any]]:
+def turn_views(notebook_id: str, turns: list[sqlite3.Row]) -> list[dict[str, Any]]:
     """View models for Repo.list_turns rows."""
     return [
         turn_view(
+            notebook_id,
             turn["turn_id"],
             turn["question"],
             turn["search_query"],

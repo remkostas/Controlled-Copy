@@ -11,7 +11,7 @@
     <p class="output__actions">
       {% if o.kind == 'ok' %}
       <button type="button" class="btn btn--sm" data-read-output>{{ icon('book-open') }} Open</button>
-      <button type="button" class="btn btn--sm" data-copy-markdown="{{ o.md_url }}">{{ icon('copy') }} Copy as Markdown</button>
+      <button type="button" class="btn btn--sm" data-copy-markdown="{{ o.md_url }}" data-copy-fallback="Use Download .md instead.">{{ icon('copy') }} Copy as Markdown</button>
       <a class="btn btn--sm btn--ghost" href="{{ o.md_url }}?download=true" download>{{ icon('file-text') }} Download .md</a>
       <a class="btn btn--sm btn--ghost" href="{{ o.print_url }}" target="_blank" rel="noopener" data-print-frame>{{ icon('printer') }} Print</a>
       {% endif %}
