@@ -26,6 +26,10 @@
   <div class="refusal" role="status">
     <p class="refusal__head">{{ icon('ban') }} Not in the selected sources</p>
     <p>Searched {{ a.searched_sources }} selected source{{ '' if a.searched_sources == 1 else 's' }}{% if a.search_query %} for <q>{{ a.search_query }}</q>{% endif %} and found no passage that answers this{% if a.reason %}. {{ a.reason }}{% else %}.{% endif %}</p>
+    {# A request for an overview matches no single passage, in any language, so every refusal offers the Summary (D-057). #}
+    <p>Looking for an overview? The Summary reads across all selected sources.</p>
+    <button type="button" class="btn btn--sm refusal__summary" data-chat-summary hx-post="/notebooks/{{ t.notebook_id }}/studio/summary" hx-include="#source-list-wrap"
+      hx-target="#studio-outputs" hx-swap="afterbegin" hx-disabled-elt="this"{% if read_only is defined and read_only %} disabled{% endif %}>{{ icon('file-text') }} <span class="btn-label--idle">Summarise the selected sources</span><span class="btn-label--busy">Writing the Summary…</span></button>
   </div>
   {% elif a.kind == 'chat_cleared' %}
   <div class="refusal" role="status">
