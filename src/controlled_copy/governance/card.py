@@ -37,6 +37,10 @@ from controlled_copy.studio.engine import StudioTemplate, load_template, run_tem
 TEMPLATE_ID = "resolution-card"
 MAX_WARNINGS = 3
 MAX_REFERENCED = 2
+# For a code that no document lists: what is asked of the documents that define its family, and how
+# many of their passages the model gets. The situation itself would find the entries of other codes.
+UNLISTED_QUERY = "What to do when an error code is unknown or not listed"
+UNLISTED_TOP_K = 2
 # A role or party an escalation can name ("QA lead", "WMS key user", "EHS", "purchasing",
 # "safety officer"). Who decides only counts when the same role is in the statement and in its
 # verified quote, so it comes from the documents, not from the model (second re-check R2-GOV-01).
@@ -144,6 +148,17 @@ def referenced_documents(split: rules.Split, passages: list[Passage]) -> list[st
     return found[:MAX_REFERENCED]
 
 
+def defining_documents(split: rules.Split, codes: list[str], texts: dict[str, str]) -> list[str]:
+    """Applicable documents that define other codes of the same family as `codes`: the place to
+    look for what to do when a code is not listed."""
+    families = {rules.family(code) for code in codes}
+    return [
+        d.source_id
+        for d in split.authoritative
+        if families & {rules.family(i) for i in rules.identifiers(texts.get(d.source_id, ""))}
+    ]
+
+
 def _task(
     card: CardInput,
     identifiers: list[str],
@@ -199,7 +214,7 @@ def run_card(services: Services, notebook: OwnedNotebook, card: CardInput, rows:
     selected = {row["id"] for row in rows}
     not_selected = [d for d in whole.authoritative if d.source_id not in selected]
     texts = {row["id"]: row["text"] for row in all_rows}
-    found = rules.identifiers(situation)
+    found = rules.identifiers(situation, rules.code_families(texts, whole))
     authoritative_ids = set(split.authoritative_ids())
     # Undocumented means no applicable approved document of the notebook covers the code. A
     # code that only unselected ones cover is documented, but not in the evidence.
@@ -223,7 +238,10 @@ def run_card(services: Services, notebook: OwnedNotebook, card: CardInput, rows:
         auth = search(split.authoritative_ids()) if authoritative_ids else None
         excl = search(split.excluded_ids()) if split.excluded else None
         floor = settings.evidence_floor
-        auth_relevant = auth is not None and auth.above_floor(floor)
+        # A code the documents should define but do not is answered by what they say about codes
+        # that are not listed. "GR-299 what to do?" is too short to match that passage closely, so
+        # the floor does not apply to it (issue #61).
+        auth_relevant = auth is not None and (auth.above_floor(floor) or bool(not_covered and auth.passages))
         excl_relevant = excl is not None and excl.above_floor(floor)
         warnings = _warnings(excl, split, found, floor) if excl else []
         if not auth_relevant and not excl_relevant and not found:
@@ -232,8 +250,20 @@ def run_card(services: Services, notebook: OwnedNotebook, card: CardInput, rows:
         if auth_relevant:
             assert auth is not None
             evidence = list(auth.passages)
+            defining = defining_documents(split, not_covered, texts)
+            unlisted = embed_query(services, UNLISTED_QUERY) if defining else None
+
+            def add_unlisted_rule(ids: list[str], top_k: int) -> None:
+                known = {p.chunk_id for p in evidence}
+                rule = retrieve(services, ids, UNLISTED_QUERY, top_k, query_vector=unlisted).passages
+                evidence.extend(p for p in rule if p.chunk_id not in known)
+
+            if defining:
+                add_unlisted_rule(defining, UNLISTED_TOP_K)
             for source_id in referenced_documents(split, evidence):
                 evidence += search([source_id], top_k=1).passages
+                if defining:  # the guide's rule may point to the document that says whom to ask
+                    add_unlisted_rule([source_id], 1)
             task = _task(card, found, not_covered, unselected_only)
             result = run_template(services, card_template(), evidence, task=task, keep_uncited=True)
             output, citations = result.output, result.citations

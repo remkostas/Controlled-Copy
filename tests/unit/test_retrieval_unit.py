@@ -48,3 +48,12 @@ def test_tc_ret_001_fts_query_is_quoted_and_safe():
 
 def test_tc_ret_001_identifiers_are_extracted():
     assert extract_identifiers("Error GR-204 and SOP-INB-001, not 2026") == ["GR-204", "SOP-INB-001"]
+
+
+def test_tc_ret_005_codes_without_their_hyphen_are_recognised():
+    """Issue #61: people type GR299."""
+    for typed in ("GR299 what to do?", "GR 299 what to do?", "gr-299 what to do?", "the screen says gr299"):
+        assert extract_identifiers(typed) == ["GR-299"], typed
+        assert '"gr 299"' in fts_query(typed), typed
+    assert extract_identifiers("wait in 10 minutes, bay 12, serial AB12CD34, order X-GR299") == []
+    assert extract_identifiers("GR204, then SOP-INB-001") == ["GR-204", "SOP-INB-001"], "in order"

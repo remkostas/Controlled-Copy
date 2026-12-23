@@ -5,7 +5,7 @@ Real-model checks, run by hand (never in CI; a few cents per run). The runner dr
 | Set | Cases | What it checks |
 | :--- | :--- | :--- |
 | Generic | G-01 to G-06 | The NotebookLM path on a public 48-page PDF (NIST AI 100-1): answers, a refusal, citations, a Briefing |
-| Resolution Cards | E-01 to E-14 | Situations on the synthetic Inbound Operations workspace |
+| Resolution Cards | E-01 to E-17 | Situations on the synthetic Inbound Operations workspace. E-15 to E-17 (codes the way people type them) were added after the release below |
 | Reworded | H-01 to H-11 | Paraphrases written before their first run, so the card prompt was not tuned to them |
 
 Every check is mechanical, no model judging a model: answer or refusal as expected, every quote found word for word in its source, the expected pages and terms, and for cards the status, the documents used and excluded, and the actions a correct card must give and must not give.
