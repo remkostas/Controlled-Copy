@@ -1,4 +1,4 @@
-"""Studio outputs as Markdown, for "Copy as Markdown" and "Download .md".
+"""Studio outputs and chat answers as Markdown, for "Copy as Markdown" and "Download .md".
 
 Every statement keeps its citation numbers, and every number is listed with its source
 label and the exact verified quote, so the copy can be checked without the app.
@@ -89,6 +89,23 @@ def generic_markdown(output: dict[str, Any], created_at: str) -> str:
     lines += sections_md(output, empty="Nothing in the selected sources supports this section.")
     lines += citations_md(output)
     lines += footer_md(output, created_at)
+    return "\n".join(lines).strip() + "\n"
+
+
+def answer_markdown(turn: sqlite3.Row) -> str | None:
+    """Markdown for a chat turn, or None when it holds no answer (a refusal, or removed)."""
+    answer = json.loads(turn["answer_json"] or "{}")
+    if turn["status"] != "ok" or answer.get("kind") != "answer":
+        return None
+    lines = [f"# {clean(turn['question'])}", ""]
+    if turn["search_query"]:
+        lines += [f"Searched for: {clean(turn['search_query'])}", ""]
+    lines += [item_line(statement) for statement in answer.get("statements", [])]
+    lines += [
+        line for gap in answer.get("gaps", []) for line in ("", f"Not in the selected sources: {clean(gap)}")
+    ]
+    lines += citations_md(answer)
+    lines += footer_md(answer, turn["created_at"])
     return "\n".join(lines).strip() + "\n"
 
 

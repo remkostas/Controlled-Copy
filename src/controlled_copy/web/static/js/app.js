@@ -140,7 +140,7 @@
       await navigator.clipboard.writeText(await response.text());
       toast("Copied as Markdown.", true);
     } catch (error) {
-      toast("Copying did not work in this browser. Use Download .md instead.", false);
+      toast(["Copying did not work.", button.dataset.copyFallback].filter(Boolean).join(" "), false);
     }
   }
 

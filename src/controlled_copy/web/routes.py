@@ -44,7 +44,7 @@ from controlled_copy.web.deps import (
     same_origin,
     wants_json,
 )
-from controlled_copy.web.markdown import output_markdown
+from controlled_copy.web.markdown import answer_markdown, output_markdown
 from controlled_copy.web.security import (
     PRINT_CSP,
     SESSION_COOKIE,
@@ -154,7 +154,7 @@ def workspace_context(
         "nb": notebook,
         "sources": sources,
         "selected_ids": {s["id"] for s in sources},
-        "turns": views.turn_views(repo.list_turns(notebook)),
+        "turns": views.turn_views(notebook.id, repo.list_turns(notebook)),
         "outputs": [
             views.output_view(row, open_=i == 0, partials=partials)
             for i, row in enumerate(repo.list_outputs(notebook))
@@ -562,8 +562,22 @@ def ask_question(
                 "answer": result.answer,
             }
         )
-    turn = views.turn_view(result.turn_id, result.question, result.search_query, result.answer, result.status)
+    turn = views.turn_view(
+        notebook.id, result.turn_id, result.question, result.search_query, result.answer, result.status
+    )
     return render(request, "partials/turn.html", {"t": turn})
+
+
+@router.get("/notebooks/{notebook_id}/turns/{turn_id}.md")
+def answer_as_markdown(request: Request, notebook_id: str, turn_id: str, services: SessionDep) -> Response:
+    """A chat answer as Markdown (copy); only from the visitor's own notebook."""
+    notebook = owned_notebook(services, notebook_id)
+    turns = services.repo.list_turns(notebook) if notebook is not None else []
+    turn = next((t for t in turns if t["turn_id"] == turn_id), None)
+    text = answer_markdown(turn) if turn is not None else None
+    if text is None:
+        return PlainTextResponse("Not found.", status_code=404)
+    return Response(text, media_type="text/markdown; charset=utf-8", headers={"Cache-Control": "no-store"})
 
 
 @router.post("/notebooks/{notebook_id}/chat/clear")

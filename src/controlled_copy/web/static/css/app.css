@@ -1196,12 +1196,16 @@ details.paste > summary.btn {
 }
 .answer__foot {
   display: flex;
+  align-items: baseline;
   flex-wrap: wrap;
   gap: var(--sp-2) var(--sp-4);
   padding-top: var(--sp-3);
   border-top: 1px solid var(--border);
   font-size: var(--fs-xs);
   color: var(--text-muted);
+}
+.answer__copy {
+  margin: calc(-1 * var(--sp-1)) 0 0 auto;
 }
 .answer__gap {
   display: flex;
