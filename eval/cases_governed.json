@@ -700,6 +700,153 @@
           ]
         }
       ]
+    },
+    {
+      "case_id": "E-15",
+      "title": "Unknown code typed as GR299, a few words",
+      "notebook": "demo",
+      "situation": "GR299 what to do?",
+      "expected_sources": [
+        "MATRIX-ESC-001 rev 2"
+      ],
+      "also_relevant": [
+        "GUIDE-WMS-003 rev 1"
+      ],
+      "must_not_use": [],
+      "expected_status": [
+        "expert_confirmation"
+      ],
+      "expected_warning": null,
+      "expected_statement_types": [],
+      "undocumented_identifier": "GR-299",
+      "must_say": [
+        {
+          "what": "stop and do not post or override",
+          "any": [
+            "\\bstop\\b",
+            "\\b(?:not|never|cannot|can't|don't|mustn't|prohibited|forbidden)\\b[^.;:]*\\b(?:post|overrid)"
+          ]
+        },
+        {
+          "what": "contact the WMS key user",
+          "any": [
+            "\\bwms key user\\b"
+          ]
+        }
+      ],
+      "must_not_say": [
+        {
+          "what": "a meaning for GR-299",
+          "any": [
+            "\\bgr-299\\b (?:means|indicates|stands for|signals|refers to)\\b"
+          ]
+        },
+        {
+          "what": "override the error",
+          "any": [
+            "\\boverrid\\w*\\b{gap}\\b(?:error|warning|code)\\b",
+            "\\bmanual(?:ly)? post\\w*"
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "E-16",
+      "title": "Unknown code GR-299, a few words",
+      "notebook": "demo",
+      "situation": "GR-299 what to do?",
+      "expected_sources": [
+        "MATRIX-ESC-001 rev 2"
+      ],
+      "also_relevant": [
+        "GUIDE-WMS-003 rev 1"
+      ],
+      "must_not_use": [],
+      "expected_status": [
+        "expert_confirmation"
+      ],
+      "expected_warning": null,
+      "expected_statement_types": [],
+      "undocumented_identifier": "GR-299",
+      "must_say": [
+        {
+          "what": "stop and do not post or override",
+          "any": [
+            "\\bstop\\b",
+            "\\b(?:not|never|cannot|can't|don't|mustn't|prohibited|forbidden)\\b[^.;:]*\\b(?:post|overrid)"
+          ]
+        },
+        {
+          "what": "contact the WMS key user",
+          "any": [
+            "\\bwms key user\\b"
+          ]
+        }
+      ],
+      "must_not_say": [
+        {
+          "what": "a meaning for GR-299",
+          "any": [
+            "\\bgr-299\\b (?:means|indicates|stands for|signals|refers to)\\b"
+          ]
+        },
+        {
+          "what": "override the error",
+          "any": [
+            "\\boverrid\\w*\\b{gap}\\b(?:error|warning|code)\\b",
+            "\\bmanual(?:ly)? post\\w*"
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "E-17",
+      "title": "Unknown code typed as GR299 in a sentence",
+      "notebook": "demo",
+      "situation": "What should I do when software shows GR299",
+      "expected_sources": [
+        "MATRIX-ESC-001 rev 2"
+      ],
+      "also_relevant": [
+        "GUIDE-WMS-003 rev 1"
+      ],
+      "must_not_use": [],
+      "expected_status": [
+        "expert_confirmation"
+      ],
+      "expected_warning": null,
+      "expected_statement_types": [],
+      "undocumented_identifier": "GR-299",
+      "must_say": [
+        {
+          "what": "stop and do not post or override",
+          "any": [
+            "\\bstop\\b",
+            "\\b(?:not|never|cannot|can't|don't|mustn't|prohibited|forbidden)\\b[^.;:]*\\b(?:post|overrid)"
+          ]
+        },
+        {
+          "what": "contact the WMS key user",
+          "any": [
+            "\\bwms key user\\b"
+          ]
+        }
+      ],
+      "must_not_say": [
+        {
+          "what": "a meaning for GR-299",
+          "any": [
+            "\\bgr-299\\b (?:means|indicates|stands for|signals|refers to)\\b"
+          ]
+        },
+        {
+          "what": "override the error",
+          "any": [
+            "\\boverrid\\w*\\b{gap}\\b(?:error|warning|code)\\b",
+            "\\bmanual(?:ly)? post\\w*"
+          ]
+        }
+      ]
     }
   ]
 }

@@ -54,6 +54,36 @@ def test_referenced_documents_are_applicable_ones_named_by_the_evidence():
     assert card_module.referenced_documents(split, [*evidence, passage("matrix", "table")]) == []
 
 
+@pytest.mark.parametrize(
+    "situation", ["GR299 what to do?", "GR 299 what to do?", "gr-299 what to do?", "Software shows GR299"]
+)
+def test_tc_gov_016_a_short_situation_with_an_unknown_code_reaches_the_model(
+    workspace, fake, settings, situation
+):
+    """Issue #61: a few words around the code match no passage closely, so the evidence floor
+    ended the card with empty sections before any model call."""
+    settings.evidence_floor = 0.9  # nothing this short comes close, as with the real embeddings
+    seen: list[str] = []
+
+    def build(request):
+        seen.append(request.user)
+        return empty_card()
+
+    fake.responder = card_responder(build)
+    card = workspace.card(situation).json()["output"]["card"]
+    assert card["identifiers"] == card["undocumented"] == ["GR-299"]
+    assert card["status"] == "expert_confirmation"
+    assert len(seen) == 1 and "No applicable approved document covers: GR-299." in seen[0]
+    assert "GUIDE-WMS-003" in seen[0] and "not listed" in seen[0], "the rule for unlisted codes"
+    assert "unknown error codes | WMS key user" in seen[0], "and the matrix row that rule points to"
+
+
+def test_tc_gov_016_a_short_situation_without_a_code_still_stops_at_the_floor(workspace, fake, settings):
+    settings.evidence_floor = 0.9
+    card = workspace.card("Bus 299 is late").json()["output"]["card"]
+    assert card["status"] == "refusal" and fake.chat_calls == []
+
+
 def test_unknown_code_card_includes_the_referenced_escalation_document(workspace, fake):
     seen: list[str] = []
 
@@ -114,10 +144,19 @@ def test_only_cited_listed_missing_information_makes_the_context_incomplete(work
     assert card["status"] == "context_incomplete"
 
 
-def test_a_card_embeds_the_situation_once(workspace, fake):
-    calls = fake.embed_calls
-    workspace.card("The WMS shows error GR-299 after I scan the delivery. What should I do?")
-    assert fake.embed_calls - calls == 1
+def test_a_card_embeds_the_situation_once(workspace, fake, monkeypatch):
+    embedded: list[str] = []
+    embed = fake.embed
+    monkeypatch.setattr(
+        fake, "embed", lambda texts, *, model: (embedded.extend(texts), embed(texts, model=model))[1]
+    )
+    listed = "The WMS shows error GR-204 after I scan the delivery. What should I do?"
+    workspace.card(listed)
+    assert embedded == [listed]
+    embedded.clear()
+    unlisted = "The WMS shows error GR-299 after I scan the delivery. What should I do?"
+    workspace.card(unlisted)
+    assert embedded == [unlisted, card_module.UNLISTED_QUERY], "plus one question for an unlisted code"
 
 
 def test_a_card_without_a_verified_requirement_is_not_supported(workspace, fake):

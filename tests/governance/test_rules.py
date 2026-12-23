@@ -171,6 +171,13 @@ def test_tc_gov_005_undocumented_means_a_known_family_without_this_code():
 
 def test_tc_gov_005_identifiers_ignore_case():
     assert rules.identifiers("The WMS shows gr-299, then Gr-204 and a-14.") == ["GR-299", "GR-204", "A-14"]
+
+
+def test_tc_gov_016_codes_without_a_hyphen_count_only_in_a_known_family():
+    """Issue #61: GR299 is a code because the documents define GR- codes; PO 4711 is not."""
+    text = "Gate shows gr299 and GR 204 for PO 4711, order AB12."
+    assert rules.identifiers(text) == []
+    assert rules.identifiers(text, {"GR", "SOP-INB"}) == ["GR-299", "GR-204"]
     assert rules.documented_in("GR-204", {"s1": "see gr-204 in the guide"}) == ["s1"]
 
 

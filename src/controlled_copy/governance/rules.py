@@ -15,6 +15,8 @@ from dataclasses import dataclass, field
 from datetime import date
 from typing import Any
 
+from controlled_copy.codes import loose_codes
+
 # Error codes and document IDs (GR-204, SOP-INB-001) and location codes (A-14, OD-01, Q-01).
 IDENTIFIER = re.compile(r"\b(?:[A-Z]{2,}(?:-[A-Z0-9]+)*-\d{2,}|[A-Z]{1,3}-\d{2,3})\b", re.IGNORECASE)
 REVISION_PART = re.compile(r"\d+|[A-Za-z]+")
@@ -217,9 +219,13 @@ def _exclusion_reason(doc: Document, context: Context) -> str | None:
     return None
 
 
-def identifiers(text: str) -> list[str]:
-    """Codes in the text, upper-cased ('gr-299' is GR-299), in order of first appearance."""
-    return list(dict.fromkeys(match.group(0).upper() for match in IDENTIFIER.finditer(text)))
+def identifiers(text: str, families: Iterable[str] = ()) -> list[str]:
+    """Codes in the text, upper-cased ('gr-299' is GR-299), in order of first appearance. A code
+    typed without its hyphen (GR299, "GR 299") counts when its family is one of `families`."""
+    known = set(families)
+    found = [(m.start(), m.group(0).upper()) for m in IDENTIFIER.finditer(text)]
+    found += [(start, code) for start, code in loose_codes(text) if family(code) in known]
+    return list(dict.fromkeys(code for _, code in sorted(found)))
 
 
 def documented_in(identifier: str, texts: dict[str, str]) -> list[str]:
@@ -233,6 +239,14 @@ def family(identifier: str) -> str:
     return identifier.rsplit("-", 1)[0]
 
 
+def code_families(texts: dict[str, str], result: Split) -> set[str]:
+    """The code families the controlled documents define, whichever of them apply."""
+    controlled = [d.source_id for d in result.authoritative] + [
+        d.source_id for d, _ in result.excluded.values() if d.origin != "none"
+    ]
+    return {family(i) for sid in controlled for i in identifiers(texts.get(sid, ""))}
+
+
 def undocumented(
     found: Sequence[str], texts: dict[str, str], result: Split, applicable: Iterable[str] | None = None
 ) -> list[str]:
@@ -244,10 +258,7 @@ def undocumented(
     `result` is the whole notebook's split, so the families do not depend on what is selected;
     `applicable` (default: every authoritative document) limits which documents may cover a
     code, for example to the selected ones."""
-    controlled = [d.source_id for d in result.authoritative] + [
-        d.source_id for d, _ in result.excluded.values() if d.origin != "none"
-    ]
-    families = {family(i) for sid in controlled for i in identifiers(texts.get(sid, ""))}
+    families = code_families(texts, result)
     covering = result.authoritative_ids() if applicable is None else list(applicable)
     covered_texts = {sid: texts[sid] for sid in covering if sid in texts}
     return [i for i in found if family(i) in families and not documented_in(i, covered_texts)]

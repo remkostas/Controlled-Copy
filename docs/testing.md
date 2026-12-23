@@ -77,6 +77,7 @@ Expected results are written as observable outcomes. "Fake" means the fake model
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | FR-RET-01 | Hybrid search with rank fusion | TC-RET-001 | unit | Ranked lists from full-text and vector search | Fused order matches the reciprocal-rank formula |
 | FR-RET-02 | Exact terms found by full-text search | TC-RET-002 | integration | Question containing a code that appears once | That chunk is in the top results |
+| FR-RET-05 | Codes typed without their hyphen are found | TC-RET-005 | unit | GR299, "GR 299", gr-299; "in 10 minutes", serial numbers | Searched as GR-299; ordinary words and serial numbers are not codes |
 | FR-RET-04 | A second source does not hide a passage found before | TC-RET-004 | unit, integration | A quote found by meaning only; then a second PDF with eight pages that share words with the question (issue #67) | The best two hits of each search are added to the top six when missing, and none of the six is lost; the same question gets the same quote |
 | FR-RET-03 | Evidence floor refuses before answer generation (the question itself is embedded) | TC-RET-003 | integration | Off-topic question | Refusal; no generation call |
 
@@ -164,6 +165,7 @@ Expected results are written as observable outcomes. "Fake" means the fake model
 | FR-GOV-06 | Statement types enforced | TC-GOV-007 | unit | Fake card with a "requirement" whose quote fails, or whose source is excluded | Downgraded to inference or missing evidence |
 | FR-GOV-07 | Status precedence | TC-GOV-008 | unit | Combinations of conflict, unknown source, missing info, all supported | Primary status follows the fixed precedence in `governance/rules.py` |
 | FR-GOV-08 | Uploaded metadata marked as asserted | TC-GOV-009 | integration | Upload Markdown claiming approved status | Badge shows "asserted by uploader" |
+| FR-GOV-15 | A code is recognised the way people type it, also in a few words | TC-GOV-016 | unit, integration | "GR299 what to do?", "GR 299", "gr-299"; other capitals with numbers (PO 4711); a short situation without a code (issue #61) | Read as GR-299 when the documents define GR- codes; the model gets the guide's rule for unlisted codes and the card asks for expert confirmation; without a code the evidence floor still applies |
 | FR-GOV-09 | Context bar filters by site, role and date | TC-GOV-010 | integration | Set the date before an effective date; leave the date empty at 00:30 in Germany | That document becomes excluded with the reason "not yet effective"; an empty date means today in Germany, like the chat |
 | FR-UI-03 | Journey B end to end | TC-UI-004 | e2e | Open workspace, run scenarios 1, 5, 6, open evidence, Reset | Every step works in a real browser |
 
@@ -197,7 +199,7 @@ Replaces the persona switcher planned earlier (never built; Remko asked for a mo
 
 ### Evaluation (real model, published as measured)
 
-G-01 to G-06 (generic path), E-01 to E-14 and H-01 to H-11 (governed path), specified in `eval/README.md` and the case files next to it. Marker `eval`, run by hand, never in CI. The release results are summarised in `eval/README.md`.
+G-01 to G-06 (generic path), E-01 to E-17 and H-01 to H-11 (governed path), specified in `eval/README.md` and the case files next to it. Marker `eval`, run by hand, never in CI. The release results are summarised in `eval/README.md`.
 
 The scorer itself is tested offline with hand-made responses, so a pass cannot come from the right words in a quote next to a wrong statement:
 

@@ -17,6 +17,7 @@ from typing import Any
 
 import numpy as np
 
+from controlled_copy.codes import loose_codes
 from controlled_copy.ingestion.pipeline import embed_texts
 from controlled_copy.services import Services
 
@@ -171,6 +172,11 @@ def fts_query(text: str) -> str:
         quoted = '"' + phrase.replace('"', "") + '"'
         if quoted not in terms:
             terms.append(quoted)
+    # GR299 also searches for "gr 299", which is how the index holds GR-299.
+    for _, code in loose_codes(text):
+        quoted = '"' + code.replace("-", " ").lower() + '"'
+        if quoted not in terms:
+            terms.insert(0, quoted)
     return " OR ".join(terms[:40])
 
 
@@ -195,7 +201,10 @@ def select_top(rankings: list[list[int]], top_k: int) -> list[tuple[int, float]]
 
 
 def extract_identifiers(text: str) -> list[str]:
-    return list(dict.fromkeys(match.group(0).upper() for match in IDENTIFIER.finditer(text)))
+    """Codes in the text, with GR299 and "GR 299" read as GR-299. A wrong guess ("HTTP 404") does
+    no harm: a code only counts once a passage contains it."""
+    found = [(m.start(), m.group(0).upper()) for m in IDENTIFIER.finditer(text)]
+    return list(dict.fromkeys(code for _, code in sorted(found + loose_codes(text))))
 
 
 def embed_query(services: Services, query: str) -> np.ndarray:
