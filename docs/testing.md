@@ -151,6 +151,11 @@ Expected results are written as observable outcomes. "Fake" means the fake model
 | FR-UI-11 | A lost connection is reported | TC-UI-011 | e2e | Go offline, ask a question, go online, press Enter again | A message says nothing was sent; the question stays in the box; the retry is answered; the message does not claim the request was not processed |
 | FR-UI-12 | The Sources and Studio panels can be collapsed | TC-UI-012 | e2e | Collapse at 1366 px, reload, expand; collapse, then open a citation; switch to a phone width | The chat gains the room and the choice is kept; a citation shows the panel again; no collapse in the tab layout; expanding after Studio was widened still leaves the chat its room; a double-click reset of the Sources width after that also leaves the chat its room; Studio collapses the same way, is kept after a reload, and both can be collapsed at once; each toggle sits on its panel's inner edge, at the same distance from it |
 | FR-UI-13 | Confirmations in the app's own dialog | TC-UI-013 | e2e | New chat: Cancel, Escape, then confirm; delete a source | The question in a dialog of the page, Cancel focused first, the action named on its button; Cancel and Escape change nothing; no browser dialog appears in any test |
+| FR-UI-14 | An uncovered question is refused in a real browser | TC-UI-014 | e2e | A question outside the source | The refusal, no answer, no citation, no model call |
+| FR-UI-15 | Deselecting a source limits answers to the others | TC-UI-015 | e2e | Two sources, deselect one, ask | Citations only to the selected source |
+| FR-UI-16 | A deleted source is gone in a real browser | TC-UI-016 | e2e | Two sources, delete one, ask, reload | Gone from the list and the count, no new citation to it |
+| FR-UI-17 | A rejected upload says why | TC-UI-017 | e2e | An unsupported file, a fake PDF, a file above the size limit | A clear message; the notebook is unchanged, also after a reload |
+| FR-UI-18 | A second source keeps the answer in a real browser | TC-UI-018 | e2e | The two PDFs of TC-RET-004, New chat, the same question | The same source is cited |
 
 ### Governance (stage 2)
 
