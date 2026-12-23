@@ -175,6 +175,7 @@ Expected results are written as observable outcomes. "Fake" means the fake model
 | FR-GOV-15 | A code is recognised the way people type it, also in a few words | TC-GOV-016 | unit, integration | "GR299 what to do?", "GR 299", "gr-299"; other capitals with numbers (PO 4711); a short situation without a code (issue #61) | Read as GR-299 when the documents define GR- codes; the model gets the guide's rule for unlisted codes and the card asks for expert confirmation; without a code the evidence floor still applies |
 | FR-GOV-09 | Context bar filters by site, role and date | TC-GOV-010 | integration | Set the date before an effective date; leave the date empty at 00:30 in Germany | That document becomes excluded with the reason "not yet effective"; an empty date means today in Germany, like the chat |
 | FR-UI-03 | Journey B end to end | TC-UI-004 | e2e | Open workspace, run scenarios 1, 5, 6, open evidence, Reset | Every step works in a real browser |
+| FR-UI-19 | The Resolution Card form starts with your own situation | TC-UI-019 | e2e | Open the form; choose an example; edit the text; choose the same example again | The situation field comes first, the examples below it; an example fills the field; an edit clears the choice, so the same example can be chosen again |
 
 ### Reversibility (all layers)
 
