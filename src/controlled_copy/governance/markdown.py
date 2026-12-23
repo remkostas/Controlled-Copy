@@ -20,6 +20,7 @@ def card_markdown(output: dict[str, Any], created_at: str) -> str:
     lines = [
         "# Resolution Card",
         "",
+        *([f"> **Outdated.** {clean(output['outdated'])}", ""] if output.get("outdated") else []),
         f"**Status: {clean(card.get('status_label'))}**",
         "",
         *[f"- {clean(reason)}" for reason in card.get("reasons", [])],

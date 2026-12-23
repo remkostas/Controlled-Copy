@@ -14,6 +14,7 @@
       </button>
       <p class="source__meta">{{ s.kind_label }} · {{ s.size_label }}</p>
       {{ source_badges(s) }}
+      {% for partial in ui.source_partials %}{% include partial %}{% endfor %}
       {% for w in s.warnings %}
       <p class="source__warn">{{ icon('triangle-alert') }}<span>{{ w }}</span></p>
       {% endfor %}

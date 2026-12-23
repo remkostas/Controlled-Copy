@@ -1,4 +1,7 @@
 {% from "partials/macros.html" import cites %}
+{% if o.kind == 'ok' and o.extra.get('outdated') %}
+<p class="notice notice--warn output__outdated" role="note">{{ icon('triangle-alert') }}<span><strong>Outdated.</strong> {{ o.extra.outdated }}</span></p>
+{% endif %}
 {% if o.kind == 'ok' and o.partial %}
 {% include o.partial %}
 {% elif o.kind == 'ok' %}

@@ -168,6 +168,7 @@ def workspace_context(
         "ui": {
             "topbar_partials": list(request.app.state.registry.topbar_partials),
             "chat_partials": list(request.app.state.registry.chat_partials),
+            "source_partials": list(request.app.state.registry.source_partials),
             "upload_partials": list(request.app.state.registry.upload_partials),
             "studio_actions": studio_actions(request),
         },
@@ -383,7 +384,13 @@ def _source_list_response(
     sources = [views.source_view(row) for row in services.repo.list_sources(notebook)]
     limits = limits_view(services.settings)
     html = fragment(
-        request, "partials/source_list.html", {"sources": sources, "selected_ids": selected | {new_id}}
+        request,
+        "partials/source_list.html",
+        {
+            "sources": sources,
+            "selected_ids": selected | {new_id},
+            "ui": {"source_partials": request.app.state.registry.source_partials},
+        },
     )
     count = fragment(request, "partials/source_count.html", {"count": len(sources), "limits": limits})
     intro = fragment(

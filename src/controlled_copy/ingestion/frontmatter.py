@@ -82,7 +82,7 @@ _DOCUMENT_ID = re.compile(r"[A-Za-z0-9][A-Za-z0-9._-]{0,63}")
 
 
 def from_form(fields: dict[str, str | None]) -> dict[str, Any] | None:
-    """Document-control metadata typed into the upload form, validated like front matter.
+    """Document-control metadata typed into the upload or edit form, validated like front matter.
 
     Returns None when every field is empty (the file's own front matter then applies).
     Raises ValueError with a user-facing message for a value the rules cannot use."""

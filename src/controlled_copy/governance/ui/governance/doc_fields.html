@@ -1,0 +1,35 @@
+{# The document-control fields, for a new source (prefix 'doc') and for editing one. #}
+{% macro doc_fields(prefix, m={}) %}
+    <div class="field">
+      <label for="{{ prefix }}-id">Document ID</label>
+      <input class="input" id="{{ prefix }}-id" name="doc_document_id" value="{{ m.get('document_id') or '' }}" maxlength="64" placeholder="for example SOP-001" autocomplete="off">
+    </div>
+    <div class="doc-control__pair">
+      <div class="field">
+        <label for="{{ prefix }}-revision">Revision</label>
+        <input class="input" id="{{ prefix }}-revision" name="doc_revision" value="{{ m.get('revision') or '' }}" maxlength="20" placeholder="1" autocomplete="off">
+      </div>
+      <div class="field">
+        <label for="{{ prefix }}-status">Status</label>
+        <select class="input" id="{{ prefix }}-status" name="doc_status">
+          <option value="">none</option>
+          <option value="approved"{% if m.get('status') == 'approved' %} selected{% endif %}>approved</option>
+          <option value="draft"{% if m.get('status') == 'draft' %} selected{% endif %}>draft</option>
+          <option value="obsolete"{% if m.get('status') == 'obsolete' %} selected{% endif %}>obsolete</option>
+        </select>
+      </div>
+    </div>
+    {# A date field needs more room than half the Sources column: one field per row. #}
+    <div class="field">
+      <label for="{{ prefix }}-effective">Effective from</label>
+      <input class="input" id="{{ prefix }}-effective" name="doc_effective_from" value="{{ m.get('effective_from') or '' }}" type="date">
+    </div>
+    <div class="field">
+      <label for="{{ prefix }}-site">Site</label>
+      <input class="input" id="{{ prefix }}-site" name="doc_site" value="{{ m.get('site') or '' }}" maxlength="40" placeholder="site code, or all" autocomplete="off">
+    </div>
+    <div class="field">
+      <label for="{{ prefix }}-roles">Roles (comma-separated, empty for every role)</label>
+      <input class="input" id="{{ prefix }}-roles" name="doc_roles" value="{{ (m.get('applicable_roles') or [])|join(', ') }}" maxlength="400" placeholder="for example operator, supervisor" autocomplete="off">
+    </div>
+{% endmacro %}
