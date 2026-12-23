@@ -26,6 +26,17 @@ SQLite in WAL mode with foreign keys on and `secure_delete` on, so deleted rows 
 - Uploaded files: type decided by content, size and page limits, PDF parsing in a separate process with a time and memory limit.
 - Logs: IDs, sizes, durations, token counts and status only. Never document text, questions or answers.
 
+## Patterns
+
+| Pattern | Where | Why |
+| :--- | :--- | :--- |
+| Ports and adapters, for the models | The `ModelProvider` interface in `providers/base.py`; `openrouter.py` and `fake.py` implement it | The provider can change without touching the answer logic, and the whole test suite runs offline without a key |
+| Repository, for the data | The core's SQL is in `storage/repo.py`; a layer keeps the SQL for its own tables | Moving the core to another database changes one package, and every query is scoped to its owner in one place |
+| Plugin registry, for the optional layers | `plugins.py`, loaded by feature flag in `app.py` (ADR-001 below) | The core never imports a layer, so a layer can be switched off or removed |
+| Layered structure | `web/` calls `answering/`, `studio/` and `ingestion/`; `answering/` and `studio/` call `retrieval/`; data goes through `storage/` | The answer logic can be tested without a browser or HTTP |
+| Domain rules apart from the model | `governance/rules.py`: which document applies and which status a card gets, with no model call | The decisions that matter most are predictable and can be tested case by case |
+| A failing test before a fix | The rule in [AGENTS.md](../AGENTS.md) | It proves that the test catches the bug, and keeps it from coming back |
+
 ## Decision record ADR-001: module layout and the plugin registration point
 
 **Status:** Proposed by Claude Code during the first build night; accepted by Remko when he reviewed and merged Stage 1

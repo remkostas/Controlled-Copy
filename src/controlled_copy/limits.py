@@ -58,7 +58,10 @@ DAILY_LIMIT_MESSAGE = (
 
 
 class AccessLimiter:
-    """Failed access-code attempts per client address, in memory and bounded in size."""
+    """Failed access-code attempts per client address, in memory and bounded in size.
+
+    Hand-written on purpose (D-055): the `limits` library, also used by slowapi, has the same
+    sliding window but no upper bound on how many addresses its in-memory storage tracks."""
 
     MAX_TRACKED = 10_000
 
