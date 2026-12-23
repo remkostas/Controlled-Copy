@@ -1,5 +1,5 @@
 # Weekly pull requests for newer CI actions and for new image versions in the Dockerfile and
-# compose.yml (for example a new Caddy minor release). Patch-level fixes within a tag arrive
+# caddy/Dockerfile, and for the Go modules Caddy is built from. Patch-level fixes within a tag arrive
 # with every `build --pull`, which the deployment guide uses. Python dependencies are locked
 # with hashes by uv (`uv pip compile --upgrade --generate-hashes`), see the README.
 version: 2
@@ -12,7 +12,11 @@ updates:
     directory: /
     schedule:
       interval: weekly
-  - package-ecosystem: docker-compose
-    directory: /
+  - package-ecosystem: docker
+    directory: /caddy
+    schedule:
+      interval: weekly
+  - package-ecosystem: gomod
+    directory: /caddy
     schedule:
       interval: weekly
