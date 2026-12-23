@@ -38,7 +38,8 @@ services:
       - internal
 
   caddy:
-    image: caddy:2.11
+    build: ./caddy
+    image: controlled-copy-caddy:latest
     environment:
       SITE_ADDRESS: ${SITE_ADDRESS:-localhost}
     ports:

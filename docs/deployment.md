@@ -40,14 +40,13 @@ Compose runs the app in deploy mode unless `.env` sets `APP_MODE` (leave it out 
 ## 4. Start
 
 ```
-docker compose pull --ignore-buildable
 docker compose build --pull
 docker compose up -d --wait
 docker compose images
 curl -fsS https://<site>/healthz
 ```
 
-Expected: both containers running, the app `healthy`, and `{"status":"ok"}` from the health check (`-f` makes curl fail loudly on any error status). `pull --ignore-buildable` fetches the newest Caddy image; `build --pull` rebuilds the app on the newest Python base; `docker compose images` records which images now run. If the certificate fails, check the DNS record (not proxied) and then `docker compose restart caddy`.
+Expected: both containers running, the app `healthy`, and `{"status":"ok"}` from the health check (`-f` makes curl fail loudly on any error status). `build --pull` builds the app on the newest Python base, and Caddy from its locked Go modules (`caddy/`) with the newest Go patch release; `docker compose images` records which images now run. If the certificate fails, check the DNS record (not proxied) and then `docker compose restart caddy`.
 
 ## 5. Checks after the first start
 
@@ -64,10 +63,10 @@ Then the image scan, as one block:
 (
   trap 'rm -f /tmp/scan.tar' EXIT
   failed=0
-  for image in controlled-copy:latest caddy:2.11; do
+  for image in controlled-copy:latest controlled-copy-caddy:latest; do
     rm -f /tmp/scan.tar
     if docker save "$image" -o /tmp/scan.tar \
-      && docker run --rm -v /tmp/scan.tar:/image.tar:ro aquasec/trivy:0.75.0@sha256:af6acf9a6b85dfe389a1941505c0ce9efef52a4719635e1a962f022a3d855daa image --input /image.tar --scanners vuln --severity HIGH,CRITICAL --ignore-unfixed --exit-code 1; then
+      && docker run --rm -v /tmp/scan.tar:/image.tar:ro aquasec/trivy:0.77.0@sha256:6c905f47039ccead7e05e9c452b9a880e02d5a410d7eb6b70fa71fd9f7f54a36 image --input /image.tar --scanners vuln --severity HIGH,CRITICAL --ignore-unfixed --exit-code 1; then
       echo "$image: clean"
     else
       echo "$image: NOT CLEAN (findings above, or the save or the scan failed)"
@@ -90,7 +89,7 @@ TC-LIVE-001 checks health, headers, TLS and the HTTP redirect without model call
 
 ## 6. Operating it
 
-- **Update:** `git pull && docker compose pull --ignore-buildable && docker compose build --pull && docker compose up -d --wait`, then the image scan from section 5. Do it at least monthly so Caddy, the Python base and the Debian packages pick up security fixes (a plain `build --pull` refreshes only the app's base, not Caddy).
+- **Update:** `git pull && docker compose build --pull --no-cache && docker compose up -d --wait`, then the image scan from section 5. Do it at least monthly so Caddy, Go, the Python base and the Debian and Alpine packages pick up security fixes (without `--no-cache`, a cached layer can keep old system packages).
 - **Uptime:** an external monitor (any uptime service) on `https://<site>/healthz`. Compose restarts a container that exits, not one that is up but unhealthy, so the monitor is what tells you.
 - **Logs:** `docker compose logs --tail 100 app`. Logs are content-free (event names, hashed session IDs, route templates, sizes, durations); the app server keeps no access log, so no URLs or client addresses; Caddy writes no access log either. Docker keeps at most 30 MB per container.
 - **Storage:** raw uploads are limited per visitor and in total (`MAX_VISITOR_UPLOAD_MB`, `MAX_TOTAL_UPLOAD_MB`), and nothing is accepted that would leave the volume with less than `MIN_FREE_DISK_MB` free, counting the file and an estimate of what the database grows by; the check runs before any embedding call and again inside the write. Viewing keeps working.

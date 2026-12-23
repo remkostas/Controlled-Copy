@@ -80,7 +80,7 @@ def test_the_image_scan_passes_only_when_both_images_are_clean(tmp_path):
         "save controlled-copy:latest",
         "run --rm",
         "archive present",
-        "save caddy:2.11",
+        "save controlled-copy-caddy:latest",
         "run --rm",
         "archive present",
     ], "each scan read a freshly saved archive; the stub answered every call, so nothing real ran"
@@ -98,7 +98,7 @@ def test_a_failed_scan_or_save_fails_the_block(tmp_path, save_status, scan_statu
     failed = run_scan(tmp_path, save_status=save_status, scan_statuses=scan_statuses)
     assert "SCAN FAILED" in failed.stdout and "SCAN PASSED" not in failed.stdout
     assert failed.returncode != 0, "a failed scan must not exit 0"
-    assert "caddy:2.11: NOT CLEAN" in failed.stdout
+    assert "controlled-copy-caddy:latest: NOT CLEAN" in failed.stdout
     assert ("controlled-copy:latest: clean" in failed.stdout) == clean_first
     assert not (tmp_path / "scan.tar").exists(), "the saved image is removed afterwards"
 
