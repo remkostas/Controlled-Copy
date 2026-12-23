@@ -5,26 +5,30 @@ Real-model checks, run by hand (never in CI; a few cents per run). The runner dr
 | Set | Cases | What it checks |
 | :--- | :--- | :--- |
 | Generic | G-01 to G-06 | The NotebookLM path on a public 48-page PDF (NIST AI 100-1): answers, a refusal, citations, a Briefing |
-| Resolution Cards | E-01 to E-17 | Situations on the synthetic Inbound Operations workspace. E-15 to E-17 (codes the way people type them) were added after the release below |
+| Resolution Cards | E-01 to E-17 | Situations on the synthetic Inbound Operations workspace. E-15 to E-17 (codes the way people type them) were added in December 2026 |
 | Reworded | H-01 to H-11 | Paraphrases written before their first run, so the card prompt was not tuned to them |
 
 Every check is mechanical, no model judging a model: answer or refusal as expected, every quote found word for word in its source, the expected pages and terms, and for cards the status, the documents used and excluded, and the actions a correct card must give and must not give.
 
-## Results on the release
+## Newest results
 
-Commit `535a152`, 2026-10-08, GPT-6 Luna with the deployed settings:
+2026-12-23, GPT-6 Luna with the default settings:
 
-| Set | Result | Note |
-| :--- | :--- | :--- |
-| Generic | 6 of 6 | |
-| Resolution Cards | 13 of 14 | E-09 (a damaged delivery without detail) chose "expert confirmation required" instead of "context incomplete": the more cautious status |
-| Reworded | 11 of 11 | |
+| Set | Result | Commit | Note |
+| :--- | :--- | :--- | :--- |
+| Generic | 6 of 6 | `aa2a9ed` | [Result file](results/2026-12-23_134650-openai_gpt-6-luna-generic.md). The only later code change is the status rule for Resolution Cards |
+| Resolution Cards | 15 of 17 | `f9f2fa8` | [Result file](results/2026-12-23_154215-openai_gpt-6-luna-governed.md). E-05 (unreadable barcode) and E-14 (tolerance figures) chose "context incomplete" instead of "supported" |
+| Reworded | 10 of 11 | `f9f2fa8` | [Result file](results/2026-12-23_154128-openai_gpt-6-luna-holdout.md). H-07 (barcode, draft revision) chose "context incomplete" instead of "supported" |
 
-The same question can get a different card from one run to the next; E-09 passed on earlier commits. A pass means the expected sources, quotes and actions are there, not that a person confirmed every statement, and the sets are small, so the numbers are indicative. Each run writes a file with every case, every check, the commit and a hash of the case file; the files of the runs above are kept with [commit `6043168`](https://github.com/remkostas/Controlled-Copy/tree/6043168b0d4a7831c496c1119267f1589769d262/eval/results), and the runs made during development are in the Git history.
+In all three misses the card held the required actions, and the model also listed a fact that the situation did not raise. That is a more cautious status, and a known weak spot: the same question can get a different card from one run to the next.
+
+An earlier run that day, on `aa2a9ed`, scored [15 of 17](results/2026-12-23_134804-openai_gpt-6-luna-governed.md) and [11 of 11](results/2026-12-23_134737-openai_gpt-6-luna-holdout.md), with other misses: E-01 and E-09. Repeated ten times each, E-01 passed every time and E-09 three times ([repeats](results/2026-12-23-repeats-E-01-E-09.md)). E-09 showed a mistake in the status rule, which `f9f2fa8` corrects (D-059).
+
+A pass means the expected sources, quotes and actions are there, not that a person confirmed every statement, and the sets are small, so the numbers are indicative. Each run writes a file with every case, every check, the commit and a hash of the case file; the October 2026 release (commit `535a152`: 6 of 6, 13 of 14 and 11 of 11) is kept with [commit `6043168`](https://github.com/remkostas/Controlled-Copy/tree/6043168b0d4a7831c496c1119267f1589769d262/eval/results), and the runs made during development are in the Git history.
 
 ## Run it
 
-Needs `OPENROUTER_API_KEY` in `.env`. Results go to `eval/results/` (not committed).
+Needs `OPENROUTER_API_KEY` in `.env`. Results go to `eval/results/`; only the published ones are committed.
 
 ```
 python eval/run_eval.py generic
