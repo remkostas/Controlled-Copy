@@ -104,6 +104,10 @@ def ask(services: Services, notebook: OwnedNotebook, question: str, selected_ids
             search_query = None if _same_question(rewritten, question) else rewritten
         query = search_query or question
         retrieval = retrieve(services, source_ids, query)
+        if search_query and not retrieval.above_floor(settings.evidence_floor):
+            # The rewrite may have lost the words that match (#67): search the question as typed
+            # too. The model still gets the rewrite, the only one that is complete on its own.
+            retrieval = retrieve(services, source_ids, question)
         if not retrieval.above_floor(settings.evidence_floor):
             answer = refusal(len(source_ids), query, None)
             log_event(
