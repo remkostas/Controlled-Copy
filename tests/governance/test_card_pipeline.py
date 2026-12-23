@@ -175,6 +175,25 @@ def test_a_card_without_a_verified_requirement_is_not_supported(workspace, fake)
     assert card["reasons"] == ["no applicable approved instruction was found"]
 
 
+def test_tc_gov_008_only_a_missing_fact_is_context_incomplete(workspace, fake):
+    """The card quotes the approved instruction that needs the fact, so it must not say that no
+    approved instruction was found (evaluation case E-09)."""
+
+    def build(request):
+        pid, quote = passage_with(request, "If the product itself is visibly damaged")
+        cite = [{"passage_id": pid, "quote": quote}]
+        return empty_card(
+            missing_information=[
+                {"type": "missing_evidence", "text": "Is the product itself damaged?", "citations": cite}
+            ]
+        )
+
+    fake.responder = card_responder(build)
+    card = workspace.card("The delivery is damaged.").json()["output"]["card"]
+    assert card["status"] == "context_incomplete"
+    assert card["reasons"] == ["1 piece of information missing"]
+
+
 def test_conflict_between_documents_without_ids_counts(visitor, fake, settings):
     first = b"---\nstatus: approved\neffective_from: 2026-01-01\nsite: all\n---\n# Dock rule A\n\nRefuse every damaged pallet at the dock.\n"
     second = b"---\nstatus: approved\neffective_from: 2026-01-01\nsite: all\n---\n# Dock rule B\n\nAccept every damaged pallet at the dock.\n"
