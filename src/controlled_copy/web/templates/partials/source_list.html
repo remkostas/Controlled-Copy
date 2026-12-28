@@ -6,7 +6,7 @@
 </label>
 <ul class="source-list" id="source-list">
   {% for s in sources %}
-  <li class="source" id="source-{{ s.id }}">
+  <li class="source" id="source-{{ s.id }}" data-source-title="{{ s.title }}" data-source-kind="{{ s.kind_label }}">
     <input type="checkbox" name="source_ids" value="{{ s.id }}" aria-label="Use {{ s.title }} for questions" {% if s.id in selected_ids %}checked{% endif %}>
     <div class="source__main">
       <button type="button" class="source__title" hx-get="/sources/{{ s.id }}" hx-target="#viewer-slot" hx-swap="innerHTML">

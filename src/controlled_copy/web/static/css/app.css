@@ -832,6 +832,23 @@ details.paste > summary::-webkit-details-marker {
 details.paste > summary.btn {
   width: 100%;
 }
+.source-filters {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 0.8fr) auto;
+  gap: var(--sp-2);
+  align-items: end;
+  margin: var(--sp-2) 0;
+}
+.source-filters .field { min-width: 0; }
+.source-filters .field label { display: block; margin-bottom: var(--sp-1); font-size: var(--fs-xs); }
+.source-filters .input { width: 100%; min-width: 0; }
+.source-filters__clear { white-space: nowrap; }
+.source-filter-status { min-height: 1.25em; margin: 0 0 var(--sp-2); color: var(--text-muted); font-size: var(--fs-xs); }
+.source[hidden] { display: none; }
+@media (max-width: 520px) {
+  .source-filters { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+  .source-filters__clear { justify-self: start; }
+}
 .select-all {
   display: flex;
   align-items: center;

@@ -317,11 +317,51 @@
     }
   });
 
+  function filterSources() {
+    const search = $("#source-filter-name");
+    const kind = $("#source-filter-type");
+    const status = $("[data-source-filter-status]");
+    const rows = $$("#source-list .source");
+    if (!search || !kind || !status) return;
+    const name = search.value.trim().toLocaleLowerCase();
+    const type = kind.value;
+    let visible = 0;
+    rows.forEach((row) => {
+      const matches = row.dataset.sourceTitle.toLocaleLowerCase().includes(name)
+        && (!type || row.dataset.sourceKind === type);
+      row.hidden = !matches;
+      if (matches) visible += 1;
+    });
+    status.textContent = rows.length && !visible
+      ? "No sources match these filters. Clear filters to see all sources."
+      : rows.length ? `${visible} of ${rows.length} sources shown.` : "";
+  }
+
+  function setupSourceFilters() {
+    const search = $("#source-filter-name");
+    const kind = $("#source-filter-type");
+    const clear = $("[data-clear-source-filters]");
+    if (!search || !kind || !clear || clear.dataset.bound) return;
+    clear.dataset.bound = "true";
+    search.addEventListener("input", filterSources);
+    kind.addEventListener("change", filterSources);
+    clear.addEventListener("click", () => {
+      search.value = "";
+      kind.value = "";
+      filterSources();
+      search.focus();
+    });
+    filterSources();
+  }
+
+  document.addEventListener("DOMContentLoaded", setupSourceFilters);
+
   document.addEventListener("htmx:afterSwap", (event) => {
     const target = event.detail.target;
     if (!target) return;
     if (target.id === "viewer-slot" && $("[data-viewer]", target)) openViewer();
     if (target.id === "source-list-wrap") {
+      filterSources();
       updateSelectionCount();
       const status = $("#add-source-status");
       if (status && event.detail.xhr && event.detail.xhr.status < 300) status.replaceChildren();

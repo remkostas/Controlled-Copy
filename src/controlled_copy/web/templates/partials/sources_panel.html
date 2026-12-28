@@ -38,6 +38,21 @@
         <div id="add-source-status" aria-live="polite"></div>
       </div>
       {% endif %}
+      <div class="source-filters" role="search" aria-label="Filter sources">
+        <div class="field source-filters__name">
+          <label for="source-filter-name">Filter sources by name</label>
+          <input class="input" id="source-filter-name" type="search" autocomplete="off" aria-controls="source-list">
+        </div>
+        <div class="field source-filters__type">
+          <label for="source-filter-type">Filter sources by type</label>
+          <select class="input" id="source-filter-type" aria-controls="source-list">
+            <option value="">All types</option>
+            {% for kind in ['PDF', 'Markdown', 'Text', 'Pasted text'] %}<option value="{{ kind }}">{{ kind }}</option>{% endfor %}
+          </select>
+        </div>
+        <button class="btn btn--sm source-filters__clear" type="button" data-clear-source-filters>Clear filters</button>
+      </div>
+      <p class="source-filter-status" data-source-filter-status role="status" aria-live="polite"></p>
       <div id="source-list-wrap">
         {% include "partials/source_list.html" %}
       </div>
