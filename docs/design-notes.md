@@ -4,7 +4,7 @@ The longer explanations behind the [README](../README.md): everything the app do
 
 ## Everything the app does
 
-- **Sources:** upload PDF, TXT or Markdown, or paste text. Pick which sources a question may use. Open any source in a viewer that shows exactly the text the model saw, including text hidden in the original file.
+- **Sources:** upload PDF, TXT or Markdown, or paste text. Pick which sources a question may use. From two sources on, filter the list by name, by file type or by both; the filter only changes what the list shows, so a hidden source that is selected still counts for answers, and a line above the list says so. Open any source in a viewer that shows exactly the text the model saw, including text hidden in the original file.
 - **Chat:** ask a question and get short statements with numbered citation chips. A chip opens the source at the highlighted passage. Follow-up questions use the last two turns, and the app shows the standalone search question it built. New chat starts over; an answer still being written when you press it is not kept.
 - **Refusal:** a question your sources do not cover gets "Not in the selected sources", with what was searched and a button for the Summary, in case you wanted an overview.
 - **Studio:** a short Summary (in short, main topics; also one click from the empty chat), a Briefing (overview, key points, important terms, open questions), an FAQ and a study guide (key concepts, review questions, glossary), in which every item carries a verified citation. Each output type is one JSON template, not a code path. Suggested questions under an empty chat.
