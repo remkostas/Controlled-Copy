@@ -39,7 +39,7 @@
     const el = event.target;
     if (el.matches("select[data-autosubmit]")) el.form.submit();
     if (el.matches("input[data-select-all]")) {
-      $$("input[name='source_ids']").forEach((box) => (box.checked = el.checked));
+      shownSourceBoxes().forEach((box) => (box.checked = el.checked));
       updateSelectionCount();
     }
     if (el.matches("input[name='source_ids']")) updateSelectionCount();
@@ -52,8 +52,11 @@
     }
   });
 
+  // "Select all" acts on the sources in view, so it never changes one the filter hides.
+  const shownSourceBoxes = () => $$(".source:not([hidden]) input[name='source_ids']");
+
   function updateSelectionCount() {
-    const boxes = $$("input[name='source_ids']");
+    const boxes = shownSourceBoxes();
     const checked = boxes.filter((b) => b.checked).length;
     const all = $("input[data-select-all]");
     if (all) {
@@ -62,6 +65,142 @@
       const count = all.parentElement.querySelector(".mono");
       if (count) count.textContent = `(${checked}/${boxes.length})`;
     }
+  }
+
+  // Filter the source list by name and file type. It only changes what the list shows: a hidden
+  // source keeps its selection and is still used for answers, and the status line says so.
+  const FILTER_KEY = "cc-source-filter";
+  let knownSources = new Set();
+  let refreshedList = null;
+
+  const sourceItems = () => $$("#source-list > .source");
+  // Capitals, accents and the kind of apostrophe do not matter, and words match in any order. File
+  // names from a Mac store "ü" as two characters, so both sides are decomposed before they are
+  // compared. Upper case, because it also makes "ß" and "ss" the same.
+  const filterText = (text) =>
+    text.normalize("NFKD").replace(/\p{M}/gu, "").replace(/[‘’ʼ]/g, "'").toUpperCase();
+  const filterWords = () => filterText($("#filter-name").value).split(/\s+/).filter(Boolean);
+  const filterActive = () => Boolean($("#filter-type").value) || filterWords().length > 0;
+
+  function matchesFilter(item) {
+    const type = $("#filter-type").value;
+    const title = filterText($(".source__title span", item).textContent);
+    return (!type || item.dataset.type === type) && filterWords().every((word) => title.includes(word));
+  }
+
+  function filterStatus(items) {
+    const hidden = items.filter((item) => item.hidden);
+    const used = hidden.filter((item) => $("input[name='source_ids']", item).checked).length;
+    const shown = items.length - hidden.length;
+    const count = shown ? `${shown} of ${items.length} shown` : "No matches";
+    return used ? `${count}, ${used} hidden still selected` : count;
+  }
+
+  function applyFilter(note = "") {
+    const items = sourceItems();
+    const active = filterActive();
+    const status = $("#filter-status");
+    const clear = $("[data-clear-filter]");
+    const wasActive = !clear.hidden;
+    items.forEach((item) => (item.hidden = active && !matchesFilter(item)));
+    clear.hidden = !active;
+    status.classList.toggle("visually-hidden", !active);
+    // Back to the full list there is nothing left to show, but a screen reader still hears it.
+    let message = active ? note + filterStatus(items) : "";
+    if (!active && wasActive) message = `All ${items.length} sources shown`;
+    if (status.textContent !== message) status.textContent = message;
+    const all = $(".select-all");
+    if (all) {
+      all.hidden = active && items.every((item) => item.hidden);
+      $("[data-select-all-label]", all).textContent = active ? "Select all shown sources" : "Select all sources";
+    }
+    updateSelectionCount();
+  }
+
+  function clearFilter() {
+    $("#filter-name").value = "";
+    $("#filter-type").value = "";
+    applyFilter();
+  }
+
+  // After a page load or an added source: offer the types in this list. The filter stays, and the
+  // status line says so when it hides the added source.
+  function refreshFilter() {
+    const filter = $("#source-filter");
+    const list = $("#source-list");
+    if (!filter) return;
+    if (!list) {
+      filter.hidden = true; // no sources, or an error took the place of the list
+      return;
+    }
+    // htmx reports one swap several times: only the first report brings a new list.
+    if (list === refreshedList) return;
+    refreshedList = list;
+    const items = sourceItems();
+    const select = $("#filter-type");
+    const chosen = select.value;
+    const types = [...new Set(items.map((item) => item.dataset.type))].sort((a, b) => a.localeCompare(b, "en"));
+    select.replaceChildren(new Option("All types", ""), ...types.map((type) => new Option(type, type)));
+    select.value = types.includes(chosen) ? chosen : "";
+    filter.hidden = items.length < 2;
+    const added = items.filter((item) => !knownSources.has(item.id));
+    const missed = filterActive() && !added.every(matchesFilter);
+    applyFilter(missed ? "The added source does not match. " : "");
+    knownSources = new Set(items.map((item) => item.id));
+  }
+
+  document.addEventListener("input", (event) => {
+    if (event.target.matches("#filter-name, #filter-type")) applyFilter();
+  });
+  document.addEventListener("click", (event) => {
+    if (!event.target.closest("[data-clear-filter]")) return;
+    clearFilter();
+    // The button is gone, so the focus moves on. On a phone it goes to the menu: the text field
+    // would open the keyboard over the list that just came back.
+    $(wideLayout() ? "#filter-name" : "#filter-type").focus();
+  });
+
+  // Some actions reload the page: deleting a source, saving its document control, a new chat, a new
+  // notebook name. The filter is handed to that one reload, so several sources can be handled in a
+  // row; any other visit starts with the full list. A reload selects every source again, so the
+  // deselected ones are handed over too: a source nobody sees must not come back into the answers.
+  document.addEventListener("htmx:beforeOnLoad", (event) => {
+    const url = event.detail.xhr.getResponseHeader("HX-Redirect");
+    const filter = $("#source-filter");
+    if (!url || !filter || !filterActive()) return;
+    const notebook = new URL(url, window.location.href).searchParams.get("nb");
+    if (notebook !== filter.dataset.notebook) return;
+    const deselected = $$("input[name='source_ids']:not(:checked)").map((box) => box.value);
+    const state = { notebook, name: $("#filter-name").value, type: $("#filter-type").value, deselected };
+    try {
+      window.sessionStorage.setItem(FILTER_KEY, JSON.stringify(state));
+    } catch (error) {
+      // Blocked storage: the reloaded page shows the full list.
+    }
+  });
+
+  function restoreFilter() {
+    const filter = $("#source-filter");
+    if (!filter) return;
+    let state = null;
+    try {
+      state = JSON.parse(window.sessionStorage.getItem(FILTER_KEY));
+      window.sessionStorage.removeItem(FILTER_KEY);
+    } catch (error) {
+      return;
+    }
+    if (!state || state.notebook !== filter.dataset.notebook) return;
+    $$("input[name='source_ids']").forEach((box) => (box.checked = !state.deselected.includes(box.value)));
+    updateSelectionCount();
+    if (filter.hidden) return;
+    const items = sourceItems();
+    // The last source of the chosen type is gone, so the menu no longer offers it.
+    if (state.type && !items.some((item) => item.dataset.type === state.type)) return;
+    $("#filter-name").value = state.name;
+    $("#filter-type").value = state.type;
+    // The last match is gone: the full list says more than an empty one.
+    if (!items.some(matchesFilter)) clearFilter();
+    else applyFilter();
   }
 
   // Show or hide a typed access code. The button only appears when this script runs.
@@ -209,6 +348,14 @@
   }
 
   document.addEventListener("keydown", (event) => {
+    // In the name filter Escape first empties the field (or ends an unfinished character).
+    if (event.key === "Escape" && event.target.id === "filter-name" && event.target.value) {
+      if (event.isComposing) return;
+      event.preventDefault();
+      event.target.value = "";
+      applyFilter();
+      return;
+    }
     // Escape closes one thing at a time: an open passage first, then the reading view. In a
     // confirmation dialog it only cancels the dialog.
     if (event.key === "Escape" && !(event.target.closest && event.target.closest("dialog"))) {
@@ -322,7 +469,7 @@
     if (!target) return;
     if (target.id === "viewer-slot" && $("[data-viewer]", target)) openViewer();
     if (target.id === "source-list-wrap") {
-      updateSelectionCount();
+      refreshFilter();
       const status = $("#add-source-status");
       if (status && event.detail.xhr && event.detail.xhr.status < 300) status.replaceChildren();
       // Typed document-control fields apply to one upload only.
@@ -686,7 +833,8 @@
   document.addEventListener("DOMContentLoaded", () => {
     applyStoredWidths();
     applyCollapsed();
-    updateSelectionCount();
+    refreshFilter();
+    restoreFilter();
     const box = $("#question");
     if (box) updateCounter(box);
     scrollChat();

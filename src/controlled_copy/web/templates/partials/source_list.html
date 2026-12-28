@@ -2,11 +2,11 @@
 {% if sources %}
 <label class="select-all">
   <input type="checkbox" data-select-all {% if selected_ids|length == sources|length %}checked{% endif %}>
-  <span>Select all sources <span class="mono">({{ selected_ids|length }}/{{ sources|length }})</span></span>
+  <span><span data-select-all-label>Select all sources</span> <span class="mono">({{ selected_ids|length }}/{{ sources|length }})</span></span>
 </label>
 <ul class="source-list" id="source-list">
   {% for s in sources %}
-  <li class="source" id="source-{{ s.id }}">
+  <li class="source" id="source-{{ s.id }}" data-type="{{ s.kind_label }}">
     <input type="checkbox" name="source_ids" value="{{ s.id }}" aria-label="Use {{ s.title }} for questions" {% if s.id in selected_ids %}checked{% endif %}>
     <div class="source__main">
       <button type="button" class="source__title" hx-get="/sources/{{ s.id }}" hx-target="#viewer-slot" hx-swap="innerHTML">
