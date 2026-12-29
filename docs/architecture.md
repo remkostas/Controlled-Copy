@@ -13,8 +13,15 @@ browser ──htmx POST /notebooks/{id}/ask──> FastAPI route (session + CSRF
                  fails here is searched once more as it was typed)
   4. answer:     question + the delimited passages ──model, JSON schema──> statements + quotes
   5. verify:     every quote must occur in its cited passage (normalised); failed citations removed
+                 If no statement verifies, retry as typed after a rewrite or with multiple sources.
+                 Repeat steps 4 and 5 at most once, only for new passages above the floor.
+                 The model still answers the standalone question.
   6. render:     statements with numbered citation chips, or the refusal
 ```
+
+With multiple sources, recovery searches only the selected sources, separately. It reuses one embedding of the typed question. The retry takes one passage from each source in turn, skipping duplicate chunk IDs, up to 6 per source and 20 in total. The capped set must pass the evidence floor and add a passage. The retry has its own citation numbers and quote checks. If its model call fails, the first refusal stands.
+
+Above 5 sources, recovering a fourth-ranked passage is best effort: 20 places cannot give every source four turns. A genuine but irrelevant quote does not trigger recovery. Verification checks that the quote occurs in the passage, not that it answers the question.
 
 ## Data
 

@@ -80,7 +80,8 @@ Expected results are written as observable outcomes. "Fake" means the fake model
 | FR-RET-01 | Hybrid search with rank fusion | TC-RET-001 | unit | Ranked lists from full-text and vector search | Fused order matches the reciprocal-rank formula |
 | FR-RET-02 | Exact terms found by full-text search | TC-RET-002 | integration | Question containing a code that appears once | That chunk is in the top results |
 | FR-RET-05 | Codes typed without their hyphen are found | TC-RET-005 | unit | GR299, "GR 299", gr-299; "in 10 minutes", serial numbers | Searched as GR-299; ordinary words and serial numbers are not codes |
-| FR-RET-04 | A second source does not hide a passage found before | TC-RET-004 | unit, integration | A quote found by meaning only; then a second PDF with eight pages that share words with the question (issue #67) | The best two hits of each search are added to the top six when missing, and none of the six is lost; the same question gets the same quote |
+| FR-RET-04 | A second source does not hide a passage found before | TC-RET-004 | unit, integration | A meaning-only hit, then a fourth-ranked quote crowded out by a second PDF in the same and a new chat (#67) | Keep the top six and the best two of each search. If no statement verifies, search selected sources separately as typed and recover the same verified quote |
+| FR-RET-04 | Recovery is bounded | TC-RET-004 | integration | 5 and 20 sources, unselected source, weak or unchanged evidence, unsupported question, invalid quote, failed retry | One typed embedding, round-robin up to 6 per source and 20 total. Above 5 sources, fourth-place recovery is best effort. Only retry generation for new evidence above the floor. Verify afresh. A genuine but irrelevant quote does not trigger a retry. Keep the refusal on failure |
 | FR-RET-03 | Evidence floor refuses before answer generation (the question itself is embedded) | TC-RET-003 | integration | Off-topic question | Refusal; no generation call |
 
 ### Answers (stage 1)
@@ -106,7 +107,7 @@ Expected results are written as observable outcomes. "Fake" means the fake model
 | FR-FUP-02 | The rewritten question is shown | TC-FUP-002 | api | Same | Response fragment shows the search question |
 | FR-FUP-03 | Citations only from the current retrieval | TC-FUP-003 | unit | Fake answer citing a passage from turn 1 not retrieved now | Citation removed |
 | FR-FUP-04 | New chat starts over; a new topic is searched as asked | TC-FUP-004 | unit, integration, e2e | Two turns, then New chat; New chat while an answer is generated; a new topic after earlier turns; first answer in a browser | Turns deleted, sources kept, no rewrite afterwards; an answer that started before New chat is not stored; only the owner can clear; the button appears with the first answer without a reload; the rewrite prompt keeps a new topic unchanged (the real model's behaviour is a live check); an answer that arrives after New chat says it was not kept (not that a source was deleted) |
-| FR-FUP-05 | A weak rewrite does not refuse a question that matches as typed | TC-FUP-005 | integration | A follow-up rewritten in other words; the same with a question no source covers (issue #67) | Answered from the passages the typed question finds; the uncovered question is refused without an answer call |
+| FR-FUP-05 | A rewrite does not hide evidence found by the question as typed | TC-FUP-005 | integration | A weak rewrite, an uncovered question, and a strong rewrite that finds only the second PDF (#67) | Retry search once if the rewrite is weak or no statement verifies. Generate again only for new passages above the evidence floor. Refuse if no answer verifies |
 
 ### Studio (stage 1)
 

@@ -5,19 +5,31 @@ from __future__ import annotations
 import json
 import sqlite3
 from dataclasses import dataclass
+from itertools import zip_longest
 from typing import Any
 
 from pydantic import BaseModel, Field
 
 from controlled_copy.answering import prompts
-from controlled_copy.answering.citations import CitationNumbering, StatementOut, verify_statements
-from controlled_copy.answering.generate import generate
+from controlled_copy.answering.citations import (
+    CitationNumbering,
+    StatementOut,
+    VerifiedStatements,
+    verify_statements,
+)
+from controlled_copy.answering.generate import GenerationError, generate
 from controlled_copy.clock import berlin_today
 from controlled_copy.errors import PROVIDER_UNAVAILABLE, UserFacingError
-from controlled_copy.limits import DAILY_LIMIT_MESSAGE
+from controlled_copy.limits import DAILY_LIMIT_MESSAGE, LimitExceeded
 from controlled_copy.logs import log_event
-from controlled_copy.providers.base import ProviderError
-from controlled_copy.retrieval.search import retrieve
+from controlled_copy.providers.base import ChatResult, ProviderError
+from controlled_copy.retrieval.search import (
+    Passage,
+    RetrievalResult,
+    embed_query,
+    extract_identifiers,
+    retrieve,
+)
 from controlled_copy.services import Services
 from controlled_copy.storage.repo import CHAT_CLEARED, TOMBSTONE, OwnedNotebook
 
@@ -75,6 +87,63 @@ def _same_question(first: str, second: str) -> bool:
     return " ".join(first.lower().split()).rstrip("?.! ") == " ".join(second.lower().split()).rstrip("?.! ")
 
 
+RETRY_PER_SOURCE = 6
+RETRY_TOTAL = 20
+
+
+def _retry_search(
+    services: Services, source_ids: list[str], question: str, first: RetrievalResult
+) -> RetrievalResult | None:
+    """Recover from a drifted rewrite or a source crowding out another (#67)."""
+    if len(source_ids) == 1:
+        if first.query == question:
+            return None
+        retry = retrieve(services, source_ids, question)
+    else:
+        vector = first.query_vector if first.query == question else embed_query(services, question)
+        ranked = [
+            retrieve(services, [source_id], question, query_vector=vector).passages[:RETRY_PER_SOURCE]
+            for source_id in source_ids
+        ]
+        # Take one hit from each source before taking any source's next hit.
+        ordered = (p for row in zip_longest(*ranked) for p in row if p is not None)
+        merged: dict[int, Passage] = {}
+        for passage in ordered:
+            merged.setdefault(passage.chunk_id, passage)
+            if len(merged) == RETRY_TOTAL:
+                break
+        passages = list(merged.values())
+        # A hit outside the cap must not open the gate for the passages we send.
+        identifiers = extract_identifiers(question)
+        retry = RetrievalResult(
+            query=question,
+            passages=passages,
+            best_cosine=max((p.cosine for p in passages), default=0.0),
+            identifiers=identifiers,
+            exact_identifier_hit=any(
+                code.lower() in p.text.lower() for code in identifiers for p in passages
+            ),
+        )
+    seen = {p.chunk_id for p in first.passages}
+    if not retry.above_floor(services.settings.evidence_floor) or all(
+        p.chunk_id in seen for p in retry.passages
+    ):
+        return None
+    return retry
+
+
+def _generate_verified(
+    services: Services, query: str, retrieval: RetrievalResult
+) -> tuple[AnswerOut, ChatResult, CitationNumbering, VerifiedStatements]:
+    messages, mapping = prompts.answer_messages(query, retrieval.passages, today=berlin_today())
+    payload, result = generate(
+        services, messages, schema=prompts.ANSWER_SCHEMA, schema_name="answer", model_cls=AnswerOut
+    )
+    numbering = CitationNumbering()
+    verified = verify_statements(payload.statements, mapping, numbering)
+    return payload, result, numbering, verified
+
+
 def ask(services: Services, notebook: OwnedNotebook, question: str, selected_ids: list[str]) -> TurnResult:
     settings = services.settings
     repo = services.repo
@@ -120,17 +189,20 @@ def ask(services: Services, notebook: OwnedNotebook, question: str, selected_ids
             )
             return _store(services, notebook, question, search_query, answer, lineage, chat_epoch)
 
-        messages, mapping = prompts.answer_messages(
-            search_query or question, retrieval.passages, today=berlin_today()
-        )
-        payload, result = generate(
-            services, messages, schema=prompts.ANSWER_SCHEMA, schema_name="answer", model_cls=AnswerOut
-        )
+        payload, result, numbering, verified = _generate_verified(services, query, retrieval)
+        if not verified.statements:
+            try:
+                retry = _retry_search(services, source_ids, question, retrieval)
+                if retry is not None:
+                    # Keep the standalone question, but verify against the new prompt alone.
+                    payload, result, numbering, verified = _generate_verified(services, query, retry)
+                    retrieval = retry
+            except (GenerationError, ProviderError, LimitExceeded):
+                # Recovery is optional. Keep the first refusal if the retry cannot run.
+                pass
     except ProviderError as exc:  # from the query embedding; generation errors are already user-facing
         raise AskError(PROVIDER_UNAVAILABLE, 502) from exc
 
-    numbering = CitationNumbering()
-    verified = verify_statements(payload.statements, mapping, numbering)
     gaps = [" ".join(g.split())[:300] for g in payload.unanswerable if g.strip()][:5]
     if verified.statements:
         answer = {

@@ -156,6 +156,7 @@ class RetrievalResult:
     identifiers: list[str] = field(default_factory=list)
     exact_identifier_hit: bool = False
     fts_hits: int = 0
+    query_vector: np.ndarray | None = field(default=None, repr=False, compare=False)
 
     def above_floor(self, floor: float) -> bool:
         return bool(self.passages) and (self.best_cosine >= floor or self.exact_identifier_hit)
@@ -255,4 +256,5 @@ def retrieve(
         identifiers=identifiers,
         exact_identifier_hit=exact,
         fts_hits=len(fts_ids),
+        query_vector=query_vector,
     )
