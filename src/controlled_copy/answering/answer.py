@@ -120,17 +120,28 @@ def ask(services: Services, notebook: OwnedNotebook, question: str, selected_ids
             )
             return _store(services, notebook, question, search_query, answer, lineage, chat_epoch)
 
-        messages, mapping = prompts.answer_messages(
-            search_query or question, retrieval.passages, today=berlin_today()
-        )
-        payload, result = generate(
-            services, messages, schema=prompts.ANSWER_SCHEMA, schema_name="answer", model_cls=AnswerOut
-        )
+        while True:
+            messages, mapping = prompts.answer_messages(query, retrieval.passages, today=berlin_today())
+            payload, result = generate(
+                services, messages, schema=prompts.ANSWER_SCHEMA, schema_name="answer", model_cls=AnswerOut
+            )
+            numbering = CitationNumbering()
+            verified = verify_statements(payload.statements, mapping, numbering)
+            if verified.statements or retrieval.query == question:
+                break
+
+            # A strong rewrite can still find the wrong passages (#67). Retry once, only
+            # if searching as typed finds new evidence. Keep the standalone question above.
+            original = retrieve(services, source_ids, question)
+            seen = {p.chunk_id for p in retrieval.passages}
+            if not original.above_floor(settings.evidence_floor) or all(
+                p.chunk_id in seen for p in original.passages
+            ):
+                break
+            retrieval = original
     except ProviderError as exc:  # from the query embedding; generation errors are already user-facing
         raise AskError(PROVIDER_UNAVAILABLE, 502) from exc
 
-    numbering = CitationNumbering()
-    verified = verify_statements(payload.statements, mapping, numbering)
     gaps = [" ".join(g.split())[:300] for g in payload.unanswerable if g.strip()][:5]
     if verified.statements:
         answer = {

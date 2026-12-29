@@ -13,6 +13,9 @@ browser ──htmx POST /notebooks/{id}/ask──> FastAPI route (session + CSRF
                  fails here is searched once more as it was typed)
   4. answer:     question + the delimited passages ──model, JSON schema──> statements + quotes
   5. verify:     every quote must occur in its cited passage (normalised); failed citations removed
+                 If no statement verifies after searching a rewrite, search once as typed.
+                 Repeat steps 4 and 5 only if the search passes the floor and adds a passage.
+                 The model still answers the standalone question.
   6. render:     statements with numbered citation chips, or the refusal
 ```
 
