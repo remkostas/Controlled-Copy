@@ -19,8 +19,8 @@ RUN apt-get update \
 # Every dependency is pinned with a hash; nothing unpinned is downloaded. pip itself is then
 # removed: the app never installs anything at runtime, and the base image's pip carries
 # vendored copies of urllib3, msgpack and setuptools that lag behind their security fixes.
-COPY requirements.lock ./
-RUN pip install --require-hashes -r requirements.lock \
+COPY requirements.txt ./
+RUN pip install --require-hashes -r requirements.txt \
     && pip uninstall -y pip
 
 COPY src ./src
