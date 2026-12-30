@@ -115,15 +115,19 @@ def pip_installs(text: str) -> list[list[str]]:
     return installs
 
 
+# The files `uv pip compile --generate-hashes` writes. GitHub reads these names for its alerts.
+HASH_LOCKED = {"requirements.txt", "requirements-dev.txt"}
+
+
 def hash_locked_only(args: list[str]) -> bool:
-    """`--require-hashes` and nothing to install except `-r <file>.lock`: no package name,
+    """`--require-hashes` and nothing to install except a hash-locked file: no package name,
     no local path (`.`, an editable `-e .`), so no unlocked build backend can run."""
     if "--require-hashes" not in args:
         return False
     rest = iter(args)
     for arg in rest:
         if arg in ("-r", "--requirement"):
-            if not next(rest, "").endswith(".lock"):
+            if next(rest, "") not in HASH_LOCKED:
                 return False
         elif arg not in ("--require-hashes", "--no-deps"):
             return False
@@ -144,11 +148,12 @@ def test_ci_installs_nothing_outside_the_hash_locked_files():
 @pytest.mark.parametrize(
     ("command", "allowed"),
     [
-        ("pip install --require-hashes -r requirements-dev.lock", True),
-        ("pip install --require-hashes -r requirements-dev.lock && pip install --no-deps -e .", False),
-        ("pip install --require-hashes -r requirements-dev.lock && pip install --no-deps .", False),
-        ("pip install --require-hashes -r requirements.lock rich", False),
-        ("pip install -r requirements.lock", False),
+        ("pip install --require-hashes -r requirements-dev.txt", True),
+        ("pip install --require-hashes -r requirements-dev.txt && pip install --no-deps -e .", False),
+        ("pip install --require-hashes -r requirements-dev.txt && pip install --no-deps .", False),
+        ("pip install --require-hashes -r requirements.txt rich", False),
+        ("pip install -r requirements.txt", False),
+        ("pip install --require-hashes -r other.txt", False),
     ],
 )
 def test_the_install_guard_itself(command, allowed):

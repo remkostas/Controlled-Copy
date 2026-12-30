@@ -77,7 +77,7 @@ flowchart TD
 Python 3.12 or newer and an OpenRouter API key:
 
 ```
-python -m venv .venv && .venv/bin/pip install --require-hashes -r requirements-dev.lock
+python -m venv .venv && .venv/bin/pip install --require-hashes -r requirements-dev.txt
 cp .env.example .env   # fill in OPENROUTER_API_KEY, APP_ACCESS_CODE, APP_SECRET_KEY
 PYTHONPATH=src .venv/bin/uvicorn controlled_copy.app:app --port 8000
 PYTHONPATH=src .venv/bin/python -m pytest -m "stage1 and not eval and not smoke_live"   # tests, no key needed
