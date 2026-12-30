@@ -21,3 +21,8 @@ updates:
     directory: /caddy
     schedule:
       interval: weekly
+    groups:
+      opentelemetry:
+        patterns:
+          - "go.opentelemetry.io/otel"
+          - "go.opentelemetry.io/otel/*"
