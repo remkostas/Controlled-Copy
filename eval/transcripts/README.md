@@ -69,3 +69,19 @@ Freeze festival and kiln as development and cave as an unseen holdout. Each sour
 Keep the original search's evidence gate, and never let a challenger exceed its passage count. Use 20 candidates, six fused passages plus protected hits and floor 0.52 for the reference. Record the alternative gate separately. Only original source lines may be selected as answers. Test a local extractive reader on the same questions in all arms. Count refusal, invalid output, verified correct and wrong answers, and answers to unsupported questions separately. A verified quote is not by itself a correct answer.
 
 Select one challenger before opening cave. Rank by most covered quotations selected with the original gate open, then fewest unsupported answers, then most correct answers, then least added model calls. Compare that arm with the reference on cave and the previous NASA replay. Report losses as well as gains. Do not tune on either. No model gets expected answers, labels or case IDs. No generated description or paraphrase may serve as evidence.
+
+### Running the context comparison
+
+Use the same isolated encoder setup as the first round plus the CPU wheel for llama-cpp-python==0.3.38. The generator is qwen2.5-0.5b-instruct-q4_k_m.gguf from Qwen/Qwen2.5-0.5B-Instruct-GGUF revision 9217f5db79a29953eb74d5343926648285ec7e67. The runner records the weight hashes. No network or provider key is needed to run it. Do not commit weights.
+
+```sh
+PYTHONPATH=src python eval/run_context.py /path/to/encoder /path/to/generator.gguf > development.json
+```
+
+After selecting one challenger, add --challenger NAME and either --holdout or --external FILE. Names are context, parent and query. The external format is the same page manifest as in the first round. Run from a clean checkout and keep result files outside the checkout or under eval/results/.
+
+Context gets the current and up to two earlier sections. Descriptions and paraphrases may contain errors. They are never stored as source text, included in the FTS index or supplied to the reader. Each index has an independent in-memory database to isolate lexical scores. Parent groups do not overlap. The original source is required alongside each challenger. The reference gate alone controls reading. native_gate records what the alternative search alone would have admitted. This isolates selection, not calibration. A passing gate says nothing about whether the question is supported.
+
+The local reader selects one nonempty, non-heading line or zero for refusal. Malformed or out-of-range responses count as invalid, not refusals. The repository verifier checks its quotation and source offsets. A correct answer must contain the anchor (ignoring edge punctuation) and required keywords. This reader cannot combine several lines and is not the deployed answer model. Track floor refusals, reader refusals and verification failures separately.
+
+Index, retrieval and reader counters measure local calls, token usage and milliseconds, excluding loading weights. Query reuses the original index. Context and parent reuse the original query vector. Retrieval costs for challengers are incremental to the reference search, not replacements. Each reader cost belongs to one arm only. The prompt cache may be shared across calls. No completion or transcript text is logged in results.

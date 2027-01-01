@@ -108,3 +108,74 @@ def test_candidate_sweep_reuses_query_and_separates_pool_from_selection(
         assert not full["quote_selected"] and full["selected"] == 6
     assert first["candidate_sweep"]["40"]["vector_rank"] == 27
     assert second["candidate_sweep"]["40"]["vector_rank"] is None
+
+
+class LocalReader:
+    def __init__(self) -> None:
+        self.calls = self.inputs = self.outputs = 0
+        self.prompts: list[str] = []
+
+    def generate(self, prompt: str, limit: int) -> str:
+        self.calls += 1
+        self.prompts.append(prompt)
+        return "1" if limit == 5 else "INVENTED"
+
+
+def test_context_never_becomes_evidence_or_opens_the_gate(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    monkeypatch.syspath_prepend(str(Path(__file__).resolve().parents[2] / "eval"))
+    import run_context
+
+    pages = ["Solid brass hinge.", "The lever is stuck.", "Try again tomorrow.", "The final section."]
+    path = tmp_path / "context.json"
+    path.write_text(
+        json.dumps(
+            dict(
+                document="sample",
+                split="external",
+                pages=pages,
+                cases=[
+                    dict(
+                        case_id="A",
+                        kind="answer",
+                        question="Which hinge?",
+                        quote_must_contain="Solid brass hinge.",
+                        keywords=["brass"],
+                        min_keywords=1,
+                    ),
+                    dict(case_id="B", kind="refusal", question="Unrelated?"),
+                ],
+            )
+        )
+    )
+    reader = LocalReader()
+    encoder = Encoder()
+    run = run_context.run(path, encoder, reader, run_context.CHALLENGERS)
+    assert any("INVENTED" in t for t in encoder.inputs)
+    assert all("INVENTED" not in prompt for prompt in reader.prompts)
+    assert run["index"]["parent"]["embedding_calls"] == 2
+    for row in run["rows"]:
+        assert row["selected"] == 4
+        if row["case_id"] == "A":
+            assert row["outcome"] == "correct" and row["quote_selected"]
+            assert pages[0][row["start"] : row["end"]] == "Solid brass hinge"
+        else:
+            assert row["outcome"] == "floor_refusal" and not row["gate"]
+            assert row["reader"]["local_calls"] == 0
+            if row["arm"] == "query":
+                assert row["native_gate"]
+
+
+@pytest.mark.parametrize(
+    ("reply", "outcome"), [("0", "reader_refusal"), ("9", "invalid_output"), ("invented", "invalid_output")]
+)
+def test_context_reader_must_choose_an_existing_line(
+    monkeypatch: pytest.MonkeyPatch, reply: str, outcome: str
+) -> None:
+    monkeypatch.syspath_prepend(str(Path(__file__).resolve().parents[2] / "eval"))
+    import run_context
+
+    reader = LocalReader()
+    monkeypatch.setattr(reader, "generate", lambda prompt, limit: reply)
+    assert run_context.read_answer("Question?", [], "", reader) == (outcome, None)

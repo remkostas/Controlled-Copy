@@ -6,7 +6,7 @@ import argparse
 import hashlib
 import json
 import re
-from contextlib import closing
+from contextlib import closing, contextmanager
 from dataclasses import replace
 from pathlib import Path
 from time import perf_counter
@@ -174,7 +174,7 @@ def evaluate(services, source, text, case, encoder, ranker, sweep=False):
     return row
 
 
-def run(path, variant, encoder, ranker, sweep=False):
+def load_source(path):
     manifest = json.loads(path.read_text())
     pages = manifest.get("pages")
     if pages:
@@ -184,6 +184,11 @@ def run(path, variant, encoder, ranker, sweep=False):
         text = (EVAL / manifest["document"]).read_text()
         starts = None
         chunks = chunk_markdown(text)
+    return manifest, text, starts, chunks
+
+
+@contextmanager
+def indexed_source(title, text, starts, chunks, vectors):
     settings = Settings(
         _env_file=None,
         retrieval_top_k=6,
@@ -195,19 +200,16 @@ def run(path, variant, encoder, ranker, sweep=False):
         apply_migrations(conn, CORE_MIGRATIONS)
         repo = Repo(conn)
         sid = repo.create_session()
-        notebook = repo.get_notebook(sid, repo.create_notebook(sid, path.stem))
+        notebook = repo.get_notebook(sid, repo.create_notebook(sid, title))
         services = Services(settings, FakeProvider(), repo, Budget(settings, repo), sid)
-        tokens, calls = encoder.tokens, encoder.calls
-        start = perf_counter()
-        vectors = [encoder.run(t) for t in embedding_texts(chunks, variant)]
         source = repo.insert_source(
             NewSource(
                 notebook,
-                path.stem,
-                "pdf" if pages else "md",
+                title,
+                "pdf" if starts else "md",
                 len(text.encode()),
                 text,
-                len(pages) if pages else None,
+                len(starts) if starts else None,
                 starts,
                 [],
                 None,
@@ -218,6 +220,15 @@ def run(path, variant, encoder, ranker, sweep=False):
                 settings.model_embedding,
             )
         )
+        yield services, source
+
+
+def run(path, variant, encoder, ranker, sweep=False):
+    manifest, text, starts, chunks = load_source(path)
+    tokens, calls = encoder.tokens, encoder.calls
+    start = perf_counter()
+    vectors = [encoder.run(t) for t in embedding_texts(chunks, variant)]
+    with indexed_source(path.stem, text, starts, chunks, vectors) as (services, source):
         index = dict(
             tokens=encoder.tokens - tokens,
             calls=encoder.calls - calls,
