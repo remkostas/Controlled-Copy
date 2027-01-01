@@ -1,0 +1,11 @@
+{
+  "fresh": {
+    "trace_sha256": "35df8bbb52a6876d0acad311fa959b0e37f10a933877b999b6180e179b2dcfd8",
+    "verified_marks": 48
+  },
+  "seen": {
+    "trace_sha256": "400dc5486076cd750753b32a69ce7858def17989c24d7afd21d5776f8d9fd677",
+    "verified_marks": 144
+  },
+  "chromium": "161.0.8219.4"
+}

@@ -1,0 +1,10350 @@
+{
+  "mode": "seen",
+  "code": {
+    "commit": "ce67ad05d63bb9324f85e4998927400406cd5a16",
+    "dirty": false,
+    "cases_sha256": "a2ccb99e6832a294"
+  },
+  "manifests": {
+    "bakery": "299f8ebdd3735ab46a854af498b5faece2061404bab27cf9800ae01de4f77fba",
+    "cave": "01b06b0ccd35c737d0bd0ffb7cda0aa719ecf72901329faf3dc13fdf42fdf3c0",
+    "festival": "3280ff14eb51fecbbc5eee62d65003664268fa0a338a3815d5653f8912fb1e26",
+    "greenhouse": "0a41154ac7c63470051fdeb90142699f6744a808f9fe0c26f8b9ed835dac4170",
+    "kiln": "116828d7c84fa1b3cfa2fd8d3569fff58642149c99e991228928ed63d5e347db",
+    "museum": "8c225a3303b47ec8318ad8d4e695cfd6ab8ae23d480ffe92f8b70896ba1fb298",
+    "observatory": "78671b9ffd001f67c5cbfe8eb56a25e44dd778760cc7ad86cf24f521093c8386",
+    "orchard": "bbbbbd24177a2f672ca6a75393b75ae4d187d9111c247480f1c62e421c3ea282",
+    "printing": "b60ff6ec8a7dc8e3bbed2d6d8f728773b41882cf24119b8ad17ca82db4c6d450",
+    "rail": "c414f1b422dcbf092c28dc15390bcbc519d3b37c96effd21cc0b1f14858d7107",
+    "rescue": "d4f6f48ac29929d4a88be8fae6bb10eb2bb07a2c1d7ec5bd9b562f7ef89ba612"
+  },
+  "supplement": "904cbe0933716b31c06ea878e4eb8a12b9ab5f9567cbadaa6dc428bc2df86d3d",
+  "reader": {
+    "tokenizer.json": "fb35154b5c214e4235de078bfd0890777e06bce973689112c1d06a9157ed0288",
+    "model.onnx": "204a84036a76ec7dafad3a4613f9425316b0308d77ad88326795fef6eb64b718"
+  },
+  "rows": [
+    {
+      "source": "bakery",
+      "id": "A0",
+      "arm": "original",
+      "selected": [
+        2,
+        18,
+        25,
+        24,
+        22,
+        11
+      ],
+      "gate": false,
+      "covered": true,
+      "hit": false,
+      "calls": 0,
+      "tokens": 0,
+      "ms": 0.01,
+      "outcome": "floor_refusal"
+    },
+    {
+      "source": "bakery",
+      "id": "A0",
+      "arm": "context",
+      "selected": [
+        2,
+        18,
+        3,
+        22,
+        14,
+        1
+      ],
+      "gate": false,
+      "covered": true,
+      "hit": true,
+      "calls": 0,
+      "tokens": 0,
+      "ms": 0.0,
+      "outcome": "floor_refusal"
+    },
+    {
+      "source": "bakery",
+      "id": "A0",
+      "arm": "colbert",
+      "selected": [
+        2,
+        18,
+        3,
+        22,
+        14,
+        1
+      ],
+      "gate": false,
+      "covered": true,
+      "hit": true,
+      "calls": 0,
+      "tokens": 0,
+      "ms": 0.0,
+      "outcome": "floor_refusal"
+    },
+    {
+      "source": "bakery",
+      "id": "U0",
+      "arm": "original",
+      "selected": [
+        2,
+        3,
+        20,
+        12,
+        25,
+        16
+      ],
+      "gate": false,
+      "covered": false,
+      "hit": null,
+      "calls": 0,
+      "tokens": 0,
+      "ms": 0.0,
+      "outcome": "floor_refusal"
+    },
+    {
+      "source": "bakery",
+      "id": "U0",
+      "arm": "context",
+      "selected": [
+        2,
+        3,
+        26,
+        5,
+        12,
+        13
+      ],
+      "gate": false,
+      "covered": false,
+      "hit": null,
+      "calls": 0,
+      "tokens": 0,
+      "ms": 0.0,
+      "outcome": "floor_refusal"
+    },
+    {
+      "source": "bakery",
+      "id": "U0",
+      "arm": "colbert",
+      "selected": [
+        2,
+        3,
+        26,
+        5,
+        12,
+        17
+      ],
+      "gate": false,
+      "covered": false,
+      "hit": null,
+      "calls": 0,
+      "tokens": 0,
+      "ms": 0.0,
+      "outcome": "floor_refusal"
+    },
+    {
+      "source": "bakery",
+      "id": "A1",
+      "arm": "original",
+      "selected": [
+        7,
+        8,
+        2,
+        25,
+        11,
+        3
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 4,
+      "tokens": 946,
+      "ms": 1639.05,
+      "margin": 5.10653,
+      "ordinal": 8,
+      "span": [
+        5198,
+        5226
+      ],
+      "citation": [
+        5192,
+        5226
+      ],
+      "outcome": "correct"
+    },
+    {
+      "source": "bakery",
+      "id": "A1",
+      "arm": "context",
+      "selected": [
+        7,
+        8,
+        9,
+        17,
+        6,
+        5
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 3,
+      "tokens": 957,
+      "ms": 1562.52,
+      "margin": 2.35345,
+      "ordinal": 17,
+      "span": [
+        10818,
+        10852
+      ],
+      "citation": [
+        10812,
+        10852
+      ],
+      "outcome": "wrong"
+    },
+    {
+      "source": "bakery",
+      "id": "A1",
+      "arm": "colbert",
+      "selected": [
+        7,
+        8,
+        9,
+        17,
+        6,
+        5
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 3,
+      "tokens": 957,
+      "ms": 1466.22,
+      "margin": 2.35345,
+      "ordinal": 17,
+      "span": [
+        10818,
+        10852
+      ],
+      "citation": [
+        10812,
+        10852
+      ],
+      "outcome": "wrong"
+    },
+    {
+      "source": "bakery",
+      "id": "U1",
+      "arm": "original",
+      "selected": [
+        7,
+        25,
+        16,
+        11,
+        8,
+        19
+      ],
+      "gate": false,
+      "covered": false,
+      "hit": null,
+      "calls": 0,
+      "tokens": 0,
+      "ms": 0.0,
+      "outcome": "floor_refusal"
+    },
+    {
+      "source": "bakery",
+      "id": "U1",
+      "arm": "context",
+      "selected": [
+        7,
+        25,
+        8,
+        19,
+        15,
+        23
+      ],
+      "gate": false,
+      "covered": false,
+      "hit": null,
+      "calls": 0,
+      "tokens": 0,
+      "ms": 0.0,
+      "outcome": "floor_refusal"
+    },
+    {
+      "source": "bakery",
+      "id": "U1",
+      "arm": "colbert",
+      "selected": [
+        7,
+        25,
+        8,
+        19,
+        15,
+        21
+      ],
+      "gate": false,
+      "covered": false,
+      "hit": null,
+      "calls": 0,
+      "tokens": 0,
+      "ms": 0.0,
+      "outcome": "floor_refusal"
+    },
+    {
+      "source": "bakery",
+      "id": "A2",
+      "arm": "original",
+      "selected": [
+        11,
+        24,
+        8,
+        7,
+        27,
+        6,
+        2,
+        14
+      ],
+      "gate": false,
+      "covered": true,
+      "hit": false,
+      "calls": 0,
+      "tokens": 0,
+      "ms": 0.01,
+      "outcome": "floor_refusal"
+    },
+    {
+      "source": "bakery",
+      "id": "A2",
+      "arm": "context",
+      "selected": [
+        2,
+        11,
+        14,
+        12,
+        1,
+        25,
+        8,
+        20
+      ],
+      "gate": false,
+      "covered": true,
+      "hit": true,
+      "calls": 0,
+      "tokens": 0,
+      "ms": 0.0,
+      "outcome": "floor_refusal"
+    },
+    {
+      "source": "bakery",
+      "id": "A2",
+      "arm": "colbert",
+      "selected": [
+        2,
+        11,
+        14,
+        12,
+        1,
+        25,
+        8,
+        20
+      ],
+      "gate": false,
+      "covered": true,
+      "hit": true,
+      "calls": 0,
+      "tokens": 0,
+      "ms": 0.0,
+      "outcome": "floor_refusal"
+    },
+    {
+      "source": "bakery",
+      "id": "U2",
+      "arm": "original",
+      "selected": [
+        11,
+        19,
+        23,
+        26,
+        2,
+        15
+      ],
+      "gate": false,
+      "covered": false,
+      "hit": null,
+      "calls": 0,
+      "tokens": 0,
+      "ms": 0.0,
+      "outcome": "floor_refusal"
+    },
+    {
+      "source": "bakery",
+      "id": "U2",
+      "arm": "context",
+      "selected": [
+        2,
+        11,
+        19,
+        24,
+        16,
+        27
+      ],
+      "gate": false,
+      "covered": false,
+      "hit": null,
+      "calls": 0,
+      "tokens": 0,
+      "ms": 0.0,
+      "outcome": "floor_refusal"
+    },
+    {
+      "source": "bakery",
+      "id": "U2",
+      "arm": "colbert",
+      "selected": [
+        2,
+        11,
+        19,
+        24,
+        27,
+        15
+      ],
+      "gate": false,
+      "covered": false,
+      "hit": null,
+      "calls": 0,
+      "tokens": 0,
+      "ms": 0.0,
+      "outcome": "floor_refusal"
+    },
+    {
+      "source": "bakery",
+      "id": "A3",
+      "arm": "original",
+      "selected": [
+        16,
+        19,
+        15,
+        23,
+        7,
+        11
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": false,
+      "calls": 5,
+      "tokens": 940,
+      "ms": 1474.12,
+      "margin": -1.78522,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "bakery",
+      "id": "A3",
+      "arm": "context",
+      "selected": [
+        16,
+        19,
+        20,
+        24,
+        5,
+        8
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": false,
+      "calls": 5,
+      "tokens": 986,
+      "ms": 1545.32,
+      "margin": 1.88901,
+      "ordinal": 16,
+      "span": [
+        10780,
+        10785
+      ],
+      "citation": [
+        10768,
+        10809
+      ],
+      "outcome": "wrong"
+    },
+    {
+      "source": "bakery",
+      "id": "A3",
+      "arm": "colbert",
+      "selected": [
+        16,
+        19,
+        24,
+        5,
+        8,
+        15
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": false,
+      "calls": 5,
+      "tokens": 966,
+      "ms": 1420.72,
+      "margin": -1.78522,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "bakery",
+      "id": "U3",
+      "arm": "original",
+      "selected": [
+        16,
+        2,
+        23,
+        1,
+        19,
+        3
+      ],
+      "gate": false,
+      "covered": false,
+      "hit": null,
+      "calls": 0,
+      "tokens": 0,
+      "ms": 0.0,
+      "outcome": "floor_refusal"
+    },
+    {
+      "source": "bakery",
+      "id": "U3",
+      "arm": "context",
+      "selected": [
+        2,
+        16,
+        21,
+        14,
+        22,
+        15
+      ],
+      "gate": false,
+      "covered": false,
+      "hit": null,
+      "calls": 0,
+      "tokens": 0,
+      "ms": 0.0,
+      "outcome": "floor_refusal"
+    },
+    {
+      "source": "bakery",
+      "id": "U3",
+      "arm": "colbert",
+      "selected": [
+        2,
+        16,
+        17,
+        18,
+        21,
+        14
+      ],
+      "gate": false,
+      "covered": false,
+      "hit": null,
+      "calls": 0,
+      "tokens": 0,
+      "ms": 0.0,
+      "outcome": "floor_refusal"
+    },
+    {
+      "source": "bakery",
+      "id": "A4",
+      "arm": "original",
+      "selected": [
+        21,
+        12,
+        16,
+        25,
+        13,
+        7
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 5,
+      "tokens": 960,
+      "ms": 1353.42,
+      "margin": 11.15009,
+      "ordinal": 21,
+      "span": [
+        13705,
+        13709
+      ],
+      "citation": [
+        13676,
+        13715
+      ],
+      "outcome": "correct"
+    },
+    {
+      "source": "bakery",
+      "id": "A4",
+      "arm": "context",
+      "selected": [
+        12,
+        21,
+        8,
+        13,
+        17,
+        20
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 4,
+      "tokens": 958,
+      "ms": 1554.98,
+      "margin": 6.50931,
+      "ordinal": 21,
+      "span": [
+        13705,
+        13709
+      ],
+      "citation": [
+        13676,
+        13715
+      ],
+      "outcome": "correct"
+    },
+    {
+      "source": "bakery",
+      "id": "A4",
+      "arm": "colbert",
+      "selected": [
+        12,
+        21,
+        8,
+        13,
+        17,
+        20
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 4,
+      "tokens": 958,
+      "ms": 1349.27,
+      "margin": 6.50931,
+      "ordinal": 21,
+      "span": [
+        13705,
+        13709
+      ],
+      "citation": [
+        13676,
+        13715
+      ],
+      "outcome": "correct"
+    },
+    {
+      "source": "bakery",
+      "id": "U4",
+      "arm": "original",
+      "selected": [
+        21,
+        25,
+        3,
+        11,
+        16,
+        0
+      ],
+      "gate": false,
+      "covered": false,
+      "hit": null,
+      "calls": 0,
+      "tokens": 0,
+      "ms": 0.0,
+      "outcome": "floor_refusal"
+    },
+    {
+      "source": "bakery",
+      "id": "U4",
+      "arm": "context",
+      "selected": [
+        21,
+        25,
+        22,
+        13,
+        15,
+        1
+      ],
+      "gate": false,
+      "covered": false,
+      "hit": null,
+      "calls": 0,
+      "tokens": 0,
+      "ms": 0.0,
+      "outcome": "floor_refusal"
+    },
+    {
+      "source": "bakery",
+      "id": "U4",
+      "arm": "colbert",
+      "selected": [
+        21,
+        25,
+        13,
+        15,
+        1,
+        2
+      ],
+      "gate": false,
+      "covered": false,
+      "hit": null,
+      "calls": 0,
+      "tokens": 0,
+      "ms": 0.0,
+      "outcome": "floor_refusal"
+    },
+    {
+      "source": "bakery",
+      "id": "A5",
+      "arm": "original",
+      "selected": [
+        25,
+        16,
+        2,
+        3,
+        5,
+        18
+      ],
+      "gate": false,
+      "covered": true,
+      "hit": true,
+      "calls": 0,
+      "tokens": 0,
+      "ms": 0.0,
+      "outcome": "floor_refusal"
+    },
+    {
+      "source": "bakery",
+      "id": "A5",
+      "arm": "context",
+      "selected": [
+        16,
+        25,
+        26,
+        21,
+        18,
+        13
+      ],
+      "gate": false,
+      "covered": true,
+      "hit": true,
+      "calls": 0,
+      "tokens": 0,
+      "ms": 0.0,
+      "outcome": "floor_refusal"
+    },
+    {
+      "source": "bakery",
+      "id": "A5",
+      "arm": "colbert",
+      "selected": [
+        16,
+        25,
+        26,
+        21,
+        18,
+        13
+      ],
+      "gate": false,
+      "covered": true,
+      "hit": true,
+      "calls": 0,
+      "tokens": 0,
+      "ms": 0.0,
+      "outcome": "floor_refusal"
+    },
+    {
+      "source": "bakery",
+      "id": "U5",
+      "arm": "original",
+      "selected": [
+        25,
+        16,
+        20,
+        3,
+        2,
+        26
+      ],
+      "gate": false,
+      "covered": false,
+      "hit": null,
+      "calls": 0,
+      "tokens": 0,
+      "ms": 0.0,
+      "outcome": "floor_refusal"
+    },
+    {
+      "source": "bakery",
+      "id": "U5",
+      "arm": "context",
+      "selected": [
+        16,
+        25,
+        26,
+        18,
+        21,
+        13
+      ],
+      "gate": false,
+      "covered": false,
+      "hit": null,
+      "calls": 0,
+      "tokens": 0,
+      "ms": 0.0,
+      "outcome": "floor_refusal"
+    },
+    {
+      "source": "bakery",
+      "id": "U5",
+      "arm": "colbert",
+      "selected": [
+        16,
+        25,
+        26,
+        18,
+        21,
+        13
+      ],
+      "gate": false,
+      "covered": false,
+      "hit": null,
+      "calls": 0,
+      "tokens": 0,
+      "ms": 0.0,
+      "outcome": "floor_refusal"
+    },
+    {
+      "source": "cave",
+      "id": "C3-01A",
+      "arm": "original",
+      "selected": [
+        3,
+        6,
+        26,
+        2,
+        5,
+        18
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": false,
+      "calls": 4,
+      "tokens": 298,
+      "ms": 478.5,
+      "margin": -0.33276,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "cave",
+      "id": "C3-01A",
+      "arm": "context",
+      "selected": [
+        3,
+        6,
+        26,
+        4,
+        34,
+        8
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 5,
+      "tokens": 283,
+      "ms": 508.83,
+      "margin": 1.75143,
+      "ordinal": 3,
+      "span": [
+        535,
+        540
+      ],
+      "citation": [
+        516,
+        588
+      ],
+      "outcome": "wrong"
+    },
+    {
+      "source": "cave",
+      "id": "C3-01A",
+      "arm": "colbert",
+      "selected": [
+        3,
+        6,
+        26,
+        4,
+        7,
+        22
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 4,
+      "tokens": 294,
+      "ms": 446.64,
+      "margin": 1.75143,
+      "ordinal": 3,
+      "span": [
+        535,
+        540
+      ],
+      "citation": [
+        516,
+        588
+      ],
+      "outcome": "wrong"
+    },
+    {
+      "source": "cave",
+      "id": "C3-01R",
+      "arm": "original",
+      "selected": [
+        3,
+        6,
+        24,
+        8,
+        0,
+        2
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 5,
+      "tokens": 333,
+      "ms": 529.92,
+      "margin": -4.7556,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "cave",
+      "id": "C3-01R",
+      "arm": "context",
+      "selected": [
+        3,
+        6,
+        24,
+        4,
+        23,
+        34
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 4,
+      "tokens": 279,
+      "ms": 467.78,
+      "margin": -2.93796,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "cave",
+      "id": "C3-01R",
+      "arm": "colbert",
+      "selected": [
+        3,
+        6,
+        24,
+        4,
+        7,
+        23
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 3,
+      "tokens": 280,
+      "ms": 495.95,
+      "margin": -2.93796,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "cave",
+      "id": "C3-02A",
+      "arm": "original",
+      "selected": [
+        9,
+        5,
+        18,
+        32,
+        35,
+        3
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": false,
+      "calls": 6,
+      "tokens": 391,
+      "ms": 715.78,
+      "margin": 4.42456,
+      "ordinal": 9,
+      "span": [
+        1344,
+        1348
+      ],
+      "citation": [
+        1338,
+        1417
+      ],
+      "outcome": "wrong"
+    },
+    {
+      "source": "cave",
+      "id": "C3-02A",
+      "arm": "context",
+      "selected": [
+        5,
+        9,
+        18,
+        6,
+        11,
+        35
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 5,
+      "tokens": 357,
+      "ms": 661.98,
+      "margin": 4.42456,
+      "ordinal": 9,
+      "span": [
+        1344,
+        1348
+      ],
+      "citation": [
+        1338,
+        1417
+      ],
+      "outcome": "wrong"
+    },
+    {
+      "source": "cave",
+      "id": "C3-02A",
+      "arm": "colbert",
+      "selected": [
+        5,
+        9,
+        18,
+        6,
+        11,
+        35
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 5,
+      "tokens": 357,
+      "ms": 677.27,
+      "margin": 4.42456,
+      "ordinal": 9,
+      "span": [
+        1344,
+        1348
+      ],
+      "citation": [
+        1338,
+        1417
+      ],
+      "outcome": "wrong"
+    },
+    {
+      "source": "cave",
+      "id": "C3-02R",
+      "arm": "original",
+      "selected": [
+        9,
+        5,
+        3,
+        18,
+        24,
+        17
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 5,
+      "tokens": 344,
+      "ms": 569.88,
+      "margin": 0.70263,
+      "ordinal": 9,
+      "span": [
+        1344,
+        1348
+      ],
+      "citation": [
+        1338,
+        1417
+      ],
+      "outcome": "unsupported_answer"
+    },
+    {
+      "source": "cave",
+      "id": "C3-02R",
+      "arm": "context",
+      "selected": [
+        3,
+        5,
+        9,
+        6,
+        23,
+        35
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 5,
+      "tokens": 339,
+      "ms": 540.8,
+      "margin": 0.70263,
+      "ordinal": 9,
+      "span": [
+        1344,
+        1348
+      ],
+      "citation": [
+        1338,
+        1417
+      ],
+      "outcome": "unsupported_answer"
+    },
+    {
+      "source": "cave",
+      "id": "C3-02R",
+      "arm": "colbert",
+      "selected": [
+        3,
+        5,
+        9,
+        23,
+        35,
+        0
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 6,
+      "tokens": 367,
+      "ms": 563.41,
+      "margin": 0.70263,
+      "ordinal": 9,
+      "span": [
+        1344,
+        1348
+      ],
+      "citation": [
+        1338,
+        1417
+      ],
+      "outcome": "unsupported_answer"
+    },
+    {
+      "source": "cave",
+      "id": "C3-03A",
+      "arm": "original",
+      "selected": [
+        16,
+        22,
+        13,
+        17,
+        1,
+        32
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 5,
+      "tokens": 347,
+      "ms": 563.66,
+      "margin": 2.2007,
+      "ordinal": 17,
+      "span": [
+        2473,
+        2478
+      ],
+      "citation": [
+        2466,
+        2527
+      ],
+      "outcome": "correct"
+    },
+    {
+      "source": "cave",
+      "id": "C3-03A",
+      "arm": "context",
+      "selected": [
+        16,
+        22,
+        17,
+        23,
+        18,
+        27
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 3,
+      "tokens": 290,
+      "ms": 509.62,
+      "margin": 1.73737,
+      "ordinal": 17,
+      "span": [
+        2473,
+        2478
+      ],
+      "citation": [
+        2466,
+        2527
+      ],
+      "outcome": "correct"
+    },
+    {
+      "source": "cave",
+      "id": "C3-03A",
+      "arm": "colbert",
+      "selected": [
+        16,
+        22,
+        17,
+        18,
+        27,
+        9
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 4,
+      "tokens": 317,
+      "ms": 616.65,
+      "margin": 1.73737,
+      "ordinal": 17,
+      "span": [
+        2473,
+        2478
+      ],
+      "citation": [
+        2466,
+        2527
+      ],
+      "outcome": "correct"
+    },
+    {
+      "source": "cave",
+      "id": "C3-03R",
+      "arm": "original",
+      "selected": [
+        16,
+        22,
+        13,
+        1,
+        32,
+        17
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 5,
+      "tokens": 347,
+      "ms": 690.47,
+      "margin": 2.54291,
+      "ordinal": 17,
+      "span": [
+        2473,
+        2478
+      ],
+      "citation": [
+        2466,
+        2527
+      ],
+      "outcome": "unsupported_answer"
+    },
+    {
+      "source": "cave",
+      "id": "C3-03R",
+      "arm": "context",
+      "selected": [
+        16,
+        22,
+        17,
+        4,
+        18,
+        27
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 4,
+      "tokens": 299,
+      "ms": 584.4,
+      "margin": 1.60275,
+      "ordinal": 17,
+      "span": [
+        2473,
+        2478
+      ],
+      "citation": [
+        2466,
+        2527
+      ],
+      "outcome": "unsupported_answer"
+    },
+    {
+      "source": "cave",
+      "id": "C3-03R",
+      "arm": "colbert",
+      "selected": [
+        16,
+        22,
+        17,
+        4,
+        18,
+        27
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 4,
+      "tokens": 299,
+      "ms": 554.86,
+      "margin": 1.60275,
+      "ordinal": 17,
+      "span": [
+        2473,
+        2478
+      ],
+      "citation": [
+        2466,
+        2527
+      ],
+      "outcome": "unsupported_answer"
+    },
+    {
+      "source": "cave",
+      "id": "C3-04A",
+      "arm": "original",
+      "selected": [
+        24,
+        23,
+        29,
+        36,
+        11,
+        27
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 5,
+      "tokens": 326,
+      "ms": 549.71,
+      "margin": 5.51733,
+      "ordinal": 24,
+      "span": [
+        3461,
+        3465
+      ],
+      "citation": [
+        3456,
+        3532
+      ],
+      "outcome": "wrong"
+    },
+    {
+      "source": "cave",
+      "id": "C3-04A",
+      "arm": "context",
+      "selected": [
+        23,
+        24,
+        29,
+        25,
+        30,
+        36
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": false,
+      "calls": 3,
+      "tokens": 309,
+      "ms": 486.62,
+      "margin": 5.06201,
+      "ordinal": 24,
+      "span": [
+        3461,
+        3465
+      ],
+      "citation": [
+        3456,
+        3532
+      ],
+      "outcome": "wrong"
+    },
+    {
+      "source": "cave",
+      "id": "C3-04A",
+      "arm": "colbert",
+      "selected": [
+        23,
+        24,
+        29,
+        30,
+        36,
+        12
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": false,
+      "calls": 4,
+      "tokens": 319,
+      "ms": 515.06,
+      "margin": 5.51733,
+      "ordinal": 24,
+      "span": [
+        3461,
+        3465
+      ],
+      "citation": [
+        3456,
+        3532
+      ],
+      "outcome": "wrong"
+    },
+    {
+      "source": "cave",
+      "id": "C3-04R",
+      "arm": "original",
+      "selected": [
+        24,
+        23,
+        29,
+        36,
+        11,
+        30
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 4,
+      "tokens": 317,
+      "ms": 550.85,
+      "margin": -3.24479,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "cave",
+      "id": "C3-04R",
+      "arm": "context",
+      "selected": [
+        23,
+        24,
+        29,
+        30,
+        36,
+        5
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 4,
+      "tokens": 329,
+      "ms": 608.21,
+      "margin": -3.21051,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "cave",
+      "id": "C3-04R",
+      "arm": "colbert",
+      "selected": [
+        23,
+        24,
+        29,
+        30,
+        36,
+        5
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 4,
+      "tokens": 329,
+      "ms": 558.82,
+      "margin": -3.21051,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "cave",
+      "id": "C3-05A",
+      "arm": "original",
+      "selected": [
+        32,
+        12,
+        18,
+        15,
+        1,
+        0
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 5,
+      "tokens": 371,
+      "ms": 600.94,
+      "margin": 9.55895,
+      "ordinal": 32,
+      "span": [
+        4688,
+        4706
+      ],
+      "citation": [
+        4639,
+        4706
+      ],
+      "outcome": "correct"
+    },
+    {
+      "source": "cave",
+      "id": "C3-05A",
+      "arm": "context",
+      "selected": [
+        12,
+        32,
+        13,
+        19,
+        18,
+        2
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 4,
+      "tokens": 328,
+      "ms": 546.0,
+      "margin": 9.55895,
+      "ordinal": 32,
+      "span": [
+        4688,
+        4706
+      ],
+      "citation": [
+        4639,
+        4706
+      ],
+      "outcome": "correct"
+    },
+    {
+      "source": "cave",
+      "id": "C3-05A",
+      "arm": "colbert",
+      "selected": [
+        12,
+        32,
+        33,
+        13,
+        18,
+        2
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 4,
+      "tokens": 345,
+      "ms": 627.1,
+      "margin": 6.55795,
+      "ordinal": 32,
+      "span": [
+        4688,
+        4706
+      ],
+      "citation": [
+        4639,
+        4706
+      ],
+      "outcome": "correct"
+    },
+    {
+      "source": "cave",
+      "id": "C3-05R",
+      "arm": "original",
+      "selected": [
+        32,
+        12,
+        18,
+        15,
+        1,
+        0
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 5,
+      "tokens": 361,
+      "ms": 603.07,
+      "margin": 4.20734,
+      "ordinal": 32,
+      "span": [
+        4783,
+        4810
+      ],
+      "citation": [
+        4777,
+        4810
+      ],
+      "outcome": "unsupported_answer"
+    },
+    {
+      "source": "cave",
+      "id": "C3-05R",
+      "arm": "context",
+      "selected": [
+        12,
+        32,
+        18,
+        13,
+        2,
+        1
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 4,
+      "tokens": 338,
+      "ms": 584.2,
+      "margin": 4.20734,
+      "ordinal": 32,
+      "span": [
+        4783,
+        4810
+      ],
+      "citation": [
+        4777,
+        4810
+      ],
+      "outcome": "unsupported_answer"
+    },
+    {
+      "source": "cave",
+      "id": "C3-05R",
+      "arm": "colbert",
+      "selected": [
+        12,
+        32,
+        18,
+        13,
+        2,
+        1
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 4,
+      "tokens": 338,
+      "ms": 565.53,
+      "margin": 4.20734,
+      "ordinal": 32,
+      "span": [
+        4783,
+        4810
+      ],
+      "citation": [
+        4777,
+        4810
+      ],
+      "outcome": "unsupported_answer"
+    },
+    {
+      "source": "cave",
+      "id": "C3-06A",
+      "arm": "original",
+      "selected": [
+        36,
+        0,
+        15,
+        7,
+        8,
+        29
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 5,
+      "tokens": 360,
+      "ms": 563.28,
+      "margin": 12.07826,
+      "ordinal": 36,
+      "span": [
+        5315,
+        5334
+      ],
+      "citation": [
+        5264,
+        5334
+      ],
+      "outcome": "correct"
+    },
+    {
+      "source": "cave",
+      "id": "C3-06A",
+      "arm": "context",
+      "selected": [
+        0,
+        36,
+        37,
+        1,
+        8,
+        30
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 4,
+      "tokens": 334,
+      "ms": 604.94,
+      "margin": 10.27311,
+      "ordinal": 36,
+      "span": [
+        5315,
+        5334
+      ],
+      "citation": [
+        5264,
+        5334
+      ],
+      "outcome": "correct"
+    },
+    {
+      "source": "cave",
+      "id": "C3-06A",
+      "arm": "colbert",
+      "selected": [
+        0,
+        36,
+        37,
+        1,
+        8,
+        30
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 4,
+      "tokens": 334,
+      "ms": 616.12,
+      "margin": 10.27311,
+      "ordinal": 36,
+      "span": [
+        5315,
+        5334
+      ],
+      "citation": [
+        5264,
+        5334
+      ],
+      "outcome": "correct"
+    },
+    {
+      "source": "cave",
+      "id": "C3-06R",
+      "arm": "original",
+      "selected": [
+        36,
+        0,
+        8,
+        15,
+        29,
+        7
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 5,
+      "tokens": 365,
+      "ms": 656.37,
+      "margin": 7.35145,
+      "ordinal": 36,
+      "span": [
+        5315,
+        5334
+      ],
+      "citation": [
+        5264,
+        5334
+      ],
+      "outcome": "unsupported_answer"
+    },
+    {
+      "source": "cave",
+      "id": "C3-06R",
+      "arm": "context",
+      "selected": [
+        0,
+        36,
+        37,
+        1,
+        8,
+        30
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 4,
+      "tokens": 338,
+      "ms": 538.89,
+      "margin": 5.74474,
+      "ordinal": 36,
+      "span": [
+        5315,
+        5334
+      ],
+      "citation": [
+        5264,
+        5334
+      ],
+      "outcome": "unsupported_answer"
+    },
+    {
+      "source": "cave",
+      "id": "C3-06R",
+      "arm": "colbert",
+      "selected": [
+        0,
+        36,
+        37,
+        1,
+        8,
+        30
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 4,
+      "tokens": 338,
+      "ms": 747.53,
+      "margin": 5.74474,
+      "ordinal": 36,
+      "span": [
+        5315,
+        5334
+      ],
+      "citation": [
+        5264,
+        5334
+      ],
+      "outcome": "unsupported_answer"
+    },
+    {
+      "source": "festival",
+      "id": "C1-01A",
+      "arm": "original",
+      "selected": [
+        3,
+        8,
+        12,
+        17,
+        4,
+        34
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 5,
+      "tokens": 289,
+      "ms": 553.94,
+      "margin": -2.69531,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "festival",
+      "id": "C1-01A",
+      "arm": "context",
+      "selected": [
+        3,
+        8,
+        4,
+        9,
+        12,
+        34
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 4,
+      "tokens": 265,
+      "ms": 524.11,
+      "margin": -2.69531,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "festival",
+      "id": "C1-01A",
+      "arm": "colbert",
+      "selected": [
+        3,
+        8,
+        4,
+        12,
+        34,
+        17
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 5,
+      "tokens": 289,
+      "ms": 577.28,
+      "margin": -2.69531,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "festival",
+      "id": "C1-01R",
+      "arm": "original",
+      "selected": [
+        3,
+        8,
+        12,
+        34,
+        6,
+        0
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 6,
+      "tokens": 351,
+      "ms": 702.47,
+      "margin": -4.79521,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "festival",
+      "id": "C1-01R",
+      "arm": "context",
+      "selected": [
+        3,
+        8,
+        4,
+        9,
+        12,
+        34
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 4,
+      "tokens": 293,
+      "ms": 528.18,
+      "margin": -4.79521,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "festival",
+      "id": "C1-01R",
+      "arm": "colbert",
+      "selected": [
+        3,
+        8,
+        4,
+        9,
+        12,
+        34
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 4,
+      "tokens": 293,
+      "ms": 563.58,
+      "margin": -4.79521,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "festival",
+      "id": "C1-02A",
+      "arm": "original",
+      "selected": [
+        7,
+        29,
+        0,
+        1,
+        8,
+        11
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": false,
+      "calls": 4,
+      "tokens": 316,
+      "ms": 547.88,
+      "margin": -3.4161,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "festival",
+      "id": "C1-02A",
+      "arm": "context",
+      "selected": [
+        7,
+        29,
+        8,
+        30,
+        1,
+        22
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": false,
+      "calls": 4,
+      "tokens": 275,
+      "ms": 497.19,
+      "margin": -4.50541,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "festival",
+      "id": "C1-02A",
+      "arm": "colbert",
+      "selected": [
+        7,
+        29,
+        8,
+        30,
+        34,
+        1
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": false,
+      "calls": 4,
+      "tokens": 293,
+      "ms": 541.86,
+      "margin": -4.50541,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "festival",
+      "id": "C1-02R",
+      "arm": "original",
+      "selected": [
+        7,
+        29,
+        0,
+        30,
+        33,
+        8
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 4,
+      "tokens": 273,
+      "ms": 471.44,
+      "margin": 0.38014,
+      "ordinal": 7,
+      "span": [
+        982,
+        987
+      ],
+      "citation": [
+        976,
+        1041
+      ],
+      "outcome": "unsupported_answer"
+    },
+    {
+      "source": "festival",
+      "id": "C1-02R",
+      "arm": "context",
+      "selected": [
+        7,
+        29,
+        30,
+        8,
+        23,
+        14
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 4,
+      "tokens": 275,
+      "ms": 490.1,
+      "margin": 0.38014,
+      "ordinal": 7,
+      "span": [
+        982,
+        987
+      ],
+      "citation": [
+        976,
+        1041
+      ],
+      "outcome": "unsupported_answer"
+    },
+    {
+      "source": "festival",
+      "id": "C1-02R",
+      "arm": "colbert",
+      "selected": [
+        7,
+        29,
+        30,
+        8,
+        14,
+        6
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 3,
+      "tokens": 258,
+      "ms": 469.34,
+      "margin": -0.1437,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "festival",
+      "id": "C1-03A",
+      "arm": "original",
+      "selected": [
+        15,
+        14,
+        31,
+        25,
+        17,
+        33
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": false,
+      "calls": 5,
+      "tokens": 271,
+      "ms": 538.82,
+      "margin": -2.65933,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "festival",
+      "id": "C1-03A",
+      "arm": "context",
+      "selected": [
+        14,
+        15,
+        16,
+        17,
+        31,
+        23
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 3,
+      "tokens": 266,
+      "ms": 522.35,
+      "margin": 0.68757,
+      "ordinal": 16,
+      "span": [
+        2167,
+        2179
+      ],
+      "citation": [
+        2160,
+        2223
+      ],
+      "outcome": "correct"
+    },
+    {
+      "source": "festival",
+      "id": "C1-03A",
+      "arm": "colbert",
+      "selected": [
+        14,
+        15,
+        16,
+        17,
+        31,
+        23
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 3,
+      "tokens": 266,
+      "ms": 509.65,
+      "margin": 0.68757,
+      "ordinal": 16,
+      "span": [
+        2167,
+        2179
+      ],
+      "citation": [
+        2160,
+        2223
+      ],
+      "outcome": "correct"
+    },
+    {
+      "source": "festival",
+      "id": "C1-03R",
+      "arm": "original",
+      "selected": [
+        15,
+        14,
+        25,
+        31,
+        17,
+        34
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 5,
+      "tokens": 291,
+      "ms": 565.94,
+      "margin": -3.43564,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "festival",
+      "id": "C1-03R",
+      "arm": "context",
+      "selected": [
+        14,
+        15,
+        16,
+        17,
+        31,
+        23
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 3,
+      "tokens": 269,
+      "ms": 445.56,
+      "margin": 0.46142,
+      "ordinal": 16,
+      "span": [
+        2167,
+        2179
+      ],
+      "citation": [
+        2160,
+        2223
+      ],
+      "outcome": "unsupported_answer"
+    },
+    {
+      "source": "festival",
+      "id": "C1-03R",
+      "arm": "colbert",
+      "selected": [
+        14,
+        15,
+        16,
+        17,
+        31,
+        23
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 3,
+      "tokens": 269,
+      "ms": 438.56,
+      "margin": 0.46142,
+      "ordinal": 16,
+      "span": [
+        2167,
+        2179
+      ],
+      "citation": [
+        2160,
+        2223
+      ],
+      "outcome": "unsupported_answer"
+    },
+    {
+      "source": "festival",
+      "id": "C1-04A",
+      "arm": "original",
+      "selected": [
+        20,
+        26,
+        12,
+        10,
+        7,
+        6
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": false,
+      "calls": 5,
+      "tokens": 316,
+      "ms": 574.33,
+      "margin": 7.7249,
+      "ordinal": 20,
+      "span": [
+        2730,
+        2736
+      ],
+      "citation": [
+        2724,
+        2787
+      ],
+      "outcome": "wrong"
+    },
+    {
+      "source": "festival",
+      "id": "C1-04A",
+      "arm": "context",
+      "selected": [
+        12,
+        20,
+        26,
+        30,
+        31,
+        1
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": false,
+      "calls": 5,
+      "tokens": 292,
+      "ms": 569.14,
+      "margin": 7.7249,
+      "ordinal": 20,
+      "span": [
+        2730,
+        2736
+      ],
+      "citation": [
+        2724,
+        2787
+      ],
+      "outcome": "wrong"
+    },
+    {
+      "source": "festival",
+      "id": "C1-04A",
+      "arm": "colbert",
+      "selected": [
+        12,
+        20,
+        26,
+        30,
+        31,
+        1
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": false,
+      "calls": 5,
+      "tokens": 292,
+      "ms": 501.12,
+      "margin": 7.7249,
+      "ordinal": 20,
+      "span": [
+        2730,
+        2736
+      ],
+      "citation": [
+        2724,
+        2787
+      ],
+      "outcome": "wrong"
+    },
+    {
+      "source": "festival",
+      "id": "C1-04R",
+      "arm": "original",
+      "selected": [
+        20,
+        26,
+        12,
+        10,
+        7,
+        24
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 6,
+      "tokens": 313,
+      "ms": 544.72,
+      "margin": 8.59056,
+      "ordinal": 26,
+      "span": [
+        3500,
+        3511
+      ],
+      "citation": [
+        3465,
+        3576
+      ],
+      "outcome": "unsupported_answer"
+    },
+    {
+      "source": "festival",
+      "id": "C1-04R",
+      "arm": "context",
+      "selected": [
+        12,
+        20,
+        26,
+        31,
+        32,
+        30
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 4,
+      "tokens": 273,
+      "ms": 438.5,
+      "margin": 8.59056,
+      "ordinal": 26,
+      "span": [
+        3500,
+        3511
+      ],
+      "citation": [
+        3465,
+        3576
+      ],
+      "outcome": "unsupported_answer"
+    },
+    {
+      "source": "festival",
+      "id": "C1-04R",
+      "arm": "colbert",
+      "selected": [
+        12,
+        20,
+        26,
+        31,
+        32,
+        30
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 4,
+      "tokens": 273,
+      "ms": 503.18,
+      "margin": 8.59056,
+      "ordinal": 26,
+      "span": [
+        3500,
+        3511
+      ],
+      "citation": [
+        3465,
+        3576
+      ],
+      "outcome": "unsupported_answer"
+    },
+    {
+      "source": "festival",
+      "id": "C1-05A",
+      "arm": "original",
+      "selected": [
+        27,
+        6,
+        9,
+        35,
+        24,
+        14
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 6,
+      "tokens": 285,
+      "ms": 503.15,
+      "margin": 9.32949,
+      "ordinal": 27,
+      "span": [
+        3735,
+        3768
+      ],
+      "citation": [
+        3694,
+        3768
+      ],
+      "outcome": "correct"
+    },
+    {
+      "source": "festival",
+      "id": "C1-05A",
+      "arm": "context",
+      "selected": [
+        6,
+        27,
+        28,
+        26,
+        10,
+        9
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 3,
+      "tokens": 278,
+      "ms": 537.5,
+      "margin": 6.74836,
+      "ordinal": 27,
+      "span": [
+        3735,
+        3768
+      ],
+      "citation": [
+        3694,
+        3768
+      ],
+      "outcome": "correct"
+    },
+    {
+      "source": "festival",
+      "id": "C1-05A",
+      "arm": "colbert",
+      "selected": [
+        6,
+        27,
+        28,
+        26,
+        10,
+        9
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 3,
+      "tokens": 278,
+      "ms": 465.9,
+      "margin": 6.74836,
+      "ordinal": 27,
+      "span": [
+        3735,
+        3768
+      ],
+      "citation": [
+        3694,
+        3768
+      ],
+      "outcome": "correct"
+    },
+    {
+      "source": "festival",
+      "id": "C1-05R",
+      "arm": "original",
+      "selected": [
+        27,
+        9,
+        35,
+        6,
+        15,
+        14
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 5,
+      "tokens": 287,
+      "ms": 517.3,
+      "margin": -0.62333,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "festival",
+      "id": "C1-05R",
+      "arm": "context",
+      "selected": [
+        9,
+        27,
+        23,
+        30,
+        26,
+        4
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 5,
+      "tokens": 282,
+      "ms": 632.98,
+      "margin": -1.70083,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "festival",
+      "id": "C1-05R",
+      "arm": "colbert",
+      "selected": [
+        9,
+        27,
+        28,
+        23,
+        30,
+        26
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 4,
+      "tokens": 287,
+      "ms": 515.89,
+      "margin": -3.20904,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "festival",
+      "id": "C1-06A",
+      "arm": "original",
+      "selected": [
+        32,
+        29,
+        0,
+        30,
+        33,
+        8
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 4,
+      "tokens": 259,
+      "ms": 422.37,
+      "margin": 6.41706,
+      "ordinal": 32,
+      "span": [
+        4306,
+        4342
+      ],
+      "citation": [
+        4276,
+        4342
+      ],
+      "outcome": "correct"
+    },
+    {
+      "source": "festival",
+      "id": "C1-06A",
+      "arm": "context",
+      "selected": [
+        29,
+        32,
+        33,
+        30,
+        27,
+        28
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 2,
+      "tokens": 250,
+      "ms": 359.01,
+      "margin": 6.41706,
+      "ordinal": 32,
+      "span": [
+        4306,
+        4342
+      ],
+      "citation": [
+        4276,
+        4342
+      ],
+      "outcome": "correct"
+    },
+    {
+      "source": "festival",
+      "id": "C1-06A",
+      "arm": "colbert",
+      "selected": [
+        29,
+        32,
+        33,
+        30,
+        1,
+        27
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 4,
+      "tokens": 264,
+      "ms": 456.48,
+      "margin": 6.41706,
+      "ordinal": 32,
+      "span": [
+        4306,
+        4342
+      ],
+      "citation": [
+        4276,
+        4342
+      ],
+      "outcome": "correct"
+    },
+    {
+      "source": "festival",
+      "id": "C1-06R",
+      "arm": "original",
+      "selected": [
+        29,
+        32,
+        33,
+        0,
+        8,
+        30
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 4,
+      "tokens": 259,
+      "ms": 467.43,
+      "margin": -0.03598,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "festival",
+      "id": "C1-06R",
+      "arm": "context",
+      "selected": [
+        29,
+        32,
+        33,
+        30,
+        1,
+        27
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 4,
+      "tokens": 264,
+      "ms": 476.98,
+      "margin": -2.35833,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "festival",
+      "id": "C1-06R",
+      "arm": "colbert",
+      "selected": [
+        29,
+        32,
+        33,
+        30,
+        1,
+        27
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 4,
+      "tokens": 264,
+      "ms": 505.66,
+      "margin": -2.35833,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "greenhouse",
+      "id": "L2-01A",
+      "arm": "original",
+      "selected": [
+        2,
+        13,
+        11,
+        8,
+        20,
+        6
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": false,
+      "calls": 6,
+      "tokens": 269,
+      "ms": 526.75,
+      "margin": -3.54651,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "greenhouse",
+      "id": "L2-01A",
+      "arm": "context",
+      "selected": [
+        2,
+        13,
+        3,
+        15,
+        7,
+        11
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 5,
+      "tokens": 291,
+      "ms": 486.55,
+      "margin": -4.86209,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "greenhouse",
+      "id": "L2-01A",
+      "arm": "colbert",
+      "selected": [
+        2,
+        13,
+        3,
+        15,
+        7,
+        11
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 5,
+      "tokens": 291,
+      "ms": 467.69,
+      "margin": -4.86209,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "greenhouse",
+      "id": "L2-01R",
+      "arm": "original",
+      "selected": [
+        2,
+        39,
+        14,
+        8,
+        3,
+        16
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 5,
+      "tokens": 281,
+      "ms": 462.01,
+      "margin": -4.76775,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "greenhouse",
+      "id": "L2-01R",
+      "arm": "context",
+      "selected": [
+        2,
+        39,
+        3,
+        11,
+        7,
+        20
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 5,
+      "tokens": 292,
+      "ms": 538.71,
+      "margin": -6.51851,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "greenhouse",
+      "id": "L2-01R",
+      "arm": "colbert",
+      "selected": [
+        2,
+        39,
+        3,
+        11,
+        7,
+        0
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 5,
+      "tokens": 306,
+      "ms": 557.82,
+      "margin": -4.16127,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "greenhouse",
+      "id": "L2-02A",
+      "arm": "original",
+      "selected": [
+        5,
+        16,
+        27,
+        44,
+        19,
+        45
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": false,
+      "calls": 5,
+      "tokens": 345,
+      "ms": 592.87,
+      "margin": -0.48536,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "greenhouse",
+      "id": "L2-02A",
+      "arm": "context",
+      "selected": [
+        5,
+        16,
+        27,
+        6,
+        45,
+        28
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": false,
+      "calls": 4,
+      "tokens": 333,
+      "ms": 597.65,
+      "margin": 0.11506,
+      "ordinal": 45,
+      "span": [
+        6401,
+        6412
+      ],
+      "citation": [
+        6375,
+        6453
+      ],
+      "outcome": "wrong"
+    },
+    {
+      "source": "greenhouse",
+      "id": "L2-02A",
+      "arm": "colbert",
+      "selected": [
+        5,
+        16,
+        27,
+        6,
+        45,
+        20
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": false,
+      "calls": 5,
+      "tokens": 345,
+      "ms": 568.64,
+      "margin": 0.11506,
+      "ordinal": 45,
+      "span": [
+        6401,
+        6412
+      ],
+      "citation": [
+        6375,
+        6453
+      ],
+      "outcome": "wrong"
+    },
+    {
+      "source": "greenhouse",
+      "id": "L2-02R",
+      "arm": "original",
+      "selected": [
+        5,
+        6,
+        37,
+        1,
+        36,
+        21
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 4,
+      "tokens": 315,
+      "ms": 525.66,
+      "margin": -1.86191,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "greenhouse",
+      "id": "L2-02R",
+      "arm": "context",
+      "selected": [
+        5,
+        6,
+        37,
+        38,
+        9,
+        10
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 3,
+      "tokens": 307,
+      "ms": 546.86,
+      "margin": -0.31839,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "greenhouse",
+      "id": "L2-02R",
+      "arm": "colbert",
+      "selected": [
+        5,
+        6,
+        37,
+        9,
+        10,
+        22
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 4,
+      "tokens": 311,
+      "ms": 555.79,
+      "margin": -0.31839,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "greenhouse",
+      "id": "L2-03A",
+      "arm": "original",
+      "selected": [
+        12,
+        0,
+        27,
+        8,
+        29,
+        13
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 5,
+      "tokens": 302,
+      "ms": 503.51,
+      "margin": -2.30938,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "greenhouse",
+      "id": "L2-03A",
+      "arm": "context",
+      "selected": [
+        0,
+        12,
+        27,
+        13,
+        14,
+        15
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 3,
+      "tokens": 305,
+      "ms": 541.86,
+      "margin": -1.92767,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "greenhouse",
+      "id": "L2-03A",
+      "arm": "colbert",
+      "selected": [
+        0,
+        12,
+        27,
+        13,
+        14,
+        15
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 3,
+      "tokens": 305,
+      "ms": 519.23,
+      "margin": -1.92767,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "greenhouse",
+      "id": "L2-03R",
+      "arm": "original",
+      "selected": [
+        12,
+        0,
+        13,
+        27,
+        29,
+        8
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 5,
+      "tokens": 302,
+      "ms": 517.43,
+      "margin": -3.18011,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "greenhouse",
+      "id": "L2-03R",
+      "arm": "context",
+      "selected": [
+        0,
+        12,
+        13,
+        14,
+        15,
+        45
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 3,
+      "tokens": 309,
+      "ms": 494.43,
+      "margin": -3.28985,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "greenhouse",
+      "id": "L2-03R",
+      "arm": "colbert",
+      "selected": [
+        0,
+        12,
+        13,
+        14,
+        15,
+        45
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 3,
+      "tokens": 309,
+      "ms": 513.74,
+      "margin": -3.28985,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "greenhouse",
+      "id": "L2-04A",
+      "arm": "original",
+      "selected": [
+        15,
+        2,
+        20,
+        34,
+        28,
+        42
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 6,
+      "tokens": 323,
+      "ms": 673.31,
+      "margin": 1.26178,
+      "ordinal": 15,
+      "span": [
+        2011,
+        2021
+      ],
+      "citation": [
+        2005,
+        2100
+      ],
+      "outcome": "wrong"
+    },
+    {
+      "source": "greenhouse",
+      "id": "L2-04A",
+      "arm": "context",
+      "selected": [
+        2,
+        15,
+        16,
+        11,
+        10,
+        20
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 4,
+      "tokens": 298,
+      "ms": 602.91,
+      "margin": 1.85384,
+      "ordinal": 15,
+      "span": [
+        2011,
+        2021
+      ],
+      "citation": [
+        2005,
+        2100
+      ],
+      "outcome": "wrong"
+    },
+    {
+      "source": "greenhouse",
+      "id": "L2-04A",
+      "arm": "colbert",
+      "selected": [
+        2,
+        15,
+        16,
+        11,
+        10,
+        20
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 4,
+      "tokens": 298,
+      "ms": 535.84,
+      "margin": 1.85384,
+      "ordinal": 15,
+      "span": [
+        2011,
+        2021
+      ],
+      "citation": [
+        2005,
+        2100
+      ],
+      "outcome": "wrong"
+    },
+    {
+      "source": "greenhouse",
+      "id": "L2-04R",
+      "arm": "original",
+      "selected": [
+        15,
+        2,
+        20,
+        1,
+        41,
+        13
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 5,
+      "tokens": 300,
+      "ms": 549.78,
+      "margin": -4.30329,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "greenhouse",
+      "id": "L2-04R",
+      "arm": "context",
+      "selected": [
+        2,
+        15,
+        16,
+        11,
+        10,
+        20
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 4,
+      "tokens": 294,
+      "ms": 529.25,
+      "margin": -4.30329,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "greenhouse",
+      "id": "L2-04R",
+      "arm": "colbert",
+      "selected": [
+        2,
+        15,
+        11,
+        10,
+        3,
+        20
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 4,
+      "tokens": 293,
+      "ms": 540.08,
+      "margin": -4.30329,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "greenhouse",
+      "id": "L2-05A",
+      "arm": "original",
+      "selected": [
+        23,
+        28,
+        25,
+        34,
+        42,
+        17,
+        24
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 5,
+      "tokens": 355,
+      "ms": 687.48,
+      "margin": 0.94614,
+      "ordinal": 34,
+      "span": [
+        4695,
+        4698
+      ],
+      "citation": [
+        4692,
+        4767
+      ],
+      "outcome": "wrong"
+    },
+    {
+      "source": "greenhouse",
+      "id": "L2-05A",
+      "arm": "context",
+      "selected": [
+        23,
+        24,
+        34,
+        25,
+        18,
+        32,
+        29
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 5,
+      "tokens": 359,
+      "ms": 655.92,
+      "margin": 0.94614,
+      "ordinal": 34,
+      "span": [
+        4695,
+        4698
+      ],
+      "citation": [
+        4692,
+        4767
+      ],
+      "outcome": "wrong"
+    },
+    {
+      "source": "greenhouse",
+      "id": "L2-05A",
+      "arm": "colbert",
+      "selected": [
+        23,
+        24,
+        34,
+        25,
+        18,
+        32,
+        39
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 5,
+      "tokens": 352,
+      "ms": 660.37,
+      "margin": 0.94614,
+      "ordinal": 34,
+      "span": [
+        4695,
+        4698
+      ],
+      "citation": [
+        4692,
+        4767
+      ],
+      "outcome": "wrong"
+    },
+    {
+      "source": "greenhouse",
+      "id": "L2-05R",
+      "arm": "original",
+      "selected": [
+        23,
+        31,
+        14,
+        42,
+        25,
+        34,
+        24
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 5,
+      "tokens": 359,
+      "ms": 527.96,
+      "margin": 3.03241,
+      "ordinal": 34,
+      "span": [
+        4695,
+        4698
+      ],
+      "citation": [
+        4692,
+        4767
+      ],
+      "outcome": "unsupported_answer"
+    },
+    {
+      "source": "greenhouse",
+      "id": "L2-05R",
+      "arm": "context",
+      "selected": [
+        23,
+        24,
+        31,
+        32,
+        25,
+        14,
+        39
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 4,
+      "tokens": 345,
+      "ms": 459.14,
+      "margin": -3.01571,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "greenhouse",
+      "id": "L2-05R",
+      "arm": "colbert",
+      "selected": [
+        23,
+        24,
+        31,
+        32,
+        25,
+        14,
+        39
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 4,
+      "tokens": 345,
+      "ms": 549.43,
+      "margin": -3.01571,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "greenhouse",
+      "id": "L2-06A",
+      "arm": "original",
+      "selected": [
+        29,
+        34,
+        11,
+        2,
+        18,
+        28
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 5,
+      "tokens": 314,
+      "ms": 543.27,
+      "margin": 1.28043,
+      "ordinal": 34,
+      "span": [
+        4743,
+        4767
+      ],
+      "citation": [
+        4692,
+        4767
+      ],
+      "outcome": "correct"
+    },
+    {
+      "source": "greenhouse",
+      "id": "L2-06A",
+      "arm": "context",
+      "selected": [
+        29,
+        34,
+        30,
+        35,
+        32,
+        11
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 4,
+      "tokens": 306,
+      "ms": 539.95,
+      "margin": -0.24535,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "greenhouse",
+      "id": "L2-06A",
+      "arm": "colbert",
+      "selected": [
+        29,
+        34,
+        30,
+        35,
+        32,
+        11
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 4,
+      "tokens": 306,
+      "ms": 510.73,
+      "margin": -0.24535,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "greenhouse",
+      "id": "L2-06R",
+      "arm": "original",
+      "selected": [
+        29,
+        34,
+        11,
+        32,
+        2,
+        19
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 6,
+      "tokens": 324,
+      "ms": 532.87,
+      "margin": -3.37865,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "greenhouse",
+      "id": "L2-06R",
+      "arm": "context",
+      "selected": [
+        29,
+        34,
+        30,
+        35,
+        32,
+        19
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 4,
+      "tokens": 308,
+      "ms": 481.46,
+      "margin": -3.37865,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "greenhouse",
+      "id": "L2-06R",
+      "arm": "colbert",
+      "selected": [
+        29,
+        34,
+        30,
+        35,
+        32,
+        19
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 4,
+      "tokens": 308,
+      "ms": 574.71,
+      "margin": -3.37865,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "greenhouse",
+      "id": "L2-07A",
+      "arm": "original",
+      "selected": [
+        37,
+        6,
+        38,
+        28,
+        18,
+        33
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 5,
+      "tokens": 319,
+      "ms": 554.84,
+      "margin": 7.77707,
+      "ordinal": 37,
+      "span": [
+        5205,
+        5238
+      ],
+      "citation": [
+        5162,
+        5238
+      ],
+      "outcome": "correct"
+    },
+    {
+      "source": "greenhouse",
+      "id": "L2-07A",
+      "arm": "context",
+      "selected": [
+        6,
+        37,
+        38,
+        28,
+        41,
+        9
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 5,
+      "tokens": 313,
+      "ms": 529.72,
+      "margin": 7.77707,
+      "ordinal": 37,
+      "span": [
+        5205,
+        5238
+      ],
+      "citation": [
+        5162,
+        5238
+      ],
+      "outcome": "correct"
+    },
+    {
+      "source": "greenhouse",
+      "id": "L2-07A",
+      "arm": "colbert",
+      "selected": [
+        6,
+        37,
+        38,
+        28,
+        10,
+        41
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 5,
+      "tokens": 319,
+      "ms": 577.45,
+      "margin": 7.77707,
+      "ordinal": 37,
+      "span": [
+        5205,
+        5238
+      ],
+      "citation": [
+        5162,
+        5238
+      ],
+      "outcome": "correct"
+    },
+    {
+      "source": "greenhouse",
+      "id": "L2-07R",
+      "arm": "original",
+      "selected": [
+        37,
+        38,
+        24,
+        6,
+        18,
+        28
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 5,
+      "tokens": 314,
+      "ms": 527.05,
+      "margin": -4.9676,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "greenhouse",
+      "id": "L2-07R",
+      "arm": "context",
+      "selected": [
+        24,
+        37,
+        38,
+        6,
+        9,
+        28
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 5,
+      "tokens": 306,
+      "ms": 521.28,
+      "margin": -4.9676,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "greenhouse",
+      "id": "L2-07R",
+      "arm": "colbert",
+      "selected": [
+        24,
+        37,
+        38,
+        6,
+        10,
+        9
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 4,
+      "tokens": 295,
+      "ms": 436.17,
+      "margin": -3.0135,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "greenhouse",
+      "id": "L2-08A",
+      "arm": "original",
+      "selected": [
+        43,
+        45,
+        42,
+        2,
+        0,
+        44
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 3,
+      "tokens": 315,
+      "ms": 477.56,
+      "margin": 3.31196,
+      "ordinal": 43,
+      "span": [
+        6129,
+        6142
+      ],
+      "citation": [
+        6079,
+        6142
+      ],
+      "outcome": "correct"
+    },
+    {
+      "source": "greenhouse",
+      "id": "L2-08A",
+      "arm": "context",
+      "selected": [
+        0,
+        42,
+        43,
+        44,
+        45,
+        16
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 3,
+      "tokens": 325,
+      "ms": 485.69,
+      "margin": 3.31196,
+      "ordinal": 43,
+      "span": [
+        6129,
+        6142
+      ],
+      "citation": [
+        6079,
+        6142
+      ],
+      "outcome": "correct"
+    },
+    {
+      "source": "greenhouse",
+      "id": "L2-08A",
+      "arm": "colbert",
+      "selected": [
+        0,
+        42,
+        43,
+        44,
+        45,
+        16
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 3,
+      "tokens": 325,
+      "ms": 471.52,
+      "margin": 3.31196,
+      "ordinal": 43,
+      "span": [
+        6129,
+        6142
+      ],
+      "citation": [
+        6079,
+        6142
+      ],
+      "outcome": "correct"
+    },
+    {
+      "source": "greenhouse",
+      "id": "L2-08R",
+      "arm": "original",
+      "selected": [
+        43,
+        45,
+        42,
+        44,
+        2,
+        29
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 3,
+      "tokens": 312,
+      "ms": 509.94,
+      "margin": -2.79645,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "greenhouse",
+      "id": "L2-08R",
+      "arm": "context",
+      "selected": [
+        42,
+        43,
+        44,
+        45,
+        16,
+        0
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 3,
+      "tokens": 328,
+      "ms": 610.36,
+      "margin": -1.06683,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "greenhouse",
+      "id": "L2-08R",
+      "arm": "colbert",
+      "selected": [
+        42,
+        43,
+        44,
+        45,
+        46,
+        16
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 2,
+      "tokens": 304,
+      "ms": 493.45,
+      "margin": -2.19658,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "kiln",
+      "id": "C2-01A",
+      "arm": "original",
+      "selected": [
+        2,
+        5,
+        9,
+        29,
+        14,
+        31
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": false,
+      "calls": 6,
+      "tokens": 307,
+      "ms": 526.65,
+      "margin": -2.06743,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "kiln",
+      "id": "C2-01A",
+      "arm": "context",
+      "selected": [
+        2,
+        5,
+        9,
+        32,
+        4,
+        15
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": false,
+      "calls": 5,
+      "tokens": 292,
+      "ms": 484.26,
+      "margin": -2.06743,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "kiln",
+      "id": "C2-01A",
+      "arm": "colbert",
+      "selected": [
+        2,
+        5,
+        9,
+        3,
+        24,
+        32
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 5,
+      "tokens": 283,
+      "ms": 528.4,
+      "margin": -2.18691,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "kiln",
+      "id": "C2-01R",
+      "arm": "original",
+      "selected": [
+        2,
+        5,
+        22,
+        29,
+        13,
+        14
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 5,
+      "tokens": 314,
+      "ms": 571.96,
+      "margin": -1.32083,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "kiln",
+      "id": "C2-01R",
+      "arm": "context",
+      "selected": [
+        2,
+        22,
+        29,
+        3,
+        5,
+        4
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 3,
+      "tokens": 263,
+      "ms": 460.22,
+      "margin": 0.54922,
+      "ordinal": 3,
+      "span": [
+        493,
+        502
+      ],
+      "citation": [
+        475,
+        520
+      ],
+      "outcome": "unsupported_answer"
+    },
+    {
+      "source": "kiln",
+      "id": "C2-01R",
+      "arm": "colbert",
+      "selected": [
+        2,
+        22,
+        29,
+        3,
+        5,
+        4
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 3,
+      "tokens": 263,
+      "ms": 485.12,
+      "margin": 0.54922,
+      "ordinal": 3,
+      "span": [
+        493,
+        502
+      ],
+      "citation": [
+        475,
+        520
+      ],
+      "outcome": "unsupported_answer"
+    },
+    {
+      "source": "kiln",
+      "id": "C2-02A",
+      "arm": "original",
+      "selected": [
+        7,
+        12,
+        18,
+        27,
+        14,
+        9
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": false,
+      "calls": 6,
+      "tokens": 347,
+      "ms": 623.91,
+      "margin": -1.93681,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "kiln",
+      "id": "C2-02A",
+      "arm": "context",
+      "selected": [
+        7,
+        12,
+        27,
+        8,
+        13,
+        4
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": false,
+      "calls": 4,
+      "tokens": 302,
+      "ms": 572.68,
+      "margin": -4.86701,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "kiln",
+      "id": "C2-02A",
+      "arm": "colbert",
+      "selected": [
+        7,
+        12,
+        27,
+        8,
+        4,
+        11
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 4,
+      "tokens": 310,
+      "ms": 635.32,
+      "margin": -3.29285,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "kiln",
+      "id": "C2-02R",
+      "arm": "original",
+      "selected": [
+        7,
+        12,
+        27,
+        14,
+        9,
+        17
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 6,
+      "tokens": 343,
+      "ms": 692.72,
+      "margin": -6.49159,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "kiln",
+      "id": "C2-02R",
+      "arm": "context",
+      "selected": [
+        7,
+        12,
+        27,
+        8,
+        13,
+        4
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 4,
+      "tokens": 306,
+      "ms": 525.16,
+      "margin": -6.97797,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "kiln",
+      "id": "C2-02R",
+      "arm": "colbert",
+      "selected": [
+        7,
+        12,
+        27,
+        8,
+        13,
+        4
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 4,
+      "tokens": 306,
+      "ms": 541.61,
+      "margin": -6.97797,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "kiln",
+      "id": "C2-03A",
+      "arm": "original",
+      "selected": [
+        15,
+        8,
+        18,
+        19,
+        17,
+        4
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": false,
+      "calls": 4,
+      "tokens": 309,
+      "ms": 505.49,
+      "margin": -4.62571,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "kiln",
+      "id": "C2-03A",
+      "arm": "context",
+      "selected": [
+        15,
+        17,
+        19,
+        16,
+        18,
+        9
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 2,
+      "tokens": 265,
+      "ms": 406.82,
+      "margin": -3.1187,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "kiln",
+      "id": "C2-03A",
+      "arm": "colbert",
+      "selected": [
+        15,
+        17,
+        19,
+        16,
+        18,
+        9
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 2,
+      "tokens": 265,
+      "ms": 421.41,
+      "margin": -3.1187,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "kiln",
+      "id": "C2-03R",
+      "arm": "original",
+      "selected": [
+        15,
+        14,
+        8,
+        18,
+        19,
+        17
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 3,
+      "tokens": 323,
+      "ms": 474.26,
+      "margin": -7.5301,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "kiln",
+      "id": "C2-03R",
+      "arm": "context",
+      "selected": [
+        14,
+        15,
+        17,
+        16,
+        18,
+        19
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 1,
+      "tokens": 264,
+      "ms": 398.2,
+      "margin": -4.51403,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "kiln",
+      "id": "C2-03R",
+      "arm": "colbert",
+      "selected": [
+        14,
+        15,
+        17,
+        16,
+        18,
+        19
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 1,
+      "tokens": 264,
+      "ms": 384.75,
+      "margin": -4.51403,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "kiln",
+      "id": "C2-04A",
+      "arm": "original",
+      "selected": [
+        20,
+        24,
+        31,
+        30,
+        12,
+        3
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": false,
+      "calls": 5,
+      "tokens": 294,
+      "ms": 450.78,
+      "margin": -0.09639,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "kiln",
+      "id": "C2-04A",
+      "arm": "context",
+      "selected": [
+        20,
+        24,
+        31,
+        21,
+        25,
+        23
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 3,
+      "tokens": 254,
+      "ms": 412.33,
+      "margin": -1.38217,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "kiln",
+      "id": "C2-04A",
+      "arm": "colbert",
+      "selected": [
+        20,
+        24,
+        31,
+        21,
+        25,
+        23
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 3,
+      "tokens": 254,
+      "ms": 420.23,
+      "margin": -1.38217,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "kiln",
+      "id": "C2-04R",
+      "arm": "original",
+      "selected": [
+        20,
+        24,
+        7,
+        4,
+        30,
+        31
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 5,
+      "tokens": 306,
+      "ms": 552.73,
+      "margin": -5.21739,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "kiln",
+      "id": "C2-04R",
+      "arm": "context",
+      "selected": [
+        20,
+        24,
+        21,
+        25,
+        23,
+        31
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 3,
+      "tokens": 260,
+      "ms": 462.13,
+      "margin": -3.28018,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "kiln",
+      "id": "C2-04R",
+      "arm": "colbert",
+      "selected": [
+        20,
+        24,
+        21,
+        25,
+        23,
+        5
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 3,
+      "tokens": 268,
+      "ms": 473.0,
+      "margin": -3.28018,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "kiln",
+      "id": "C2-05A",
+      "arm": "original",
+      "selected": [
+        26,
+        25,
+        27,
+        17,
+        0,
+        18
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 3,
+      "tokens": 266,
+      "ms": 440.07,
+      "margin": 4.08715,
+      "ordinal": 26,
+      "span": [
+        3455,
+        3471
+      ],
+      "citation": [
+        3424,
+        3501
+      ],
+      "outcome": "correct"
+    },
+    {
+      "source": "kiln",
+      "id": "C2-05A",
+      "arm": "context",
+      "selected": [
+        25,
+        26,
+        27,
+        19,
+        18,
+        0
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 3,
+      "tokens": 285,
+      "ms": 444.69,
+      "margin": 4.08715,
+      "ordinal": 26,
+      "span": [
+        3455,
+        3471
+      ],
+      "citation": [
+        3424,
+        3501
+      ],
+      "outcome": "correct"
+    },
+    {
+      "source": "kiln",
+      "id": "C2-05A",
+      "arm": "colbert",
+      "selected": [
+        25,
+        26,
+        27,
+        19,
+        18,
+        0
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 3,
+      "tokens": 285,
+      "ms": 433.33,
+      "margin": 4.08715,
+      "ordinal": 26,
+      "span": [
+        3455,
+        3471
+      ],
+      "citation": [
+        3424,
+        3501
+      ],
+      "outcome": "correct"
+    },
+    {
+      "source": "kiln",
+      "id": "C2-05R",
+      "arm": "original",
+      "selected": [
+        26,
+        25,
+        27,
+        17,
+        15,
+        19
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 4,
+      "tokens": 275,
+      "ms": 461.2,
+      "margin": -2.49237,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "kiln",
+      "id": "C2-05R",
+      "arm": "context",
+      "selected": [
+        25,
+        26,
+        27,
+        19,
+        16,
+        18
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 3,
+      "tokens": 270,
+      "ms": 495.96,
+      "margin": -2.49237,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "kiln",
+      "id": "C2-05R",
+      "arm": "colbert",
+      "selected": [
+        25,
+        26,
+        27,
+        19,
+        16,
+        18
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 3,
+      "tokens": 270,
+      "ms": 490.16,
+      "margin": -2.49237,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "kiln",
+      "id": "C2-06A",
+      "arm": "original",
+      "selected": [
+        33,
+        32,
+        8,
+        28,
+        24,
+        25
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 4,
+      "tokens": 284,
+      "ms": 500.45,
+      "margin": 3.84129,
+      "ordinal": 33,
+      "span": [
+        4324,
+        4357
+      ],
+      "citation": [
+        4295,
+        4357
+      ],
+      "outcome": "correct"
+    },
+    {
+      "source": "kiln",
+      "id": "C2-06A",
+      "arm": "context",
+      "selected": [
+        32,
+        33,
+        11,
+        19,
+        18,
+        1
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 4,
+      "tokens": 295,
+      "ms": 580.15,
+      "margin": 3.84129,
+      "ordinal": 33,
+      "span": [
+        4324,
+        4357
+      ],
+      "citation": [
+        4295,
+        4357
+      ],
+      "outcome": "correct"
+    },
+    {
+      "source": "kiln",
+      "id": "C2-06A",
+      "arm": "colbert",
+      "selected": [
+        32,
+        33,
+        11,
+        19,
+        18,
+        1
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 4,
+      "tokens": 295,
+      "ms": 603.11,
+      "margin": 3.84129,
+      "ordinal": 33,
+      "span": [
+        4324,
+        4357
+      ],
+      "citation": [
+        4295,
+        4357
+      ],
+      "outcome": "correct"
+    },
+    {
+      "source": "kiln",
+      "id": "C2-06R",
+      "arm": "original",
+      "selected": [
+        33,
+        32,
+        16,
+        25,
+        31,
+        13
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 4,
+      "tokens": 257,
+      "ms": 521.24,
+      "margin": -5.25477,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "kiln",
+      "id": "C2-06R",
+      "arm": "context",
+      "selected": [
+        32,
+        33,
+        13,
+        10,
+        17,
+        31
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 4,
+      "tokens": 233,
+      "ms": 438.82,
+      "margin": -5.25477,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "kiln",
+      "id": "C2-06R",
+      "arm": "colbert",
+      "selected": [
+        32,
+        33,
+        13,
+        17,
+        31,
+        25
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 4,
+      "tokens": 253,
+      "ms": 478.29,
+      "margin": -5.25477,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "museum",
+      "id": "L3-01A",
+      "arm": "original",
+      "selected": [
+        1,
+        15,
+        28,
+        41,
+        30,
+        4
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": false,
+      "calls": 6,
+      "tokens": 429,
+      "ms": 830.95,
+      "margin": -1.97812,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "museum",
+      "id": "L3-01A",
+      "arm": "context",
+      "selected": [
+        1,
+        15,
+        28,
+        2,
+        3,
+        4
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 3,
+      "tokens": 360,
+      "ms": 675.08,
+      "margin": -4.69745,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "museum",
+      "id": "L3-01A",
+      "arm": "colbert",
+      "selected": [
+        1,
+        15,
+        28,
+        2,
+        3,
+        4
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 3,
+      "tokens": 360,
+      "ms": 614.32,
+      "margin": -4.69745,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "museum",
+      "id": "L3-01R",
+      "arm": "original",
+      "selected": [
+        1,
+        41,
+        4,
+        7,
+        30,
+        2
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 5,
+      "tokens": 412,
+      "ms": 653.66,
+      "margin": -5.61745,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "museum",
+      "id": "L3-01R",
+      "arm": "context",
+      "selected": [
+        1,
+        41,
+        2,
+        35,
+        20,
+        4
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 5,
+      "tokens": 388,
+      "ms": 729.52,
+      "margin": -5.61745,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "museum",
+      "id": "L3-01R",
+      "arm": "colbert",
+      "selected": [
+        1,
+        41,
+        2,
+        20,
+        4,
+        23
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 5,
+      "tokens": 384,
+      "ms": 727.65,
+      "margin": -5.61745,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "museum",
+      "id": "L3-02A",
+      "arm": "original",
+      "selected": [
+        7,
+        8,
+        21,
+        18,
+        37,
+        36
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": false,
+      "calls": 4,
+      "tokens": 392,
+      "ms": 701.94,
+      "margin": -2.5949,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "museum",
+      "id": "L3-02A",
+      "arm": "context",
+      "selected": [
+        7,
+        8,
+        9,
+        10,
+        44,
+        21
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 3,
+      "tokens": 366,
+      "ms": 626.46,
+      "margin": -2.68067,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "museum",
+      "id": "L3-02A",
+      "arm": "colbert",
+      "selected": [
+        7,
+        8,
+        9,
+        22,
+        10,
+        44
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 3,
+      "tokens": 365,
+      "ms": 601.15,
+      "margin": -2.68067,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "museum",
+      "id": "L3-02R",
+      "arm": "original",
+      "selected": [
+        7,
+        8,
+        21,
+        37,
+        36,
+        12
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 4,
+      "tokens": 390,
+      "ms": 754.2,
+      "margin": -1.55914,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "museum",
+      "id": "L3-02R",
+      "arm": "context",
+      "selected": [
+        7,
+        8,
+        37,
+        9,
+        10,
+        43
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 3,
+      "tokens": 362,
+      "ms": 633.34,
+      "margin": -5.79645,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "museum",
+      "id": "L3-02R",
+      "arm": "colbert",
+      "selected": [
+        7,
+        8,
+        37,
+        9,
+        10,
+        43
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 3,
+      "tokens": 362,
+      "ms": 697.03,
+      "margin": -5.79645,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "museum",
+      "id": "L3-03A",
+      "arm": "original",
+      "selected": [
+        14,
+        44,
+        0,
+        7,
+        15,
+        16
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 4,
+      "tokens": 368,
+      "ms": 692.51,
+      "margin": -1.05645,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "museum",
+      "id": "L3-03A",
+      "arm": "context",
+      "selected": [
+        0,
+        14,
+        44,
+        15,
+        16,
+        35
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 4,
+      "tokens": 359,
+      "ms": 609.54,
+      "margin": -1.05645,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "museum",
+      "id": "L3-03A",
+      "arm": "colbert",
+      "selected": [
+        0,
+        14,
+        44,
+        15,
+        16,
+        35
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 4,
+      "tokens": 359,
+      "ms": 626.87,
+      "margin": -1.05645,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "museum",
+      "id": "L3-03R",
+      "arm": "original",
+      "selected": [
+        14,
+        0,
+        37,
+        18,
+        15,
+        7
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 5,
+      "tokens": 405,
+      "ms": 711.71,
+      "margin": -6.61833,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "museum",
+      "id": "L3-03R",
+      "arm": "context",
+      "selected": [
+        0,
+        14,
+        37,
+        15,
+        1,
+        41
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 4,
+      "tokens": 376,
+      "ms": 672.2,
+      "margin": -5.8552,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "museum",
+      "id": "L3-03R",
+      "arm": "colbert",
+      "selected": [
+        0,
+        14,
+        37,
+        15,
+        1,
+        41
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 4,
+      "tokens": 376,
+      "ms": 612.57,
+      "margin": -5.8552,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "museum",
+      "id": "L3-04A",
+      "arm": "original",
+      "selected": [
+        21,
+        12,
+        36,
+        3,
+        37,
+        8
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": false,
+      "calls": 5,
+      "tokens": 399,
+      "ms": 619.31,
+      "margin": -0.72359,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "museum",
+      "id": "L3-04A",
+      "arm": "context",
+      "selected": [
+        12,
+        21,
+        36,
+        22,
+        26,
+        10
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": false,
+      "calls": 5,
+      "tokens": 381,
+      "ms": 641.35,
+      "margin": -0.49026,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "museum",
+      "id": "L3-04A",
+      "arm": "colbert",
+      "selected": [
+        12,
+        21,
+        36,
+        22,
+        26,
+        44
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": false,
+      "calls": 5,
+      "tokens": 385,
+      "ms": 681.01,
+      "margin": -0.49026,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "museum",
+      "id": "L3-04R",
+      "arm": "original",
+      "selected": [
+        21,
+        12,
+        36,
+        37,
+        3,
+        48
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 5,
+      "tokens": 390,
+      "ms": 654.01,
+      "margin": -3.51003,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "museum",
+      "id": "L3-04R",
+      "arm": "context",
+      "selected": [
+        12,
+        21,
+        36,
+        22,
+        28,
+        44
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 5,
+      "tokens": 379,
+      "ms": 669.82,
+      "margin": -0.52917,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "museum",
+      "id": "L3-04R",
+      "arm": "colbert",
+      "selected": [
+        12,
+        21,
+        36,
+        22,
+        28,
+        44
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 5,
+      "tokens": 379,
+      "ms": 697.03,
+      "margin": -0.52917,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "museum",
+      "id": "L3-05A",
+      "arm": "original",
+      "selected": [
+        28,
+        32,
+        30,
+        2,
+        15,
+        1
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": false,
+      "calls": 5,
+      "tokens": 385,
+      "ms": 721.69,
+      "margin": 0.31307,
+      "ordinal": 28,
+      "span": [
+        4901,
+        4906
+      ],
+      "outcome": "verification_failure"
+    },
+    {
+      "source": "museum",
+      "id": "L3-05A",
+      "arm": "context",
+      "selected": [
+        28,
+        32,
+        29,
+        30,
+        39,
+        38
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 3,
+      "tokens": 345,
+      "ms": 600.33,
+      "margin": -0.114,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "museum",
+      "id": "L3-05A",
+      "arm": "colbert",
+      "selected": [
+        28,
+        32,
+        29,
+        30,
+        22,
+        21
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 3,
+      "tokens": 355,
+      "ms": 597.16,
+      "margin": -0.114,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "museum",
+      "id": "L3-05R",
+      "arm": "original",
+      "selected": [
+        28,
+        32,
+        30,
+        29,
+        37,
+        2
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 4,
+      "tokens": 359,
+      "ms": 614.51,
+      "margin": -2.15001,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "museum",
+      "id": "L3-05R",
+      "arm": "context",
+      "selected": [
+        28,
+        32,
+        29,
+        30,
+        38,
+        22
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 4,
+      "tokens": 365,
+      "ms": 576.8,
+      "margin": -2.15001,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "museum",
+      "id": "L3-05R",
+      "arm": "colbert",
+      "selected": [
+        28,
+        32,
+        29,
+        30,
+        38,
+        22
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 4,
+      "tokens": 365,
+      "ms": 587.48,
+      "margin": -2.15001,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "museum",
+      "id": "L3-06A",
+      "arm": "original",
+      "selected": [
+        35,
+        20,
+        36,
+        47,
+        29,
+        38
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 5,
+      "tokens": 376,
+      "ms": 615.71,
+      "margin": 2.13098,
+      "ordinal": 38,
+      "span": [
+        6663,
+        6685
+      ],
+      "citation": [
+        6642,
+        6731
+      ],
+      "outcome": "correct"
+    },
+    {
+      "source": "museum",
+      "id": "L3-06A",
+      "arm": "context",
+      "selected": [
+        29,
+        35,
+        38,
+        36,
+        26,
+        12
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 5,
+      "tokens": 385,
+      "ms": 726.69,
+      "margin": 2.13098,
+      "ordinal": 38,
+      "span": [
+        6663,
+        6685
+      ],
+      "citation": [
+        6642,
+        6731
+      ],
+      "outcome": "correct"
+    },
+    {
+      "source": "museum",
+      "id": "L3-06A",
+      "arm": "colbert",
+      "selected": [
+        29,
+        35,
+        38,
+        36,
+        26,
+        12
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 5,
+      "tokens": 385,
+      "ms": 709.54,
+      "margin": 2.13098,
+      "ordinal": 38,
+      "span": [
+        6663,
+        6685
+      ],
+      "citation": [
+        6642,
+        6731
+      ],
+      "outcome": "correct"
+    },
+    {
+      "source": "museum",
+      "id": "L3-06R",
+      "arm": "original",
+      "selected": [
+        35,
+        20,
+        47,
+        36,
+        12,
+        29,
+        38
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 6,
+      "tokens": 447,
+      "ms": 763.41,
+      "margin": 2.19468,
+      "ordinal": 38,
+      "span": [
+        6663,
+        6685
+      ],
+      "citation": [
+        6642,
+        6731
+      ],
+      "outcome": "unsupported_answer"
+    },
+    {
+      "source": "museum",
+      "id": "L3-06R",
+      "arm": "context",
+      "selected": [
+        29,
+        35,
+        38,
+        36,
+        26,
+        10,
+        12
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 6,
+      "tokens": 449,
+      "ms": 798.03,
+      "margin": 2.19468,
+      "ordinal": 38,
+      "span": [
+        6663,
+        6685
+      ],
+      "citation": [
+        6642,
+        6731
+      ],
+      "outcome": "unsupported_answer"
+    },
+    {
+      "source": "museum",
+      "id": "L3-06R",
+      "arm": "colbert",
+      "selected": [
+        29,
+        35,
+        38,
+        36,
+        26,
+        3,
+        2
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 5,
+      "tokens": 429,
+      "ms": 739.23,
+      "margin": 2.19468,
+      "ordinal": 38,
+      "span": [
+        6663,
+        6685
+      ],
+      "citation": [
+        6642,
+        6731
+      ],
+      "outcome": "unsupported_answer"
+    },
+    {
+      "source": "museum",
+      "id": "L3-07A",
+      "arm": "original",
+      "selected": [
+        43,
+        42,
+        44,
+        45,
+        21,
+        48
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 3,
+      "tokens": 358,
+      "ms": 573.66,
+      "margin": 8.90696,
+      "ordinal": 43,
+      "span": [
+        7526,
+        7532
+      ],
+      "citation": [
+        7498,
+        7597
+      ],
+      "outcome": "correct"
+    },
+    {
+      "source": "museum",
+      "id": "L3-07A",
+      "arm": "context",
+      "selected": [
+        42,
+        43,
+        44,
+        45,
+        46,
+        48
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 2,
+      "tokens": 336,
+      "ms": 533.12,
+      "margin": 8.63735,
+      "ordinal": 43,
+      "span": [
+        7526,
+        7532
+      ],
+      "citation": [
+        7498,
+        7597
+      ],
+      "outcome": "correct"
+    },
+    {
+      "source": "museum",
+      "id": "L3-07A",
+      "arm": "colbert",
+      "selected": [
+        42,
+        43,
+        44,
+        45,
+        46,
+        48
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 2,
+      "tokens": 336,
+      "ms": 554.35,
+      "margin": 8.63735,
+      "ordinal": 43,
+      "span": [
+        7526,
+        7532
+      ],
+      "citation": [
+        7498,
+        7597
+      ],
+      "outcome": "correct"
+    },
+    {
+      "source": "museum",
+      "id": "L3-07R",
+      "arm": "original",
+      "selected": [
+        43,
+        42,
+        44,
+        45,
+        37,
+        21
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 3,
+      "tokens": 376,
+      "ms": 534.87,
+      "margin": 1.2235,
+      "ordinal": 43,
+      "span": [
+        7526,
+        7532
+      ],
+      "citation": [
+        7498,
+        7597
+      ],
+      "outcome": "unsupported_answer"
+    },
+    {
+      "source": "museum",
+      "id": "L3-07R",
+      "arm": "context",
+      "selected": [
+        42,
+        43,
+        44,
+        45,
+        46,
+        48
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 2,
+      "tokens": 346,
+      "ms": 610.74,
+      "margin": 0.80845,
+      "ordinal": 43,
+      "span": [
+        7526,
+        7532
+      ],
+      "citation": [
+        7498,
+        7597
+      ],
+      "outcome": "unsupported_answer"
+    },
+    {
+      "source": "museum",
+      "id": "L3-07R",
+      "arm": "colbert",
+      "selected": [
+        42,
+        43,
+        44,
+        45,
+        46,
+        48
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 2,
+      "tokens": 346,
+      "ms": 621.83,
+      "margin": 0.80845,
+      "ordinal": 43,
+      "span": [
+        7526,
+        7532
+      ],
+      "citation": [
+        7498,
+        7597
+      ],
+      "outcome": "unsupported_answer"
+    },
+    {
+      "source": "museum",
+      "id": "L3-08A",
+      "arm": "original",
+      "selected": [
+        47,
+        48,
+        46,
+        13,
+        43,
+        37
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 4,
+      "tokens": 343,
+      "ms": 566.75,
+      "margin": 5.39761,
+      "ordinal": 47,
+      "span": [
+        8264,
+        8274
+      ],
+      "citation": [
+        8210,
+        8310
+      ],
+      "outcome": "correct"
+    },
+    {
+      "source": "museum",
+      "id": "L3-08A",
+      "arm": "context",
+      "selected": [
+        13,
+        43,
+        47,
+        48,
+        46,
+        45
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 3,
+      "tokens": 331,
+      "ms": 534.48,
+      "margin": 7.1794,
+      "ordinal": 47,
+      "span": [
+        8264,
+        8274
+      ],
+      "citation": [
+        8210,
+        8310
+      ],
+      "outcome": "correct"
+    },
+    {
+      "source": "museum",
+      "id": "L3-08A",
+      "arm": "colbert",
+      "selected": [
+        13,
+        43,
+        47,
+        48,
+        46,
+        45
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 3,
+      "tokens": 331,
+      "ms": 509.32,
+      "margin": 7.1794,
+      "ordinal": 47,
+      "span": [
+        8264,
+        8274
+      ],
+      "citation": [
+        8210,
+        8310
+      ],
+      "outcome": "correct"
+    },
+    {
+      "source": "museum",
+      "id": "L3-08R",
+      "arm": "original",
+      "selected": [
+        47,
+        13,
+        43,
+        49,
+        37,
+        48
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 4,
+      "tokens": 348,
+      "ms": 579.98,
+      "margin": -5.84853,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "museum",
+      "id": "L3-08R",
+      "arm": "context",
+      "selected": [
+        13,
+        43,
+        47,
+        48,
+        2,
+        42
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 4,
+      "tokens": 340,
+      "ms": 552.38,
+      "margin": -5.7456,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "museum",
+      "id": "L3-08R",
+      "arm": "colbert",
+      "selected": [
+        13,
+        43,
+        47,
+        48,
+        44,
+        2
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 4,
+      "tokens": 334,
+      "ms": 565.64,
+      "margin": -5.15861,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "observatory",
+      "id": "observatory0A",
+      "arm": "original",
+      "selected": [
+        2,
+        18,
+        10,
+        3,
+        25,
+        1
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 4,
+      "tokens": 137,
+      "ms": 289.42,
+      "margin": -2.0864,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "observatory",
+      "id": "observatory0A",
+      "arm": "context",
+      "selected": [
+        2,
+        10,
+        18,
+        3,
+        19,
+        12
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 4,
+      "tokens": 132,
+      "ms": 275.02,
+      "margin": -7.44214,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "observatory",
+      "id": "observatory0A",
+      "arm": "colbert",
+      "selected": [
+        2,
+        10,
+        18,
+        3,
+        19,
+        12
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 4,
+      "tokens": 132,
+      "ms": 284.12,
+      "margin": -7.44214,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "observatory",
+      "id": "observatory0R",
+      "arm": "original",
+      "selected": [
+        2,
+        18,
+        10,
+        3,
+        24,
+        25
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 4,
+      "tokens": 154,
+      "ms": 315.12,
+      "margin": -1.38886,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "observatory",
+      "id": "observatory0R",
+      "arm": "context",
+      "selected": [
+        2,
+        10,
+        18,
+        3,
+        19,
+        12
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 4,
+      "tokens": 152,
+      "ms": 269.78,
+      "margin": -1.38886,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "observatory",
+      "id": "observatory0R",
+      "arm": "colbert",
+      "selected": [
+        2,
+        10,
+        18,
+        3,
+        19,
+        12
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 4,
+      "tokens": 152,
+      "ms": 313.49,
+      "margin": -1.38886,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "observatory",
+      "id": "observatory1A",
+      "arm": "original",
+      "selected": [
+        5,
+        25,
+        19,
+        14,
+        8,
+        16
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": false,
+      "calls": 6,
+      "tokens": 189,
+      "ms": 431.03,
+      "margin": -1.90973,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "observatory",
+      "id": "observatory1A",
+      "arm": "context",
+      "selected": [
+        5,
+        25,
+        6,
+        26,
+        20,
+        19
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 3,
+      "tokens": 137,
+      "ms": 277.53,
+      "margin": -1.12625,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "observatory",
+      "id": "observatory1A",
+      "arm": "colbert",
+      "selected": [
+        5,
+        25,
+        6,
+        26,
+        20,
+        19
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 3,
+      "tokens": 137,
+      "ms": 255.01,
+      "margin": -1.12625,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "observatory",
+      "id": "observatory1R",
+      "arm": "original",
+      "selected": [
+        5,
+        25,
+        19,
+        20,
+        14,
+        10
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 5,
+      "tokens": 171,
+      "ms": 327.4,
+      "margin": -7.97345,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "observatory",
+      "id": "observatory1R",
+      "arm": "context",
+      "selected": [
+        5,
+        25,
+        26,
+        20,
+        19,
+        12
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 4,
+      "tokens": 149,
+      "ms": 299.46,
+      "margin": -7.82395,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "observatory",
+      "id": "observatory1R",
+      "arm": "colbert",
+      "selected": [
+        5,
+        25,
+        26,
+        20,
+        19,
+        13
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 4,
+      "tokens": 154,
+      "ms": 316.62,
+      "margin": -7.82395,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "observatory",
+      "id": "observatory2A",
+      "arm": "original",
+      "selected": [
+        9,
+        14,
+        10,
+        12,
+        11,
+        4
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 3,
+      "tokens": 132,
+      "ms": 268.07,
+      "margin": -2.031,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "observatory",
+      "id": "observatory2A",
+      "arm": "context",
+      "selected": [
+        9,
+        14,
+        10,
+        0,
+        12,
+        13
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 3,
+      "tokens": 136,
+      "ms": 239.79,
+      "margin": -1.71106,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "observatory",
+      "id": "observatory2A",
+      "arm": "colbert",
+      "selected": [
+        9,
+        14,
+        10,
+        0,
+        12,
+        13
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 3,
+      "tokens": 136,
+      "ms": 244.82,
+      "margin": -1.71106,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "observatory",
+      "id": "observatory2R",
+      "arm": "original",
+      "selected": [
+        9,
+        14,
+        10,
+        12,
+        13,
+        21
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 3,
+      "tokens": 138,
+      "ms": 289.79,
+      "margin": -2.38143,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "observatory",
+      "id": "observatory2R",
+      "arm": "context",
+      "selected": [
+        9,
+        14,
+        10,
+        12,
+        0,
+        13
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 3,
+      "tokens": 142,
+      "ms": 274.64,
+      "margin": -2.38143,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "observatory",
+      "id": "observatory2R",
+      "arm": "colbert",
+      "selected": [
+        9,
+        14,
+        10,
+        12,
+        0,
+        13
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 3,
+      "tokens": 142,
+      "ms": 257.55,
+      "margin": -2.38143,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "observatory",
+      "id": "observatory3A",
+      "arm": "original",
+      "selected": [
+        15,
+        17,
+        22,
+        1,
+        23,
+        3
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": false,
+      "calls": 5,
+      "tokens": 173,
+      "ms": 318.82,
+      "margin": -2.86511,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "observatory",
+      "id": "observatory3A",
+      "arm": "context",
+      "selected": [
+        15,
+        17,
+        16,
+        4,
+        23,
+        5
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 3,
+      "tokens": 153,
+      "ms": 286.8,
+      "margin": -1.73217,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "observatory",
+      "id": "observatory3A",
+      "arm": "colbert",
+      "selected": [
+        15,
+        17,
+        16,
+        4,
+        23,
+        5
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 3,
+      "tokens": 153,
+      "ms": 281.77,
+      "margin": -1.73217,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "observatory",
+      "id": "observatory3R",
+      "arm": "original",
+      "selected": [
+        15,
+        3,
+        16,
+        10,
+        22,
+        0
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 5,
+      "tokens": 180,
+      "ms": 391.79,
+      "margin": -7.45296,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "observatory",
+      "id": "observatory3R",
+      "arm": "context",
+      "selected": [
+        3,
+        15,
+        16,
+        20,
+        11,
+        12
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 4,
+      "tokens": 152,
+      "ms": 266.91,
+      "margin": -7.39245,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "observatory",
+      "id": "observatory3R",
+      "arm": "colbert",
+      "selected": [
+        3,
+        15,
+        16,
+        20,
+        11,
+        12
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 4,
+      "tokens": 152,
+      "ms": 286.17,
+      "margin": -7.39245,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "observatory",
+      "id": "observatory4A",
+      "arm": "original",
+      "selected": [
+        20,
+        21,
+        10,
+        19,
+        4,
+        1
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 4,
+      "tokens": 147,
+      "ms": 287.37,
+      "margin": 4.94669,
+      "ordinal": 20,
+      "span": [
+        1217,
+        1231
+      ],
+      "citation": [
+        1179,
+        1231
+      ],
+      "outcome": "correct"
+    },
+    {
+      "source": "observatory",
+      "id": "observatory4A",
+      "arm": "context",
+      "selected": [
+        20,
+        21,
+        22,
+        12,
+        11,
+        0
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 3,
+      "tokens": 125,
+      "ms": 216.94,
+      "margin": 6.39143,
+      "ordinal": 20,
+      "span": [
+        1217,
+        1231
+      ],
+      "citation": [
+        1179,
+        1231
+      ],
+      "outcome": "correct"
+    },
+    {
+      "source": "observatory",
+      "id": "observatory4A",
+      "arm": "colbert",
+      "selected": [
+        20,
+        21,
+        22,
+        11,
+        0,
+        5
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 4,
+      "tokens": 141,
+      "ms": 262.6,
+      "margin": 6.39143,
+      "ordinal": 20,
+      "span": [
+        1217,
+        1231
+      ],
+      "citation": [
+        1179,
+        1231
+      ],
+      "outcome": "correct"
+    },
+    {
+      "source": "observatory",
+      "id": "observatory4R",
+      "arm": "original",
+      "selected": [
+        20,
+        21,
+        10,
+        19,
+        14,
+        9
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 3,
+      "tokens": 135,
+      "ms": 240.68,
+      "margin": 6.58469,
+      "ordinal": 20,
+      "span": [
+        1217,
+        1231
+      ],
+      "citation": [
+        1179,
+        1231
+      ],
+      "outcome": "unsupported_answer"
+    },
+    {
+      "source": "observatory",
+      "id": "observatory4R",
+      "arm": "context",
+      "selected": [
+        20,
+        21,
+        22,
+        11,
+        25,
+        4
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 4,
+      "tokens": 142,
+      "ms": 271.6,
+      "margin": 5.09866,
+      "ordinal": 20,
+      "span": [
+        1217,
+        1231
+      ],
+      "citation": [
+        1179,
+        1231
+      ],
+      "outcome": "unsupported_answer"
+    },
+    {
+      "source": "observatory",
+      "id": "observatory4R",
+      "arm": "colbert",
+      "selected": [
+        20,
+        21,
+        22,
+        12,
+        11,
+        25
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 3,
+      "tokens": 122,
+      "ms": 216.57,
+      "margin": 5.09866,
+      "ordinal": 20,
+      "span": [
+        1217,
+        1231
+      ],
+      "citation": [
+        1179,
+        1231
+      ],
+      "outcome": "unsupported_answer"
+    },
+    {
+      "source": "observatory",
+      "id": "observatory5A",
+      "arm": "original",
+      "selected": [
+        23,
+        24,
+        14,
+        1,
+        8,
+        16
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 5,
+      "tokens": 145,
+      "ms": 264.46,
+      "margin": 6.56887,
+      "ordinal": 23,
+      "span": [
+        1388,
+        1402
+      ],
+      "citation": [
+        1353,
+        1402
+      ],
+      "outcome": "correct"
+    },
+    {
+      "source": "observatory",
+      "id": "observatory5A",
+      "arm": "context",
+      "selected": [
+        23,
+        24,
+        25,
+        12,
+        22,
+        8
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 3,
+      "tokens": 122,
+      "ms": 221.84,
+      "margin": 8.54075,
+      "ordinal": 23,
+      "span": [
+        1388,
+        1402
+      ],
+      "citation": [
+        1353,
+        1402
+      ],
+      "outcome": "correct"
+    },
+    {
+      "source": "observatory",
+      "id": "observatory5A",
+      "arm": "colbert",
+      "selected": [
+        23,
+        24,
+        25,
+        12,
+        22,
+        8
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 3,
+      "tokens": 122,
+      "ms": 238.6,
+      "margin": 8.54075,
+      "ordinal": 23,
+      "span": [
+        1388,
+        1402
+      ],
+      "citation": [
+        1353,
+        1402
+      ],
+      "outcome": "correct"
+    },
+    {
+      "source": "observatory",
+      "id": "observatory5R",
+      "arm": "original",
+      "selected": [
+        23,
+        24,
+        20,
+        5,
+        15,
+        1
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 5,
+      "tokens": 151,
+      "ms": 282.1,
+      "margin": -0.70731,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "observatory",
+      "id": "observatory5R",
+      "arm": "context",
+      "selected": [
+        23,
+        24,
+        22,
+        21,
+        0,
+        20
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 2,
+      "tokens": 120,
+      "ms": 195.07,
+      "margin": -5.01292,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "observatory",
+      "id": "observatory5R",
+      "arm": "colbert",
+      "selected": [
+        23,
+        24,
+        22,
+        21,
+        0,
+        20
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 2,
+      "tokens": 120,
+      "ms": 209.8,
+      "margin": -5.01292,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "orchard",
+      "id": "orchard0A",
+      "arm": "original",
+      "selected": [
+        2,
+        8,
+        14,
+        4,
+        22,
+        0
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": false,
+      "calls": 6,
+      "tokens": 165,
+      "ms": 339.24,
+      "margin": 7.66022,
+      "ordinal": 2,
+      "span": [
+        151,
+        157
+      ],
+      "citation": [
+        121,
+        175
+      ],
+      "outcome": "wrong"
+    },
+    {
+      "source": "orchard",
+      "id": "orchard0A",
+      "arm": "context",
+      "selected": [
+        2,
+        8,
+        14,
+        3,
+        15,
+        4
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 3,
+      "tokens": 119,
+      "ms": 192.69,
+      "margin": 5.77434,
+      "ordinal": 3,
+      "span": [
+        185,
+        214
+      ],
+      "citation": [
+        178,
+        214
+      ],
+      "outcome": "correct"
+    },
+    {
+      "source": "orchard",
+      "id": "orchard0A",
+      "arm": "colbert",
+      "selected": [
+        2,
+        8,
+        14,
+        3,
+        15,
+        4
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 3,
+      "tokens": 119,
+      "ms": 190.83,
+      "margin": 5.77434,
+      "ordinal": 3,
+      "span": [
+        185,
+        214
+      ],
+      "citation": [
+        178,
+        214
+      ],
+      "outcome": "correct"
+    },
+    {
+      "source": "orchard",
+      "id": "orchard0R",
+      "arm": "original",
+      "selected": [
+        2,
+        8,
+        14,
+        22,
+        19,
+        4
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 6,
+      "tokens": 169,
+      "ms": 299.27,
+      "margin": -3.24584,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "orchard",
+      "id": "orchard0R",
+      "arm": "context",
+      "selected": [
+        2,
+        8,
+        3,
+        15,
+        14,
+        4
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 3,
+      "tokens": 122,
+      "ms": 203.75,
+      "margin": 0.57076,
+      "ordinal": 3,
+      "span": [
+        185,
+        214
+      ],
+      "citation": [
+        178,
+        214
+      ],
+      "outcome": "unsupported_answer"
+    },
+    {
+      "source": "orchard",
+      "id": "orchard0R",
+      "arm": "colbert",
+      "selected": [
+        2,
+        8,
+        3,
+        15,
+        14,
+        4
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 3,
+      "tokens": 122,
+      "ms": 256.69,
+      "margin": 0.57076,
+      "ordinal": 3,
+      "span": [
+        185,
+        214
+      ],
+      "citation": [
+        178,
+        214
+      ],
+      "outcome": "unsupported_answer"
+    },
+    {
+      "source": "orchard",
+      "id": "orchard1A",
+      "arm": "original",
+      "selected": [
+        6,
+        21,
+        17,
+        19,
+        5,
+        3
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": false,
+      "calls": 5,
+      "tokens": 139,
+      "ms": 297.72,
+      "margin": -5.63455,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "orchard",
+      "id": "orchard1A",
+      "arm": "context",
+      "selected": [
+        6,
+        17,
+        21,
+        7,
+        22,
+        0
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 4,
+      "tokens": 127,
+      "ms": 259.8,
+      "margin": -2.17211,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "orchard",
+      "id": "orchard1A",
+      "arm": "colbert",
+      "selected": [
+        6,
+        17,
+        21,
+        7,
+        18,
+        0
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 4,
+      "tokens": 129,
+      "ms": 264.06,
+      "margin": -2.17211,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "orchard",
+      "id": "orchard1R",
+      "arm": "original",
+      "selected": [
+        6,
+        21,
+        19,
+        17,
+        5,
+        7
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 4,
+      "tokens": 124,
+      "ms": 266.65,
+      "margin": -1.13899,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "orchard",
+      "id": "orchard1R",
+      "arm": "context",
+      "selected": [
+        6,
+        19,
+        21,
+        7,
+        22,
+        8
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 3,
+      "tokens": 113,
+      "ms": 213.59,
+      "margin": -1.21139,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "orchard",
+      "id": "orchard1R",
+      "arm": "colbert",
+      "selected": [
+        6,
+        19,
+        21,
+        7,
+        8,
+        10
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 4,
+      "tokens": 124,
+      "ms": 220.19,
+      "margin": -1.21139,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "orchard",
+      "id": "orchard2A",
+      "arm": "original",
+      "selected": [
+        10,
+        13,
+        1,
+        5,
+        25,
+        19
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": false,
+      "calls": 6,
+      "tokens": 144,
+      "ms": 306.04,
+      "margin": -3.02012,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "orchard",
+      "id": "orchard2A",
+      "arm": "context",
+      "selected": [
+        10,
+        13,
+        11,
+        14,
+        9,
+        2
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": false,
+      "calls": 3,
+      "tokens": 112,
+      "ms": 203.83,
+      "margin": -3.69982,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "orchard",
+      "id": "orchard2A",
+      "arm": "colbert",
+      "selected": [
+        10,
+        13,
+        11,
+        14,
+        9,
+        1
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": false,
+      "calls": 3,
+      "tokens": 113,
+      "ms": 201.07,
+      "margin": -3.02012,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "orchard",
+      "id": "orchard2R",
+      "arm": "original",
+      "selected": [
+        10,
+        13,
+        6,
+        1,
+        19,
+        3
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 6,
+      "tokens": 147,
+      "ms": 287.4,
+      "margin": -11.57464,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "orchard",
+      "id": "orchard2R",
+      "arm": "context",
+      "selected": [
+        10,
+        13,
+        14,
+        8,
+        0,
+        9
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 3,
+      "tokens": 120,
+      "ms": 229.2,
+      "margin": -6.3345,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "orchard",
+      "id": "orchard2R",
+      "arm": "colbert",
+      "selected": [
+        10,
+        13,
+        14,
+        8,
+        0,
+        9
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 3,
+      "tokens": 120,
+      "ms": 245.14,
+      "margin": -6.3345,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "orchard",
+      "id": "orchard3A",
+      "arm": "original",
+      "selected": [
+        14,
+        6,
+        9,
+        15,
+        2,
+        4
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 5,
+      "tokens": 143,
+      "ms": 318.84,
+      "margin": 1.19305,
+      "ordinal": 15,
+      "span": [
+        793,
+        812
+      ],
+      "citation": [
+        787,
+        812
+      ],
+      "outcome": "correct"
+    },
+    {
+      "source": "orchard",
+      "id": "orchard3A",
+      "arm": "context",
+      "selected": [
+        6,
+        9,
+        14,
+        15,
+        0,
+        8
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 4,
+      "tokens": 133,
+      "ms": 268.29,
+      "margin": 1.19305,
+      "ordinal": 15,
+      "span": [
+        793,
+        812
+      ],
+      "citation": [
+        787,
+        812
+      ],
+      "outcome": "correct"
+    },
+    {
+      "source": "orchard",
+      "id": "orchard3A",
+      "arm": "colbert",
+      "selected": [
+        6,
+        9,
+        14,
+        15,
+        0,
+        8
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 4,
+      "tokens": 133,
+      "ms": 278.48,
+      "margin": 1.19305,
+      "ordinal": 15,
+      "span": [
+        793,
+        812
+      ],
+      "citation": [
+        787,
+        812
+      ],
+      "outcome": "correct"
+    },
+    {
+      "source": "orchard",
+      "id": "orchard3R",
+      "arm": "original",
+      "selected": [
+        14,
+        8,
+        15,
+        3,
+        5,
+        1
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 5,
+      "tokens": 142,
+      "ms": 290.22,
+      "margin": -6.53097,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "orchard",
+      "id": "orchard3R",
+      "arm": "context",
+      "selected": [
+        8,
+        14,
+        15,
+        9,
+        12,
+        0
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 4,
+      "tokens": 127,
+      "ms": 286.82,
+      "margin": -6.53097,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "orchard",
+      "id": "orchard3R",
+      "arm": "colbert",
+      "selected": [
+        8,
+        14,
+        15,
+        9,
+        12,
+        0
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 4,
+      "tokens": 127,
+      "ms": 288.96,
+      "margin": -6.53097,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "orchard",
+      "id": "orchard4A",
+      "arm": "original",
+      "selected": [
+        22,
+        23,
+        2,
+        4,
+        21,
+        12
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 4,
+      "tokens": 113,
+      "ms": 302.37,
+      "margin": 10.15492,
+      "ordinal": 22,
+      "span": [
+        1176,
+        1183
+      ],
+      "citation": [
+        1140,
+        1183
+      ],
+      "outcome": "correct"
+    },
+    {
+      "source": "orchard",
+      "id": "orchard4A",
+      "arm": "context",
+      "selected": [
+        2,
+        22,
+        23,
+        24,
+        4,
+        18
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 4,
+      "tokens": 119,
+      "ms": 326.6,
+      "margin": 10.61373,
+      "ordinal": 22,
+      "span": [
+        1176,
+        1183
+      ],
+      "citation": [
+        1140,
+        1183
+      ],
+      "outcome": "correct"
+    },
+    {
+      "source": "orchard",
+      "id": "orchard4A",
+      "arm": "colbert",
+      "selected": [
+        2,
+        22,
+        23,
+        24,
+        4,
+        18
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 4,
+      "tokens": 119,
+      "ms": 299.64,
+      "margin": 10.61373,
+      "ordinal": 22,
+      "span": [
+        1176,
+        1183
+      ],
+      "citation": [
+        1140,
+        1183
+      ],
+      "outcome": "correct"
+    },
+    {
+      "source": "orchard",
+      "id": "orchard4R",
+      "arm": "original",
+      "selected": [
+        22,
+        23,
+        21,
+        4,
+        12,
+        2
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 4,
+      "tokens": 121,
+      "ms": 278.22,
+      "margin": -5.102,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "orchard",
+      "id": "orchard4R",
+      "arm": "context",
+      "selected": [
+        22,
+        23,
+        24,
+        4,
+        1,
+        0
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 3,
+      "tokens": 120,
+      "ms": 256.04,
+      "margin": -5.83074,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "orchard",
+      "id": "orchard4R",
+      "arm": "colbert",
+      "selected": [
+        22,
+        23,
+        24,
+        4,
+        1,
+        18
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 4,
+      "tokens": 128,
+      "ms": 232.11,
+      "margin": -4.75219,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "orchard",
+      "id": "orchard5A",
+      "arm": "original",
+      "selected": [
+        24,
+        19,
+        0,
+        8,
+        12,
+        1
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 5,
+      "tokens": 134,
+      "ms": 301.16,
+      "margin": 10.17265,
+      "ordinal": 24,
+      "span": [
+        1254,
+        1269
+      ],
+      "citation": [
+        1230,
+        1269
+      ],
+      "outcome": "correct"
+    },
+    {
+      "source": "orchard",
+      "id": "orchard5A",
+      "arm": "context",
+      "selected": [
+        19,
+        24,
+        25,
+        9,
+        1,
+        8
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 4,
+      "tokens": 125,
+      "ms": 265.35,
+      "margin": 10.45836,
+      "ordinal": 24,
+      "span": [
+        1254,
+        1269
+      ],
+      "citation": [
+        1230,
+        1269
+      ],
+      "outcome": "correct"
+    },
+    {
+      "source": "orchard",
+      "id": "orchard5A",
+      "arm": "colbert",
+      "selected": [
+        19,
+        24,
+        25,
+        9,
+        1,
+        8
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 4,
+      "tokens": 125,
+      "ms": 269.83,
+      "margin": 10.45836,
+      "ordinal": 24,
+      "span": [
+        1254,
+        1269
+      ],
+      "citation": [
+        1230,
+        1269
+      ],
+      "outcome": "correct"
+    },
+    {
+      "source": "orchard",
+      "id": "orchard5R",
+      "arm": "original",
+      "selected": [
+        24,
+        1,
+        22,
+        19,
+        25,
+        8
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 5,
+      "tokens": 139,
+      "ms": 313.63,
+      "margin": -5.16089,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "orchard",
+      "id": "orchard5R",
+      "arm": "context",
+      "selected": [
+        1,
+        24,
+        25,
+        0,
+        4,
+        18
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 4,
+      "tokens": 133,
+      "ms": 267.09,
+      "margin": -9.50214,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "orchard",
+      "id": "orchard5R",
+      "arm": "colbert",
+      "selected": [
+        1,
+        24,
+        25,
+        0,
+        4,
+        18
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 4,
+      "tokens": 133,
+      "ms": 246.13,
+      "margin": -9.50214,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "printing",
+      "id": "A0",
+      "arm": "original",
+      "selected": [
+        4,
+        9,
+        2,
+        17,
+        3,
+        10,
+        21,
+        26
+      ],
+      "gate": false,
+      "covered": true,
+      "hit": false,
+      "calls": 0,
+      "tokens": 0,
+      "ms": 0.01,
+      "outcome": "floor_refusal"
+    },
+    {
+      "source": "printing",
+      "id": "A0",
+      "arm": "context",
+      "selected": [
+        4,
+        21,
+        26,
+        5,
+        17,
+        22,
+        11,
+        18
+      ],
+      "gate": false,
+      "covered": true,
+      "hit": true,
+      "calls": 0,
+      "tokens": 0,
+      "ms": 0.0,
+      "outcome": "floor_refusal"
+    },
+    {
+      "source": "printing",
+      "id": "A0",
+      "arm": "colbert",
+      "selected": [
+        4,
+        21,
+        26,
+        5,
+        17,
+        22,
+        11,
+        18
+      ],
+      "gate": false,
+      "covered": true,
+      "hit": true,
+      "calls": 0,
+      "tokens": 0,
+      "ms": 0.0,
+      "outcome": "floor_refusal"
+    },
+    {
+      "source": "printing",
+      "id": "U0",
+      "arm": "original",
+      "selected": [
+        4,
+        26,
+        25,
+        16,
+        0,
+        2
+      ],
+      "gate": false,
+      "covered": false,
+      "hit": null,
+      "calls": 0,
+      "tokens": 0,
+      "ms": 0.0,
+      "outcome": "floor_refusal"
+    },
+    {
+      "source": "printing",
+      "id": "U0",
+      "arm": "context",
+      "selected": [
+        4,
+        26,
+        5,
+        21,
+        17,
+        1
+      ],
+      "gate": false,
+      "covered": false,
+      "hit": null,
+      "calls": 0,
+      "tokens": 0,
+      "ms": 0.0,
+      "outcome": "floor_refusal"
+    },
+    {
+      "source": "printing",
+      "id": "U0",
+      "arm": "colbert",
+      "selected": [
+        4,
+        26,
+        21,
+        17,
+        1,
+        25
+      ],
+      "gate": false,
+      "covered": false,
+      "hit": null,
+      "calls": 0,
+      "tokens": 0,
+      "ms": 0.0,
+      "outcome": "floor_refusal"
+    },
+    {
+      "source": "printing",
+      "id": "A1",
+      "arm": "original",
+      "selected": [
+        9,
+        14,
+        2,
+        25,
+        8,
+        22
+      ],
+      "gate": false,
+      "covered": true,
+      "hit": false,
+      "calls": 0,
+      "tokens": 0,
+      "ms": 0.0,
+      "outcome": "floor_refusal"
+    },
+    {
+      "source": "printing",
+      "id": "A1",
+      "arm": "context",
+      "selected": [
+        9,
+        14,
+        10,
+        22,
+        15,
+        26
+      ],
+      "gate": false,
+      "covered": true,
+      "hit": true,
+      "calls": 0,
+      "tokens": 0,
+      "ms": 0.0,
+      "outcome": "floor_refusal"
+    },
+    {
+      "source": "printing",
+      "id": "A1",
+      "arm": "colbert",
+      "selected": [
+        9,
+        14,
+        10,
+        22,
+        15,
+        26
+      ],
+      "gate": false,
+      "covered": true,
+      "hit": true,
+      "calls": 0,
+      "tokens": 0,
+      "ms": 0.0,
+      "outcome": "floor_refusal"
+    },
+    {
+      "source": "printing",
+      "id": "U1",
+      "arm": "original",
+      "selected": [
+        9,
+        4,
+        23,
+        26,
+        14,
+        15
+      ],
+      "gate": false,
+      "covered": false,
+      "hit": null,
+      "calls": 0,
+      "tokens": 0,
+      "ms": 0.0,
+      "outcome": "floor_refusal"
+    },
+    {
+      "source": "printing",
+      "id": "U1",
+      "arm": "context",
+      "selected": [
+        4,
+        9,
+        22,
+        2,
+        1,
+        26
+      ],
+      "gate": false,
+      "covered": false,
+      "hit": null,
+      "calls": 0,
+      "tokens": 0,
+      "ms": 0.0,
+      "outcome": "floor_refusal"
+    },
+    {
+      "source": "printing",
+      "id": "U1",
+      "arm": "colbert",
+      "selected": [
+        4,
+        9,
+        10,
+        21,
+        2,
+        1
+      ],
+      "gate": false,
+      "covered": false,
+      "hit": null,
+      "calls": 0,
+      "tokens": 0,
+      "ms": 0.0,
+      "outcome": "floor_refusal"
+    },
+    {
+      "source": "printing",
+      "id": "A2",
+      "arm": "original",
+      "selected": [
+        13,
+        14,
+        25,
+        1,
+        2,
+        27
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 4,
+      "tokens": 949,
+      "ms": 1368.35,
+      "margin": 7.38407,
+      "ordinal": 14,
+      "span": [
+        8999,
+        9027
+      ],
+      "citation": [
+        8993,
+        9027
+      ],
+      "outcome": "correct"
+    },
+    {
+      "source": "printing",
+      "id": "A2",
+      "arm": "context",
+      "selected": [
+        13,
+        14,
+        22,
+        18,
+        21,
+        17
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 3,
+      "tokens": 942,
+      "ms": 1451.54,
+      "margin": 7.38407,
+      "ordinal": 14,
+      "span": [
+        8999,
+        9027
+      ],
+      "citation": [
+        8993,
+        9027
+      ],
+      "outcome": "correct"
+    },
+    {
+      "source": "printing",
+      "id": "A2",
+      "arm": "colbert",
+      "selected": [
+        13,
+        14,
+        22,
+        18,
+        21,
+        17
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 3,
+      "tokens": 942,
+      "ms": 1325.83,
+      "margin": 7.38407,
+      "ordinal": 14,
+      "span": [
+        8999,
+        9027
+      ],
+      "citation": [
+        8993,
+        9027
+      ],
+      "outcome": "correct"
+    },
+    {
+      "source": "printing",
+      "id": "U2",
+      "arm": "original",
+      "selected": [
+        13,
+        14,
+        12,
+        16,
+        22,
+        20
+      ],
+      "gate": false,
+      "covered": false,
+      "hit": null,
+      "calls": 0,
+      "tokens": 0,
+      "ms": 0.01,
+      "outcome": "floor_refusal"
+    },
+    {
+      "source": "printing",
+      "id": "U2",
+      "arm": "context",
+      "selected": [
+        13,
+        14,
+        26,
+        22,
+        18,
+        2
+      ],
+      "gate": false,
+      "covered": false,
+      "hit": null,
+      "calls": 0,
+      "tokens": 0,
+      "ms": 0.0,
+      "outcome": "floor_refusal"
+    },
+    {
+      "source": "printing",
+      "id": "U2",
+      "arm": "colbert",
+      "selected": [
+        13,
+        14,
+        26,
+        22,
+        18,
+        2
+      ],
+      "gate": false,
+      "covered": false,
+      "hit": null,
+      "calls": 0,
+      "tokens": 0,
+      "ms": 0.0,
+      "outcome": "floor_refusal"
+    },
+    {
+      "source": "printing",
+      "id": "A3",
+      "arm": "original",
+      "selected": [
+        18,
+        19,
+        8,
+        9,
+        10,
+        14
+      ],
+      "gate": false,
+      "covered": true,
+      "hit": true,
+      "calls": 0,
+      "tokens": 0,
+      "ms": 0.01,
+      "outcome": "floor_refusal"
+    },
+    {
+      "source": "printing",
+      "id": "A3",
+      "arm": "context",
+      "selected": [
+        8,
+        18,
+        19,
+        4,
+        25,
+        20
+      ],
+      "gate": false,
+      "covered": true,
+      "hit": true,
+      "calls": 0,
+      "tokens": 0,
+      "ms": 0.0,
+      "outcome": "floor_refusal"
+    },
+    {
+      "source": "printing",
+      "id": "A3",
+      "arm": "colbert",
+      "selected": [
+        8,
+        18,
+        19,
+        4,
+        25,
+        20
+      ],
+      "gate": false,
+      "covered": true,
+      "hit": true,
+      "calls": 0,
+      "tokens": 0,
+      "ms": 0.0,
+      "outcome": "floor_refusal"
+    },
+    {
+      "source": "printing",
+      "id": "U3",
+      "arm": "original",
+      "selected": [
+        18,
+        16,
+        20,
+        4,
+        12,
+        11
+      ],
+      "gate": false,
+      "covered": false,
+      "hit": null,
+      "calls": 0,
+      "tokens": 0,
+      "ms": 0.0,
+      "outcome": "floor_refusal"
+    },
+    {
+      "source": "printing",
+      "id": "U3",
+      "arm": "context",
+      "selected": [
+        16,
+        18,
+        19,
+        26,
+        1,
+        0
+      ],
+      "gate": false,
+      "covered": false,
+      "hit": null,
+      "calls": 0,
+      "tokens": 0,
+      "ms": 0.0,
+      "outcome": "floor_refusal"
+    },
+    {
+      "source": "printing",
+      "id": "U3",
+      "arm": "colbert",
+      "selected": [
+        16,
+        18,
+        19,
+        26,
+        1,
+        0
+      ],
+      "gate": false,
+      "covered": false,
+      "hit": null,
+      "calls": 0,
+      "tokens": 0,
+      "ms": 0.0,
+      "outcome": "floor_refusal"
+    },
+    {
+      "source": "printing",
+      "id": "A4",
+      "arm": "original",
+      "selected": [
+        23,
+        14,
+        13,
+        18,
+        19,
+        16
+      ],
+      "gate": false,
+      "covered": true,
+      "hit": true,
+      "calls": 0,
+      "tokens": 0,
+      "ms": 0.0,
+      "outcome": "floor_refusal"
+    },
+    {
+      "source": "printing",
+      "id": "A4",
+      "arm": "context",
+      "selected": [
+        14,
+        23,
+        22,
+        18,
+        26,
+        1
+      ],
+      "gate": false,
+      "covered": true,
+      "hit": true,
+      "calls": 0,
+      "tokens": 0,
+      "ms": 0.0,
+      "outcome": "floor_refusal"
+    },
+    {
+      "source": "printing",
+      "id": "A4",
+      "arm": "colbert",
+      "selected": [
+        14,
+        23,
+        18,
+        26,
+        27,
+        1
+      ],
+      "gate": false,
+      "covered": true,
+      "hit": true,
+      "calls": 0,
+      "tokens": 0,
+      "ms": 0.0,
+      "outcome": "floor_refusal"
+    },
+    {
+      "source": "printing",
+      "id": "U4",
+      "arm": "original",
+      "selected": [
+        23,
+        14,
+        16,
+        25,
+        13,
+        18
+      ],
+      "gate": false,
+      "covered": false,
+      "hit": null,
+      "calls": 0,
+      "tokens": 0,
+      "ms": 0.0,
+      "outcome": "floor_refusal"
+    },
+    {
+      "source": "printing",
+      "id": "U4",
+      "arm": "context",
+      "selected": [
+        14,
+        23,
+        22,
+        18,
+        26,
+        11
+      ],
+      "gate": false,
+      "covered": false,
+      "hit": null,
+      "calls": 0,
+      "tokens": 0,
+      "ms": 0.0,
+      "outcome": "floor_refusal"
+    },
+    {
+      "source": "printing",
+      "id": "U4",
+      "arm": "colbert",
+      "selected": [
+        14,
+        23,
+        22,
+        18,
+        26,
+        17
+      ],
+      "gate": false,
+      "covered": false,
+      "hit": null,
+      "calls": 0,
+      "tokens": 0,
+      "ms": 0.0,
+      "outcome": "floor_refusal"
+    },
+    {
+      "source": "printing",
+      "id": "A5",
+      "arm": "original",
+      "selected": [
+        27,
+        11,
+        8,
+        10,
+        25,
+        0,
+        13,
+        15
+      ],
+      "gate": false,
+      "covered": true,
+      "hit": true,
+      "calls": 0,
+      "tokens": 0,
+      "ms": 0.0,
+      "outcome": "floor_refusal"
+    },
+    {
+      "source": "printing",
+      "id": "A5",
+      "arm": "context",
+      "selected": [
+        13,
+        15,
+        27,
+        26,
+        2,
+        9,
+        7,
+        8
+      ],
+      "gate": false,
+      "covered": true,
+      "hit": true,
+      "calls": 0,
+      "tokens": 0,
+      "ms": 0.0,
+      "outcome": "floor_refusal"
+    },
+    {
+      "source": "printing",
+      "id": "A5",
+      "arm": "colbert",
+      "selected": [
+        13,
+        15,
+        27,
+        26,
+        2,
+        9,
+        7,
+        8
+      ],
+      "gate": false,
+      "covered": true,
+      "hit": true,
+      "calls": 0,
+      "tokens": 0,
+      "ms": 0.0,
+      "outcome": "floor_refusal"
+    },
+    {
+      "source": "printing",
+      "id": "U5",
+      "arm": "original",
+      "selected": [
+        27,
+        8,
+        11,
+        23,
+        10,
+        2,
+        13,
+        15
+      ],
+      "gate": false,
+      "covered": false,
+      "hit": null,
+      "calls": 0,
+      "tokens": 0,
+      "ms": 0.0,
+      "outcome": "floor_refusal"
+    },
+    {
+      "source": "printing",
+      "id": "U5",
+      "arm": "context",
+      "selected": [
+        13,
+        15,
+        27,
+        8,
+        16,
+        9,
+        7,
+        10
+      ],
+      "gate": false,
+      "covered": false,
+      "hit": null,
+      "calls": 0,
+      "tokens": 0,
+      "ms": 0.0,
+      "outcome": "floor_refusal"
+    },
+    {
+      "source": "printing",
+      "id": "U5",
+      "arm": "colbert",
+      "selected": [
+        13,
+        15,
+        27,
+        8,
+        16,
+        9,
+        7,
+        10
+      ],
+      "gate": false,
+      "covered": false,
+      "hit": null,
+      "calls": 0,
+      "tokens": 0,
+      "ms": 0.0,
+      "outcome": "floor_refusal"
+    },
+    {
+      "source": "rail",
+      "id": "L1-01A",
+      "arm": "original",
+      "selected": [
+        3,
+        9,
+        30,
+        4,
+        6,
+        31
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 4,
+      "tokens": 285,
+      "ms": 492.05,
+      "margin": -0.19518,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "rail",
+      "id": "L1-01A",
+      "arm": "context",
+      "selected": [
+        3,
+        9,
+        4,
+        31,
+        35,
+        34
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 4,
+      "tokens": 278,
+      "ms": 500.98,
+      "margin": -0.19518,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "rail",
+      "id": "L1-01A",
+      "arm": "colbert",
+      "selected": [
+        3,
+        9,
+        4,
+        31,
+        35,
+        34
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 4,
+      "tokens": 278,
+      "ms": 486.91,
+      "margin": -0.19518,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "rail",
+      "id": "L1-01R",
+      "arm": "original",
+      "selected": [
+        3,
+        9,
+        30,
+        49,
+        17,
+        33
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 6,
+      "tokens": 322,
+      "ms": 612.13,
+      "margin": -3.34611,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "rail",
+      "id": "L1-01R",
+      "arm": "context",
+      "selected": [
+        3,
+        9,
+        4,
+        34,
+        21,
+        26
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 5,
+      "tokens": 305,
+      "ms": 572.22,
+      "margin": 5.86889,
+      "ordinal": 34,
+      "span": [
+        4742,
+        4760
+      ],
+      "citation": [
+        4704,
+        4801
+      ],
+      "outcome": "unsupported_answer"
+    },
+    {
+      "source": "rail",
+      "id": "L1-01R",
+      "arm": "colbert",
+      "selected": [
+        3,
+        9,
+        4,
+        22,
+        34,
+        21
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 4,
+      "tokens": 286,
+      "ms": 584.43,
+      "margin": 5.86889,
+      "ordinal": 34,
+      "span": [
+        4742,
+        4760
+      ],
+      "citation": [
+        4704,
+        4801
+      ],
+      "outcome": "unsupported_answer"
+    },
+    {
+      "source": "rail",
+      "id": "L1-02A",
+      "arm": "original",
+      "selected": [
+        7,
+        12,
+        17,
+        27,
+        41,
+        18
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": false,
+      "calls": 5,
+      "tokens": 311,
+      "ms": 684.89,
+      "margin": -2.1068,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "rail",
+      "id": "L1-02A",
+      "arm": "context",
+      "selected": [
+        7,
+        12,
+        41,
+        8,
+        13,
+        18
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": false,
+      "calls": 4,
+      "tokens": 293,
+      "ms": 605.89,
+      "margin": -2.1068,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "rail",
+      "id": "L1-02A",
+      "arm": "colbert",
+      "selected": [
+        7,
+        12,
+        41,
+        13,
+        18,
+        17
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": false,
+      "calls": 4,
+      "tokens": 296,
+      "ms": 580.25,
+      "margin": -2.1068,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "rail",
+      "id": "L1-02R",
+      "arm": "original",
+      "selected": [
+        7,
+        12,
+        17,
+        36,
+        27,
+        19
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 6,
+      "tokens": 367,
+      "ms": 739.5,
+      "margin": -4.24978,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "rail",
+      "id": "L1-02R",
+      "arm": "context",
+      "selected": [
+        7,
+        12,
+        36,
+        8,
+        13,
+        18
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 4,
+      "tokens": 306,
+      "ms": 616.67,
+      "margin": -4.99396,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "rail",
+      "id": "L1-02R",
+      "arm": "colbert",
+      "selected": [
+        7,
+        12,
+        36,
+        13,
+        18,
+        17
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 4,
+      "tokens": 309,
+      "ms": 580.52,
+      "margin": -4.99396,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "rail",
+      "id": "L1-03A",
+      "arm": "original",
+      "selected": [
+        15,
+        33,
+        13,
+        37,
+        30,
+        25
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": false,
+      "calls": 6,
+      "tokens": 346,
+      "ms": 594.89,
+      "margin": 7.15122,
+      "ordinal": 15,
+      "span": [
+        2183,
+        2189
+      ],
+      "citation": [
+        2126,
+        2205
+      ],
+      "outcome": "wrong"
+    },
+    {
+      "source": "rail",
+      "id": "L1-03A",
+      "arm": "context",
+      "selected": [
+        15,
+        33,
+        37,
+        16,
+        13,
+        45
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 5,
+      "tokens": 365,
+      "ms": 688.63,
+      "margin": -0.07719,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "rail",
+      "id": "L1-03A",
+      "arm": "colbert",
+      "selected": [
+        15,
+        33,
+        37,
+        16,
+        13,
+        45
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 5,
+      "tokens": 365,
+      "ms": 659.8,
+      "margin": -0.07719,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "rail",
+      "id": "L1-03R",
+      "arm": "original",
+      "selected": [
+        15,
+        33,
+        13,
+        19,
+        31,
+        26
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 6,
+      "tokens": 398,
+      "ms": 738.24,
+      "margin": -0.53275,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "rail",
+      "id": "L1-03R",
+      "arm": "context",
+      "selected": [
+        15,
+        19,
+        31,
+        33,
+        13,
+        14
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 4,
+      "tokens": 367,
+      "ms": 668.03,
+      "margin": -3.1921,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "rail",
+      "id": "L1-03R",
+      "arm": "colbert",
+      "selected": [
+        15,
+        19,
+        31,
+        33,
+        13,
+        23
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 6,
+      "tokens": 398,
+      "ms": 687.61,
+      "margin": -0.53275,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "rail",
+      "id": "L1-04A",
+      "arm": "original",
+      "selected": [
+        19,
+        30,
+        48,
+        45,
+        13,
+        25
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": false,
+      "calls": 6,
+      "tokens": 343,
+      "ms": 542.94,
+      "margin": -1.58772,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "rail",
+      "id": "L1-04A",
+      "arm": "context",
+      "selected": [
+        13,
+        19,
+        30,
+        20,
+        48,
+        45
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": false,
+      "calls": 5,
+      "tokens": 339,
+      "ms": 599.87,
+      "margin": -2.86902,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "rail",
+      "id": "L1-04A",
+      "arm": "colbert",
+      "selected": [
+        13,
+        19,
+        30,
+        20,
+        48,
+        45
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": false,
+      "calls": 5,
+      "tokens": 339,
+      "ms": 550.83,
+      "margin": -2.86902,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "rail",
+      "id": "L1-04R",
+      "arm": "original",
+      "selected": [
+        19,
+        30,
+        48,
+        8,
+        45,
+        40
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 6,
+      "tokens": 346,
+      "ms": 643.21,
+      "margin": -4.09375,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "rail",
+      "id": "L1-04R",
+      "arm": "context",
+      "selected": [
+        8,
+        19,
+        30,
+        20,
+        48,
+        45
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 5,
+      "tokens": 321,
+      "ms": 552.89,
+      "margin": -4.93304,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "rail",
+      "id": "L1-04R",
+      "arm": "colbert",
+      "selected": [
+        8,
+        19,
+        30,
+        20,
+        48,
+        45
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 5,
+      "tokens": 321,
+      "ms": 583.6,
+      "margin": -4.93304,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "rail",
+      "id": "L1-05A",
+      "arm": "original",
+      "selected": [
+        31,
+        33,
+        39,
+        27,
+        20,
+        3
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": false,
+      "calls": 6,
+      "tokens": 368,
+      "ms": 638.02,
+      "margin": 0.43854,
+      "ordinal": 31,
+      "span": [
+        4358,
+        4365
+      ],
+      "citation": [
+        4358,
+        4432
+      ],
+      "outcome": "wrong"
+    },
+    {
+      "source": "rail",
+      "id": "L1-05A",
+      "arm": "context",
+      "selected": [
+        31,
+        33,
+        34,
+        39,
+        38,
+        49
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": false,
+      "calls": 4,
+      "tokens": 316,
+      "ms": 521.8,
+      "margin": 0.43854,
+      "ordinal": 31,
+      "span": [
+        4358,
+        4365
+      ],
+      "citation": [
+        4358,
+        4432
+      ],
+      "outcome": "wrong"
+    },
+    {
+      "source": "rail",
+      "id": "L1-05A",
+      "arm": "colbert",
+      "selected": [
+        31,
+        33,
+        32,
+        34,
+        39,
+        38
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 2,
+      "tokens": 277,
+      "ms": 460.28,
+      "margin": -2.80241,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "rail",
+      "id": "L1-05R",
+      "arm": "original",
+      "selected": [
+        31,
+        49,
+        33,
+        39,
+        20,
+        48
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 5,
+      "tokens": 351,
+      "ms": 615.48,
+      "margin": -1.10164,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "rail",
+      "id": "L1-05R",
+      "arm": "context",
+      "selected": [
+        31,
+        49,
+        34,
+        33,
+        40,
+        39
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 4,
+      "tokens": 338,
+      "ms": 538.08,
+      "margin": -2.30419,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "rail",
+      "id": "L1-05R",
+      "arm": "colbert",
+      "selected": [
+        31,
+        49,
+        32,
+        34,
+        33,
+        39
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 3,
+      "tokens": 311,
+      "ms": 493.96,
+      "margin": -2.30419,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "rail",
+      "id": "L1-06A",
+      "arm": "original",
+      "selected": [
+        36,
+        42,
+        3,
+        0,
+        28,
+        41
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 5,
+      "tokens": 338,
+      "ms": 588.98,
+      "margin": 1.65362,
+      "ordinal": 41,
+      "span": [
+        5764,
+        5777
+      ],
+      "citation": [
+        5729,
+        5818
+      ],
+      "outcome": "correct"
+    },
+    {
+      "source": "rail",
+      "id": "L1-06A",
+      "arm": "context",
+      "selected": [
+        36,
+        42,
+        41,
+        3,
+        33,
+        24
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 5,
+      "tokens": 332,
+      "ms": 587.67,
+      "margin": 2.7814,
+      "ordinal": 24,
+      "span": [
+        3380,
+        3383
+      ],
+      "citation": [
+        3310,
+        3387
+      ],
+      "outcome": "wrong"
+    },
+    {
+      "source": "rail",
+      "id": "L1-06A",
+      "arm": "colbert",
+      "selected": [
+        36,
+        42,
+        41,
+        3,
+        33,
+        24
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 5,
+      "tokens": 332,
+      "ms": 561.04,
+      "margin": 2.7814,
+      "ordinal": 24,
+      "span": [
+        3380,
+        3383
+      ],
+      "citation": [
+        3310,
+        3387
+      ],
+      "outcome": "wrong"
+    },
+    {
+      "source": "rail",
+      "id": "L1-06R",
+      "arm": "original",
+      "selected": [
+        36,
+        42,
+        3,
+        2,
+        41,
+        47
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 4,
+      "tokens": 316,
+      "ms": 612.87,
+      "margin": 1.68976,
+      "ordinal": 41,
+      "span": [
+        5764,
+        5777
+      ],
+      "citation": [
+        5729,
+        5818
+      ],
+      "outcome": "unsupported_answer"
+    },
+    {
+      "source": "rail",
+      "id": "L1-06R",
+      "arm": "context",
+      "selected": [
+        36,
+        42,
+        43,
+        3,
+        41,
+        25
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 4,
+      "tokens": 302,
+      "ms": 559.61,
+      "margin": 1.20604,
+      "ordinal": 41,
+      "span": [
+        5764,
+        5777
+      ],
+      "citation": [
+        5729,
+        5818
+      ],
+      "outcome": "unsupported_answer"
+    },
+    {
+      "source": "rail",
+      "id": "L1-06R",
+      "arm": "colbert",
+      "selected": [
+        36,
+        42,
+        3,
+        41,
+        2,
+        47
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 4,
+      "tokens": 316,
+      "ms": 590.8,
+      "margin": 1.68976,
+      "ordinal": 41,
+      "span": [
+        5764,
+        5777
+      ],
+      "citation": [
+        5729,
+        5818
+      ],
+      "outcome": "unsupported_answer"
+    },
+    {
+      "source": "rail",
+      "id": "L1-07A",
+      "arm": "original",
+      "selected": [
+        29,
+        27,
+        48,
+        45,
+        2,
+        9
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 6,
+      "tokens": 337,
+      "ms": 667.88,
+      "margin": 8.48389,
+      "ordinal": 29,
+      "span": [
+        4110,
+        4122
+      ],
+      "citation": [
+        4061,
+        4147
+      ],
+      "outcome": "correct"
+    },
+    {
+      "source": "rail",
+      "id": "L1-07A",
+      "arm": "context",
+      "selected": [
+        27,
+        29,
+        30,
+        2,
+        45,
+        1
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 4,
+      "tokens": 314,
+      "ms": 590.23,
+      "margin": 4.97968,
+      "ordinal": 29,
+      "span": [
+        4110,
+        4122
+      ],
+      "citation": [
+        4061,
+        4147
+      ],
+      "outcome": "correct"
+    },
+    {
+      "source": "rail",
+      "id": "L1-07A",
+      "arm": "colbert",
+      "selected": [
+        27,
+        29,
+        30,
+        2,
+        45,
+        1
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 4,
+      "tokens": 314,
+      "ms": 498.53,
+      "margin": 4.97968,
+      "ordinal": 29,
+      "span": [
+        4110,
+        4122
+      ],
+      "citation": [
+        4061,
+        4147
+      ],
+      "outcome": "correct"
+    },
+    {
+      "source": "rail",
+      "id": "L1-07R",
+      "arm": "original",
+      "selected": [
+        27,
+        29,
+        48,
+        0,
+        45,
+        9
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 6,
+      "tokens": 386,
+      "ms": 711.29,
+      "margin": 7.72807,
+      "ordinal": 29,
+      "span": [
+        4110,
+        4122
+      ],
+      "citation": [
+        4061,
+        4147
+      ],
+      "outcome": "unsupported_answer"
+    },
+    {
+      "source": "rail",
+      "id": "L1-07R",
+      "arm": "context",
+      "selected": [
+        27,
+        29,
+        30,
+        9,
+        10,
+        1
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 4,
+      "tokens": 333,
+      "ms": 627.11,
+      "margin": 6.75774,
+      "ordinal": 29,
+      "span": [
+        4110,
+        4122
+      ],
+      "citation": [
+        4061,
+        4147
+      ],
+      "outcome": "unsupported_answer"
+    },
+    {
+      "source": "rail",
+      "id": "L1-07R",
+      "arm": "colbert",
+      "selected": [
+        27,
+        29,
+        30,
+        9,
+        10,
+        1
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 4,
+      "tokens": 333,
+      "ms": 617.82,
+      "margin": 6.75774,
+      "ordinal": 29,
+      "span": [
+        4110,
+        4122
+      ],
+      "citation": [
+        4061,
+        4147
+      ],
+      "outcome": "unsupported_answer"
+    },
+    {
+      "source": "rail",
+      "id": "L1-08A",
+      "arm": "original",
+      "selected": [
+        47,
+        6,
+        2,
+        45,
+        1,
+        5
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 4,
+      "tokens": 310,
+      "ms": 606.99,
+      "margin": 10.09702,
+      "ordinal": 47,
+      "span": [
+        6622,
+        6656
+      ],
+      "citation": [
+        6577,
+        6656
+      ],
+      "outcome": "correct"
+    },
+    {
+      "source": "rail",
+      "id": "L1-08A",
+      "arm": "context",
+      "selected": [
+        2,
+        6,
+        47,
+        45,
+        1,
+        3
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 4,
+      "tokens": 303,
+      "ms": 584.01,
+      "margin": 10.09702,
+      "ordinal": 47,
+      "span": [
+        6622,
+        6656
+      ],
+      "citation": [
+        6577,
+        6656
+      ],
+      "outcome": "correct"
+    },
+    {
+      "source": "rail",
+      "id": "L1-08A",
+      "arm": "colbert",
+      "selected": [
+        2,
+        6,
+        47,
+        45,
+        1,
+        26
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 5,
+      "tokens": 326,
+      "ms": 593.06,
+      "margin": 10.09702,
+      "ordinal": 47,
+      "span": [
+        6622,
+        6656
+      ],
+      "citation": [
+        6577,
+        6656
+      ],
+      "outcome": "correct"
+    },
+    {
+      "source": "rail",
+      "id": "L1-08R",
+      "arm": "original",
+      "selected": [
+        47,
+        6,
+        2,
+        45,
+        1,
+        5
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 4,
+      "tokens": 310,
+      "ms": 548.99,
+      "margin": -0.19658,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "rail",
+      "id": "L1-08R",
+      "arm": "context",
+      "selected": [
+        2,
+        45,
+        47,
+        6,
+        7,
+        1
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 4,
+      "tokens": 317,
+      "ms": 573.93,
+      "margin": -2.72765,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "rail",
+      "id": "L1-08R",
+      "arm": "colbert",
+      "selected": [
+        2,
+        45,
+        47,
+        6,
+        7,
+        1
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 4,
+      "tokens": 317,
+      "ms": 589.89,
+      "margin": -2.72765,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "rescue",
+      "id": "A0",
+      "arm": "original",
+      "selected": [
+        3,
+        11,
+        10,
+        18,
+        14,
+        25
+      ],
+      "gate": false,
+      "covered": true,
+      "hit": false,
+      "calls": 0,
+      "tokens": 0,
+      "ms": 0.01,
+      "outcome": "floor_refusal"
+    },
+    {
+      "source": "rescue",
+      "id": "A0",
+      "arm": "context",
+      "selected": [
+        3,
+        11,
+        4,
+        19,
+        14,
+        22
+      ],
+      "gate": false,
+      "covered": true,
+      "hit": true,
+      "calls": 0,
+      "tokens": 0,
+      "ms": 0.0,
+      "outcome": "floor_refusal"
+    },
+    {
+      "source": "rescue",
+      "id": "A0",
+      "arm": "colbert",
+      "selected": [
+        3,
+        11,
+        4,
+        14,
+        22,
+        20
+      ],
+      "gate": false,
+      "covered": true,
+      "hit": true,
+      "calls": 0,
+      "tokens": 0,
+      "ms": 0.0,
+      "outcome": "floor_refusal"
+    },
+    {
+      "source": "rescue",
+      "id": "U0",
+      "arm": "original",
+      "selected": [
+        3,
+        12,
+        6,
+        11,
+        7,
+        18
+      ],
+      "gate": false,
+      "covered": false,
+      "hit": null,
+      "calls": 0,
+      "tokens": 0,
+      "ms": 0.0,
+      "outcome": "floor_refusal"
+    },
+    {
+      "source": "rescue",
+      "id": "U0",
+      "arm": "context",
+      "selected": [
+        3,
+        12,
+        4,
+        14,
+        22,
+        26
+      ],
+      "gate": false,
+      "covered": false,
+      "hit": null,
+      "calls": 0,
+      "tokens": 0,
+      "ms": 0.0,
+      "outcome": "floor_refusal"
+    },
+    {
+      "source": "rescue",
+      "id": "U0",
+      "arm": "colbert",
+      "selected": [
+        3,
+        12,
+        4,
+        14,
+        22,
+        2
+      ],
+      "gate": false,
+      "covered": false,
+      "hit": null,
+      "calls": 0,
+      "tokens": 0,
+      "ms": 0.0,
+      "outcome": "floor_refusal"
+    },
+    {
+      "source": "rescue",
+      "id": "A1",
+      "arm": "original",
+      "selected": [
+        8,
+        9,
+        2,
+        10,
+        3,
+        26
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 3,
+      "tokens": 936,
+      "ms": 1700.99,
+      "margin": -0.29608,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "rescue",
+      "id": "A1",
+      "arm": "context",
+      "selected": [
+        8,
+        9,
+        27,
+        5,
+        10,
+        6
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 3,
+      "tokens": 969,
+      "ms": 1520.38,
+      "margin": -0.29608,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "rescue",
+      "id": "A1",
+      "arm": "colbert",
+      "selected": [
+        8,
+        9,
+        27,
+        5,
+        10,
+        6
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 3,
+      "tokens": 969,
+      "ms": 1556.91,
+      "margin": -0.29608,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "rescue",
+      "id": "U1",
+      "arm": "original",
+      "selected": [
+        8,
+        2,
+        20,
+        16,
+        4,
+        26
+      ],
+      "gate": false,
+      "covered": false,
+      "hit": null,
+      "calls": 0,
+      "tokens": 0,
+      "ms": 0.0,
+      "outcome": "floor_refusal"
+    },
+    {
+      "source": "rescue",
+      "id": "U1",
+      "arm": "context",
+      "selected": [
+        2,
+        8,
+        26,
+        1,
+        20,
+        14
+      ],
+      "gate": false,
+      "covered": false,
+      "hit": null,
+      "calls": 0,
+      "tokens": 0,
+      "ms": 0.0,
+      "outcome": "floor_refusal"
+    },
+    {
+      "source": "rescue",
+      "id": "U1",
+      "arm": "colbert",
+      "selected": [
+        2,
+        8,
+        21,
+        13,
+        26,
+        1
+      ],
+      "gate": false,
+      "covered": false,
+      "hit": null,
+      "calls": 0,
+      "tokens": 0,
+      "ms": 0.0,
+      "outcome": "floor_refusal"
+    },
+    {
+      "source": "rescue",
+      "id": "A2",
+      "arm": "original",
+      "selected": [
+        12,
+        21,
+        17,
+        13,
+        25,
+        4
+      ],
+      "gate": false,
+      "covered": true,
+      "hit": true,
+      "calls": 0,
+      "tokens": 0,
+      "ms": 0.02,
+      "outcome": "floor_refusal"
+    },
+    {
+      "source": "rescue",
+      "id": "A2",
+      "arm": "context",
+      "selected": [
+        12,
+        21,
+        13,
+        22,
+        14,
+        17
+      ],
+      "gate": false,
+      "covered": true,
+      "hit": true,
+      "calls": 0,
+      "tokens": 0,
+      "ms": 0.0,
+      "outcome": "floor_refusal"
+    },
+    {
+      "source": "rescue",
+      "id": "A2",
+      "arm": "colbert",
+      "selected": [
+        12,
+        21,
+        13,
+        22,
+        14,
+        17
+      ],
+      "gate": false,
+      "covered": true,
+      "hit": true,
+      "calls": 0,
+      "tokens": 0,
+      "ms": 0.0,
+      "outcome": "floor_refusal"
+    },
+    {
+      "source": "rescue",
+      "id": "U2",
+      "arm": "original",
+      "selected": [
+        12,
+        18,
+        25,
+        4,
+        2,
+        22
+      ],
+      "gate": false,
+      "covered": false,
+      "hit": null,
+      "calls": 0,
+      "tokens": 0,
+      "ms": 0.0,
+      "outcome": "floor_refusal"
+    },
+    {
+      "source": "rescue",
+      "id": "U2",
+      "arm": "context",
+      "selected": [
+        12,
+        18,
+        13,
+        21,
+        22,
+        14
+      ],
+      "gate": false,
+      "covered": false,
+      "hit": null,
+      "calls": 0,
+      "tokens": 0,
+      "ms": 0.0,
+      "outcome": "floor_refusal"
+    },
+    {
+      "source": "rescue",
+      "id": "U2",
+      "arm": "colbert",
+      "selected": [
+        12,
+        18,
+        13,
+        21,
+        22,
+        14
+      ],
+      "gate": false,
+      "covered": false,
+      "hit": null,
+      "calls": 0,
+      "tokens": 0,
+      "ms": 0.0,
+      "outcome": "floor_refusal"
+    },
+    {
+      "source": "rescue",
+      "id": "A3",
+      "arm": "original",
+      "selected": [
+        17,
+        2,
+        10,
+        6,
+        7,
+        1
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": false,
+      "calls": 4,
+      "tokens": 989,
+      "ms": 1569.41,
+      "margin": -2.33272,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "rescue",
+      "id": "A3",
+      "arm": "context",
+      "selected": [
+        2,
+        17,
+        18,
+        25,
+        1,
+        4
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 4,
+      "tokens": 978,
+      "ms": 1451.65,
+      "margin": 1.44384,
+      "ordinal": 18,
+      "span": [
+        11485,
+        11512
+      ],
+      "citation": [
+        11479,
+        11512
+      ],
+      "outcome": "correct"
+    },
+    {
+      "source": "rescue",
+      "id": "A3",
+      "arm": "colbert",
+      "selected": [
+        2,
+        17,
+        18,
+        25,
+        1,
+        4
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 4,
+      "tokens": 978,
+      "ms": 1608.14,
+      "margin": 1.44384,
+      "ordinal": 18,
+      "span": [
+        11485,
+        11512
+      ],
+      "citation": [
+        11479,
+        11512
+      ],
+      "outcome": "correct"
+    },
+    {
+      "source": "rescue",
+      "id": "U3",
+      "arm": "original",
+      "selected": [
+        17,
+        12,
+        2,
+        20,
+        0,
+        26
+      ],
+      "gate": false,
+      "covered": false,
+      "hit": null,
+      "calls": 0,
+      "tokens": 0,
+      "ms": 0.0,
+      "outcome": "floor_refusal"
+    },
+    {
+      "source": "rescue",
+      "id": "U3",
+      "arm": "context",
+      "selected": [
+        12,
+        17,
+        19,
+        21,
+        13,
+        26
+      ],
+      "gate": false,
+      "covered": false,
+      "hit": null,
+      "calls": 0,
+      "tokens": 0,
+      "ms": 0.0,
+      "outcome": "floor_refusal"
+    },
+    {
+      "source": "rescue",
+      "id": "U3",
+      "arm": "colbert",
+      "selected": [
+        12,
+        17,
+        18,
+        22,
+        14,
+        26
+      ],
+      "gate": false,
+      "covered": false,
+      "hit": null,
+      "calls": 0,
+      "tokens": 0,
+      "ms": 0.0,
+      "outcome": "floor_refusal"
+    },
+    {
+      "source": "rescue",
+      "id": "A4",
+      "arm": "original",
+      "selected": [
+        22,
+        17,
+        13,
+        25,
+        10,
+        11,
+        18
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 5,
+      "tokens": 1114,
+      "ms": 1818.4,
+      "margin": 8.90378,
+      "ordinal": 22,
+      "span": [
+        14397,
+        14400
+      ],
+      "citation": [
+        14368,
+        14410
+      ],
+      "outcome": "correct"
+    },
+    {
+      "source": "rescue",
+      "id": "A4",
+      "arm": "context",
+      "selected": [
+        13,
+        18,
+        22,
+        14,
+        26,
+        21,
+        17
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 4,
+      "tokens": 1102,
+      "ms": 1631.0,
+      "margin": 6.37731,
+      "ordinal": 22,
+      "span": [
+        14397,
+        14400
+      ],
+      "citation": [
+        14368,
+        14410
+      ],
+      "outcome": "correct"
+    },
+    {
+      "source": "rescue",
+      "id": "A4",
+      "arm": "colbert",
+      "selected": [
+        13,
+        18,
+        22,
+        14,
+        26,
+        21,
+        17
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 4,
+      "tokens": 1102,
+      "ms": 1677.64,
+      "margin": 6.37731,
+      "ordinal": 22,
+      "span": [
+        14397,
+        14400
+      ],
+      "citation": [
+        14368,
+        14410
+      ],
+      "outcome": "correct"
+    },
+    {
+      "source": "rescue",
+      "id": "U4",
+      "arm": "original",
+      "selected": [
+        22,
+        18,
+        4,
+        14,
+        2,
+        1
+      ],
+      "gate": false,
+      "covered": false,
+      "hit": null,
+      "calls": 0,
+      "tokens": 0,
+      "ms": 0.0,
+      "outcome": "floor_refusal"
+    },
+    {
+      "source": "rescue",
+      "id": "U4",
+      "arm": "context",
+      "selected": [
+        18,
+        22,
+        13,
+        14,
+        26,
+        25
+      ],
+      "gate": false,
+      "covered": false,
+      "hit": null,
+      "calls": 0,
+      "tokens": 0,
+      "ms": 0.0,
+      "outcome": "floor_refusal"
+    },
+    {
+      "source": "rescue",
+      "id": "U4",
+      "arm": "colbert",
+      "selected": [
+        18,
+        22,
+        21,
+        13,
+        14,
+        26
+      ],
+      "gate": false,
+      "covered": false,
+      "hit": null,
+      "calls": 0,
+      "tokens": 0,
+      "ms": 0.0,
+      "outcome": "floor_refusal"
+    },
+    {
+      "source": "rescue",
+      "id": "A5",
+      "arm": "original",
+      "selected": [
+        26,
+        13,
+        18,
+        17,
+        20,
+        12
+      ],
+      "gate": false,
+      "covered": true,
+      "hit": true,
+      "calls": 0,
+      "tokens": 0,
+      "ms": 0.0,
+      "outcome": "floor_refusal"
+    },
+    {
+      "source": "rescue",
+      "id": "A5",
+      "arm": "context",
+      "selected": [
+        13,
+        26,
+        27,
+        21,
+        20,
+        1
+      ],
+      "gate": false,
+      "covered": true,
+      "hit": true,
+      "calls": 0,
+      "tokens": 0,
+      "ms": 0.0,
+      "outcome": "floor_refusal"
+    },
+    {
+      "source": "rescue",
+      "id": "A5",
+      "arm": "colbert",
+      "selected": [
+        13,
+        26,
+        27,
+        21,
+        20,
+        1
+      ],
+      "gate": false,
+      "covered": true,
+      "hit": true,
+      "calls": 0,
+      "tokens": 0,
+      "ms": 0.0,
+      "outcome": "floor_refusal"
+    },
+    {
+      "source": "rescue",
+      "id": "U5",
+      "arm": "original",
+      "selected": [
+        26,
+        16,
+        20,
+        12,
+        24,
+        27
+      ],
+      "gate": false,
+      "covered": false,
+      "hit": null,
+      "calls": 0,
+      "tokens": 0,
+      "ms": 0.0,
+      "outcome": "floor_refusal"
+    },
+    {
+      "source": "rescue",
+      "id": "U5",
+      "arm": "context",
+      "selected": [
+        16,
+        26,
+        27,
+        14,
+        13,
+        18
+      ],
+      "gate": false,
+      "covered": false,
+      "hit": null,
+      "calls": 0,
+      "tokens": 0,
+      "ms": 0.0,
+      "outcome": "floor_refusal"
+    },
+    {
+      "source": "rescue",
+      "id": "U5",
+      "arm": "colbert",
+      "selected": [
+        16,
+        26,
+        27,
+        14,
+        13,
+        22
+      ],
+      "gate": false,
+      "covered": false,
+      "hit": null,
+      "calls": 0,
+      "tokens": 0,
+      "ms": 0.0,
+      "outcome": "floor_refusal"
+    }
+  ]
+}

@@ -1,0 +1,2471 @@
+{
+  "mode": "fresh",
+  "code": {
+    "commit": "ce67ad05d63bb9324f85e4998927400406cd5a16",
+    "dirty": false,
+    "cases_sha256": "a2ccb99e6832a294"
+  },
+  "manifests": {
+    "ferry": "d374cd2c92f6e9d5b3fee601dfb0d39b88be5dad7c75789d7d4d0908fe3da621",
+    "loom": "b09bf1aa63db9f6b9ed78fc68691060a4cb6abb5089f1fb0623b31e2a38dbb57"
+  },
+  "supplement": "904cbe0933716b31c06ea878e4eb8a12b9ab5f9567cbadaa6dc428bc2df86d3d",
+  "selections": "5733d1068e8910bca0b31e85a5513cf12980ef67cdca2c50cfd4c119e0796304",
+  "reader": {
+    "tokenizer.json": "fb35154b5c214e4235de078bfd0890777e06bce973689112c1d06a9157ed0288",
+    "model.onnx": "204a84036a76ec7dafad3a4613f9425316b0308d77ad88326795fef6eb64b718"
+  },
+  "rows": [
+    {
+      "source": "ferry",
+      "id": "A0",
+      "arm": "original",
+      "selected": [
+        1,
+        3,
+        10,
+        8,
+        22,
+        14
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": false,
+      "calls": 6,
+      "tokens": 171,
+      "ms": 331.02,
+      "margin": -2.32162,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "ferry",
+      "id": "A0",
+      "arm": "context",
+      "selected": [
+        1,
+        8,
+        10,
+        2,
+        3,
+        23
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 4,
+      "tokens": 152,
+      "ms": 252.83,
+      "margin": 2.58201,
+      "ordinal": 2,
+      "span": [
+        214,
+        250
+      ],
+      "citation": [
+        207,
+        283
+      ],
+      "outcome": "correct"
+    },
+    {
+      "source": "ferry",
+      "id": "A0",
+      "arm": "colbert",
+      "selected": [
+        1,
+        8,
+        10,
+        2,
+        3,
+        23
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 4,
+      "tokens": 152,
+      "ms": 242.65,
+      "margin": 2.58201,
+      "ordinal": 2,
+      "span": [
+        214,
+        250
+      ],
+      "citation": [
+        207,
+        283
+      ],
+      "outcome": "correct"
+    },
+    {
+      "source": "ferry",
+      "id": "U0",
+      "arm": "original",
+      "selected": [
+        1,
+        8,
+        10,
+        3,
+        22,
+        14
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 6,
+      "tokens": 171,
+      "ms": 291.84,
+      "margin": -6.0319,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "ferry",
+      "id": "U0",
+      "arm": "context",
+      "selected": [
+        1,
+        8,
+        2,
+        3,
+        11,
+        23
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 4,
+      "tokens": 150,
+      "ms": 235.59,
+      "margin": -6.0319,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "ferry",
+      "id": "U0",
+      "arm": "colbert",
+      "selected": [
+        1,
+        8,
+        2,
+        3,
+        11,
+        23
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 4,
+      "tokens": 150,
+      "ms": 284.96,
+      "margin": -6.0319,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "ferry",
+      "id": "A1",
+      "arm": "original",
+      "selected": [
+        5,
+        17,
+        14,
+        7,
+        0,
+        11
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 6,
+      "tokens": 185,
+      "ms": 432.65,
+      "margin": -5.68316,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "ferry",
+      "id": "A1",
+      "arm": "context",
+      "selected": [
+        5,
+        17,
+        6,
+        18,
+        1,
+        7
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 3,
+      "tokens": 147,
+      "ms": 314.11,
+      "margin": -4.96739,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "ferry",
+      "id": "A1",
+      "arm": "colbert",
+      "selected": [
+        5,
+        17,
+        6,
+        18,
+        1,
+        7
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 3,
+      "tokens": 147,
+      "ms": 285.49,
+      "margin": -4.96739,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "ferry",
+      "id": "U1",
+      "arm": "original",
+      "selected": [
+        5,
+        17,
+        14,
+        27,
+        23,
+        11
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 6,
+      "tokens": 157,
+      "ms": 376.43,
+      "margin": -9.17764,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "ferry",
+      "id": "U1",
+      "arm": "context",
+      "selected": [
+        5,
+        17,
+        6,
+        18,
+        7,
+        1
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 3,
+      "tokens": 144,
+      "ms": 310.71,
+      "margin": -5.0511,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "ferry",
+      "id": "U1",
+      "arm": "colbert",
+      "selected": [
+        5,
+        17,
+        6,
+        18,
+        7,
+        1
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 3,
+      "tokens": 144,
+      "ms": 296.23,
+      "margin": -5.0511,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "ferry",
+      "id": "A2",
+      "arm": "original",
+      "selected": [
+        10,
+        3,
+        17,
+        23,
+        12,
+        0
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": false,
+      "calls": 6,
+      "tokens": 190,
+      "ms": 393.68,
+      "margin": 0.09334,
+      "ordinal": 23,
+      "span": [
+        1810,
+        1816
+      ],
+      "citation": [
+        1810,
+        1872
+      ],
+      "outcome": "wrong"
+    },
+    {
+      "source": "ferry",
+      "id": "A2",
+      "arm": "context",
+      "selected": [
+        3,
+        10,
+        17,
+        11,
+        12,
+        1
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 4,
+      "tokens": 160,
+      "ms": 311.47,
+      "margin": -3.57882,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "ferry",
+      "id": "A2",
+      "arm": "colbert",
+      "selected": [
+        3,
+        10,
+        17,
+        11,
+        12,
+        1
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 4,
+      "tokens": 160,
+      "ms": 308.41,
+      "margin": -3.57882,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "ferry",
+      "id": "U2",
+      "arm": "original",
+      "selected": [
+        10,
+        14,
+        21,
+        12,
+        5,
+        24
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 6,
+      "tokens": 163,
+      "ms": 338.91,
+      "margin": 2.85815,
+      "ordinal": 10,
+      "span": [
+        911,
+        923
+      ],
+      "citation": [
+        841,
+        923
+      ],
+      "outcome": "unsupported_answer"
+    },
+    {
+      "source": "ferry",
+      "id": "U2",
+      "arm": "context",
+      "selected": [
+        10,
+        14,
+        11,
+        13,
+        12,
+        22
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 2,
+      "tokens": 130,
+      "ms": 226.92,
+      "margin": -4.69222,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "ferry",
+      "id": "U2",
+      "arm": "colbert",
+      "selected": [
+        10,
+        14,
+        11,
+        13,
+        12,
+        22
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 2,
+      "tokens": 130,
+      "ms": 218.93,
+      "margin": -4.69222,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "ferry",
+      "id": "A3",
+      "arm": "original",
+      "selected": [
+        14,
+        18,
+        25,
+        1,
+        5,
+        0
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": false,
+      "calls": 5,
+      "tokens": 179,
+      "ms": 363.9,
+      "margin": -8.13044,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "ferry",
+      "id": "A3",
+      "arm": "context",
+      "selected": [
+        14,
+        18,
+        15,
+        19,
+        6,
+        23
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 4,
+      "tokens": 139,
+      "ms": 317.73,
+      "margin": 1.00251,
+      "ordinal": 15,
+      "span": [
+        1202,
+        1264
+      ],
+      "citation": [
+        1194,
+        1264
+      ],
+      "outcome": "wrong"
+    },
+    {
+      "source": "ferry",
+      "id": "A3",
+      "arm": "colbert",
+      "selected": [
+        14,
+        18,
+        15,
+        19,
+        6,
+        23
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 4,
+      "tokens": 139,
+      "ms": 312.04,
+      "margin": 1.00251,
+      "ordinal": 15,
+      "span": [
+        1202,
+        1264
+      ],
+      "citation": [
+        1194,
+        1264
+      ],
+      "outcome": "wrong"
+    },
+    {
+      "source": "ferry",
+      "id": "U3",
+      "arm": "original",
+      "selected": [
+        14,
+        18,
+        5,
+        25,
+        1,
+        12,
+        6
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 6,
+      "tokens": 196,
+      "ms": 455.57,
+      "margin": -0.81553,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "ferry",
+      "id": "U3",
+      "arm": "context",
+      "selected": [
+        6,
+        14,
+        18,
+        15,
+        19,
+        7,
+        13
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 3,
+      "tokens": 151,
+      "ms": 343.35,
+      "margin": -1.88388,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "ferry",
+      "id": "U3",
+      "arm": "colbert",
+      "selected": [
+        6,
+        14,
+        18,
+        15,
+        19,
+        7,
+        13
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 3,
+      "tokens": 151,
+      "ms": 286.37,
+      "margin": -1.88388,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "ferry",
+      "id": "A4",
+      "arm": "original",
+      "selected": [
+        18,
+        26,
+        2,
+        24,
+        1,
+        0
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 4,
+      "tokens": 168,
+      "ms": 348.17,
+      "margin": 12.22302,
+      "ordinal": 18,
+      "span": [
+        1461,
+        1484
+      ],
+      "citation": [
+        1421,
+        1500
+      ],
+      "outcome": "correct"
+    },
+    {
+      "source": "ferry",
+      "id": "A4",
+      "arm": "context",
+      "selected": [
+        18,
+        26,
+        1,
+        22,
+        24,
+        0
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 5,
+      "tokens": 179,
+      "ms": 399.34,
+      "margin": 12.22302,
+      "ordinal": 18,
+      "span": [
+        1461,
+        1484
+      ],
+      "citation": [
+        1421,
+        1500
+      ],
+      "outcome": "correct"
+    },
+    {
+      "source": "ferry",
+      "id": "A4",
+      "arm": "colbert",
+      "selected": [
+        18,
+        26,
+        23,
+        1,
+        22,
+        24
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 4,
+      "tokens": 152,
+      "ms": 326.63,
+      "margin": 12.22302,
+      "ordinal": 18,
+      "span": [
+        1461,
+        1484
+      ],
+      "citation": [
+        1421,
+        1500
+      ],
+      "outcome": "correct"
+    },
+    {
+      "source": "ferry",
+      "id": "U4",
+      "arm": "original",
+      "selected": [
+        18,
+        14,
+        7,
+        13,
+        21,
+        2
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 5,
+      "tokens": 158,
+      "ms": 369.64,
+      "margin": -0.71523,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "ferry",
+      "id": "U4",
+      "arm": "context",
+      "selected": [
+        14,
+        18,
+        23,
+        24,
+        0,
+        21
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 5,
+      "tokens": 169,
+      "ms": 350.06,
+      "margin": -0.71523,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "ferry",
+      "id": "U4",
+      "arm": "colbert",
+      "selected": [
+        14,
+        18,
+        19,
+        23,
+        24,
+        0
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 4,
+      "tokens": 156,
+      "ms": 335.83,
+      "margin": -2.07457,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "ferry",
+      "id": "A5",
+      "arm": "original",
+      "selected": [
+        21,
+        15,
+        13,
+        3,
+        14,
+        2
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 3,
+      "tokens": 138,
+      "ms": 284.45,
+      "margin": 4.2958,
+      "ordinal": 21,
+      "span": [
+        1690,
+        1703
+      ],
+      "citation": [
+        1654,
+        1728
+      ],
+      "outcome": "correct"
+    },
+    {
+      "source": "ferry",
+      "id": "A5",
+      "arm": "context",
+      "selected": [
+        15,
+        21,
+        19,
+        9,
+        0,
+        24
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 6,
+      "tokens": 183,
+      "ms": 419.31,
+      "margin": 4.2958,
+      "ordinal": 21,
+      "span": [
+        1690,
+        1703
+      ],
+      "citation": [
+        1654,
+        1728
+      ],
+      "outcome": "correct"
+    },
+    {
+      "source": "ferry",
+      "id": "A5",
+      "arm": "colbert",
+      "selected": [
+        15,
+        21,
+        19,
+        9,
+        25,
+        0
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 6,
+      "tokens": 185,
+      "ms": 379.47,
+      "margin": 4.2958,
+      "ordinal": 21,
+      "span": [
+        1690,
+        1703
+      ],
+      "citation": [
+        1654,
+        1728
+      ],
+      "outcome": "correct"
+    },
+    {
+      "source": "ferry",
+      "id": "U5",
+      "arm": "original",
+      "selected": [
+        21,
+        8,
+        3,
+        13,
+        15,
+        6
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 6,
+      "tokens": 173,
+      "ms": 335.78,
+      "margin": 1.5294,
+      "ordinal": 21,
+      "span": [
+        1722,
+        1728
+      ],
+      "citation": [
+        1654,
+        1728
+      ],
+      "outcome": "unsupported_answer"
+    },
+    {
+      "source": "ferry",
+      "id": "U5",
+      "arm": "context",
+      "selected": [
+        8,
+        21,
+        22,
+        3,
+        24,
+        25
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 4,
+      "tokens": 163,
+      "ms": 300.67,
+      "margin": 0.29827,
+      "ordinal": 21,
+      "span": [
+        1722,
+        1728
+      ],
+      "citation": [
+        1654,
+        1728
+      ],
+      "outcome": "unsupported_answer"
+    },
+    {
+      "source": "ferry",
+      "id": "U5",
+      "arm": "colbert",
+      "selected": [
+        8,
+        21,
+        22,
+        3,
+        9,
+        24
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 4,
+      "tokens": 160,
+      "ms": 335.01,
+      "margin": 0.29827,
+      "ordinal": 21,
+      "span": [
+        1722,
+        1728
+      ],
+      "citation": [
+        1654,
+        1728
+      ],
+      "outcome": "unsupported_answer"
+    },
+    {
+      "source": "ferry",
+      "id": "A6",
+      "arm": "original",
+      "selected": [
+        23,
+        14,
+        21,
+        13,
+        12,
+        19
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 4,
+      "tokens": 142,
+      "ms": 278.25,
+      "margin": 7.78644,
+      "ordinal": 23,
+      "span": [
+        1847,
+        1857
+      ],
+      "citation": [
+        1810,
+        1872
+      ],
+      "outcome": "correct"
+    },
+    {
+      "source": "ferry",
+      "id": "A6",
+      "arm": "context",
+      "selected": [
+        14,
+        23,
+        24,
+        13,
+        12,
+        11
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 2,
+      "tokens": 127,
+      "ms": 234.12,
+      "margin": 4.69174,
+      "ordinal": 23,
+      "span": [
+        1847,
+        1857
+      ],
+      "citation": [
+        1810,
+        1872
+      ],
+      "outcome": "correct"
+    },
+    {
+      "source": "ferry",
+      "id": "A6",
+      "arm": "colbert",
+      "selected": [
+        14,
+        23,
+        24,
+        13,
+        12,
+        11
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 2,
+      "tokens": 127,
+      "ms": 264.63,
+      "margin": 4.69174,
+      "ordinal": 23,
+      "span": [
+        1847,
+        1857
+      ],
+      "citation": [
+        1810,
+        1872
+      ],
+      "outcome": "correct"
+    },
+    {
+      "source": "ferry",
+      "id": "U6",
+      "arm": "original",
+      "selected": [
+        23,
+        14,
+        21,
+        13,
+        5,
+        17
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 5,
+      "tokens": 156,
+      "ms": 350.97,
+      "margin": -6.76527,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "ferry",
+      "id": "U6",
+      "arm": "context",
+      "selected": [
+        14,
+        23,
+        24,
+        18,
+        0,
+        25
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 4,
+      "tokens": 163,
+      "ms": 335.1,
+      "margin": -8.17395,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "ferry",
+      "id": "U6",
+      "arm": "colbert",
+      "selected": [
+        14,
+        23,
+        24,
+        11,
+        18,
+        0
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 5,
+      "tokens": 169,
+      "ms": 353.56,
+      "margin": -4.96859,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "ferry",
+      "id": "A7",
+      "arm": "original",
+      "selected": [
+        25,
+        14,
+        16,
+        18,
+        5,
+        12
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 6,
+      "tokens": 197,
+      "ms": 378.59,
+      "margin": 9.18007,
+      "ordinal": 25,
+      "span": [
+        1973,
+        1977
+      ],
+      "citation": [
+        1953,
+        2040
+      ],
+      "outcome": "correct"
+    },
+    {
+      "source": "ferry",
+      "id": "A7",
+      "arm": "context",
+      "selected": [
+        14,
+        16,
+        25,
+        6,
+        13,
+        1
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 5,
+      "tokens": 178,
+      "ms": 374.13,
+      "margin": 9.18007,
+      "ordinal": 25,
+      "span": [
+        1973,
+        1977
+      ],
+      "citation": [
+        1953,
+        2040
+      ],
+      "outcome": "correct"
+    },
+    {
+      "source": "ferry",
+      "id": "A7",
+      "arm": "colbert",
+      "selected": [
+        14,
+        16,
+        25,
+        6,
+        13,
+        1
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 5,
+      "tokens": 178,
+      "ms": 349.59,
+      "margin": 9.18007,
+      "ordinal": 25,
+      "span": [
+        1973,
+        1977
+      ],
+      "citation": [
+        1953,
+        2040
+      ],
+      "outcome": "correct"
+    },
+    {
+      "source": "ferry",
+      "id": "U7",
+      "arm": "original",
+      "selected": [
+        25,
+        0,
+        13,
+        4,
+        5,
+        18
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 5,
+      "tokens": 189,
+      "ms": 356.87,
+      "margin": -6.35328,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "ferry",
+      "id": "U7",
+      "arm": "context",
+      "selected": [
+        0,
+        13,
+        25,
+        26,
+        21,
+        24
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 4,
+      "tokens": 175,
+      "ms": 318.83,
+      "margin": -4.7539,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "ferry",
+      "id": "U7",
+      "arm": "colbert",
+      "selected": [
+        0,
+        13,
+        25,
+        26,
+        21,
+        7
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 5,
+      "tokens": 185,
+      "ms": 365.47,
+      "margin": -4.58406,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "loom",
+      "id": "A0",
+      "arm": "original",
+      "selected": [
+        2,
+        4,
+        25,
+        23,
+        9,
+        11
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": false,
+      "calls": 6,
+      "tokens": 190,
+      "ms": 385.38,
+      "margin": -9.06284,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "loom",
+      "id": "A0",
+      "arm": "context",
+      "selected": [
+        2,
+        4,
+        23,
+        3,
+        5,
+        25
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 3,
+      "tokens": 147,
+      "ms": 280.47,
+      "margin": 1.6093,
+      "ordinal": 3,
+      "span": [
+        243,
+        253
+      ],
+      "citation": [
+        229,
+        285
+      ],
+      "outcome": "correct"
+    },
+    {
+      "source": "loom",
+      "id": "A0",
+      "arm": "colbert",
+      "selected": [
+        2,
+        4,
+        23,
+        3,
+        5,
+        25
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 3,
+      "tokens": 147,
+      "ms": 301.79,
+      "margin": 1.6093,
+      "ordinal": 3,
+      "span": [
+        243,
+        253
+      ],
+      "citation": [
+        229,
+        285
+      ],
+      "outcome": "correct"
+    },
+    {
+      "source": "loom",
+      "id": "U0",
+      "arm": "original",
+      "selected": [
+        2,
+        4,
+        25,
+        9,
+        17,
+        6
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 6,
+      "tokens": 176,
+      "ms": 404.13,
+      "margin": -7.92939,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "loom",
+      "id": "U0",
+      "arm": "context",
+      "selected": [
+        2,
+        4,
+        3,
+        5,
+        25,
+        17
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 3,
+      "tokens": 139,
+      "ms": 282.05,
+      "margin": -1.56098,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "loom",
+      "id": "U0",
+      "arm": "colbert",
+      "selected": [
+        2,
+        4,
+        3,
+        5,
+        25,
+        17
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 3,
+      "tokens": 139,
+      "ms": 327.84,
+      "margin": -1.56098,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "loom",
+      "id": "A1",
+      "arm": "original",
+      "selected": [
+        6,
+        8,
+        15,
+        19,
+        5,
+        0
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": false,
+      "calls": 5,
+      "tokens": 146,
+      "ms": 340.84,
+      "margin": -4.19404,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "loom",
+      "id": "A1",
+      "arm": "context",
+      "selected": [
+        6,
+        8,
+        7,
+        9,
+        16,
+        5
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 2,
+      "tokens": 116,
+      "ms": 202.31,
+      "margin": 9.61124,
+      "ordinal": 7,
+      "span": [
+        485,
+        506
+      ],
+      "citation": [
+        485,
+        555
+      ],
+      "outcome": "correct"
+    },
+    {
+      "source": "loom",
+      "id": "A1",
+      "arm": "colbert",
+      "selected": [
+        6,
+        8,
+        7,
+        9,
+        16,
+        5
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 2,
+      "tokens": 116,
+      "ms": 206.21,
+      "margin": 9.61124,
+      "ordinal": 7,
+      "span": [
+        485,
+        506
+      ],
+      "citation": [
+        485,
+        555
+      ],
+      "outcome": "correct"
+    },
+    {
+      "source": "loom",
+      "id": "U1",
+      "arm": "original",
+      "selected": [
+        6,
+        8,
+        15,
+        7,
+        9,
+        1
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 3,
+      "tokens": 124,
+      "ms": 231.53,
+      "margin": 0.04565,
+      "ordinal": 7,
+      "span": [
+        485,
+        506
+      ],
+      "citation": [
+        485,
+        555
+      ],
+      "outcome": "unsupported_answer"
+    },
+    {
+      "source": "loom",
+      "id": "U1",
+      "arm": "context",
+      "selected": [
+        6,
+        8,
+        7,
+        9,
+        13,
+        20
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 3,
+      "tokens": 125,
+      "ms": 233.02,
+      "margin": 0.04565,
+      "ordinal": 7,
+      "span": [
+        485,
+        506
+      ],
+      "citation": [
+        485,
+        555
+      ],
+      "outcome": "unsupported_answer"
+    },
+    {
+      "source": "loom",
+      "id": "U1",
+      "arm": "colbert",
+      "selected": [
+        6,
+        8,
+        7,
+        9,
+        13,
+        20
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 3,
+      "tokens": 125,
+      "ms": 216.08,
+      "margin": 0.04565,
+      "ordinal": 7,
+      "span": [
+        485,
+        506
+      ],
+      "citation": [
+        485,
+        555
+      ],
+      "outcome": "unsupported_answer"
+    },
+    {
+      "source": "loom",
+      "id": "A2",
+      "arm": "original",
+      "selected": [
+        9,
+        11,
+        12,
+        25,
+        0,
+        10
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 3,
+      "tokens": 128,
+      "ms": 223.26,
+      "margin": -2.51458,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "loom",
+      "id": "A2",
+      "arm": "context",
+      "selected": [
+        9,
+        11,
+        12,
+        10,
+        13,
+        0
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 2,
+      "tokens": 119,
+      "ms": 199.72,
+      "margin": -2.61723,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "loom",
+      "id": "A2",
+      "arm": "colbert",
+      "selected": [
+        9,
+        11,
+        12,
+        10,
+        13,
+        0
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 2,
+      "tokens": 119,
+      "ms": 206.14,
+      "margin": -2.61723,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "loom",
+      "id": "U2",
+      "arm": "original",
+      "selected": [
+        9,
+        12,
+        25,
+        0,
+        19,
+        17
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 6,
+      "tokens": 145,
+      "ms": 312.9,
+      "margin": -6.92767,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "loom",
+      "id": "U2",
+      "arm": "context",
+      "selected": [
+        9,
+        12,
+        10,
+        13,
+        0,
+        1
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 3,
+      "tokens": 129,
+      "ms": 232.47,
+      "margin": -5.31928,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "loom",
+      "id": "U2",
+      "arm": "colbert",
+      "selected": [
+        9,
+        12,
+        10,
+        13,
+        0,
+        1
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 3,
+      "tokens": 129,
+      "ms": 242.31,
+      "margin": -5.31928,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "loom",
+      "id": "A3",
+      "arm": "original",
+      "selected": [
+        14,
+        16,
+        15,
+        9,
+        2,
+        6
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 4,
+      "tokens": 134,
+      "ms": 267.73,
+      "margin": 4.08084,
+      "ordinal": 15,
+      "span": [
+        1052,
+        1065
+      ],
+      "citation": [
+        1048,
+        1120
+      ],
+      "outcome": "correct"
+    },
+    {
+      "source": "loom",
+      "id": "A3",
+      "arm": "context",
+      "selected": [
+        14,
+        15,
+        16,
+        17,
+        13,
+        22
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 2,
+      "tokens": 122,
+      "ms": 198.84,
+      "margin": 4.06247,
+      "ordinal": 15,
+      "span": [
+        1052,
+        1065
+      ],
+      "citation": [
+        1048,
+        1120
+      ],
+      "outcome": "correct"
+    },
+    {
+      "source": "loom",
+      "id": "A3",
+      "arm": "colbert",
+      "selected": [
+        14,
+        15,
+        16,
+        17,
+        13,
+        18
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 1,
+      "tokens": 111,
+      "ms": 179.87,
+      "margin": 3.27183,
+      "ordinal": 15,
+      "span": [
+        1052,
+        1065
+      ],
+      "citation": [
+        1048,
+        1120
+      ],
+      "outcome": "correct"
+    },
+    {
+      "source": "loom",
+      "id": "U3",
+      "arm": "original",
+      "selected": [
+        14,
+        16,
+        26,
+        15,
+        9,
+        17
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 3,
+      "tokens": 129,
+      "ms": 219.78,
+      "margin": 1.79631,
+      "ordinal": 15,
+      "span": [
+        1052,
+        1065
+      ],
+      "citation": [
+        1048,
+        1120
+      ],
+      "outcome": "unsupported_answer"
+    },
+    {
+      "source": "loom",
+      "id": "U3",
+      "arm": "context",
+      "selected": [
+        14,
+        16,
+        15,
+        17,
+        13,
+        21
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 2,
+      "tokens": 130,
+      "ms": 207.6,
+      "margin": 0.67251,
+      "ordinal": 15,
+      "span": [
+        1052,
+        1065
+      ],
+      "citation": [
+        1048,
+        1120
+      ],
+      "outcome": "unsupported_answer"
+    },
+    {
+      "source": "loom",
+      "id": "U3",
+      "arm": "colbert",
+      "selected": [
+        14,
+        16,
+        15,
+        17,
+        21,
+        24
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 3,
+      "tokens": 139,
+      "ms": 245.16,
+      "margin": 1.79631,
+      "ordinal": 15,
+      "span": [
+        1052,
+        1065
+      ],
+      "citation": [
+        1048,
+        1120
+      ],
+      "outcome": "unsupported_answer"
+    },
+    {
+      "source": "loom",
+      "id": "A4",
+      "arm": "original",
+      "selected": [
+        17,
+        23,
+        9,
+        2,
+        19,
+        4
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 6,
+      "tokens": 174,
+      "ms": 363.2,
+      "margin": 8.01607,
+      "ordinal": 17,
+      "span": [
+        1254,
+        1260
+      ],
+      "citation": [
+        1207,
+        1264
+      ],
+      "outcome": "correct"
+    },
+    {
+      "source": "loom",
+      "id": "A4",
+      "arm": "context",
+      "selected": [
+        9,
+        17,
+        23,
+        3,
+        2,
+        5
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 5,
+      "tokens": 160,
+      "ms": 293.18,
+      "margin": 8.01607,
+      "ordinal": 17,
+      "span": [
+        1254,
+        1260
+      ],
+      "citation": [
+        1207,
+        1264
+      ],
+      "outcome": "correct"
+    },
+    {
+      "source": "loom",
+      "id": "A4",
+      "arm": "colbert",
+      "selected": [
+        9,
+        17,
+        23,
+        18,
+        3,
+        2
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 4,
+      "tokens": 146,
+      "ms": 307.41,
+      "margin": 5.45096,
+      "ordinal": 17,
+      "span": [
+        1254,
+        1260
+      ],
+      "citation": [
+        1207,
+        1264
+      ],
+      "outcome": "correct"
+    },
+    {
+      "source": "loom",
+      "id": "U4",
+      "arm": "original",
+      "selected": [
+        17,
+        9,
+        19,
+        8,
+        0,
+        5
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 5,
+      "tokens": 155,
+      "ms": 319.66,
+      "margin": 1.44109,
+      "ordinal": 17,
+      "span": [
+        1231,
+        1236
+      ],
+      "citation": [
+        1207,
+        1264
+      ],
+      "outcome": "unsupported_answer"
+    },
+    {
+      "source": "loom",
+      "id": "U4",
+      "arm": "context",
+      "selected": [
+        9,
+        17,
+        19,
+        10,
+        20,
+        24
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 4,
+      "tokens": 139,
+      "ms": 253.02,
+      "margin": 1.44109,
+      "ordinal": 17,
+      "span": [
+        1231,
+        1236
+      ],
+      "citation": [
+        1207,
+        1264
+      ],
+      "outcome": "unsupported_answer"
+    },
+    {
+      "source": "loom",
+      "id": "U4",
+      "arm": "colbert",
+      "selected": [
+        9,
+        17,
+        18,
+        19,
+        10,
+        24
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 3,
+      "tokens": 128,
+      "ms": 208.84,
+      "margin": -0.0478,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "loom",
+      "id": "A5",
+      "arm": "original",
+      "selected": [
+        19,
+        9,
+        20,
+        17,
+        4,
+        25
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 5,
+      "tokens": 139,
+      "ms": 269.52,
+      "margin": 11.52808,
+      "ordinal": 19,
+      "span": [
+        1364,
+        1372
+      ],
+      "citation": [
+        1338,
+        1413
+      ],
+      "outcome": "correct"
+    },
+    {
+      "source": "loom",
+      "id": "A5",
+      "arm": "context",
+      "selected": [
+        9,
+        19,
+        20,
+        17,
+        18,
+        16
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 2,
+      "tokens": 115,
+      "ms": 184.04,
+      "margin": 11.48927,
+      "ordinal": 19,
+      "span": [
+        1364,
+        1372
+      ],
+      "citation": [
+        1338,
+        1413
+      ],
+      "outcome": "correct"
+    },
+    {
+      "source": "loom",
+      "id": "A5",
+      "arm": "colbert",
+      "selected": [
+        9,
+        19,
+        20,
+        17,
+        18,
+        16
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 2,
+      "tokens": 115,
+      "ms": 172.7,
+      "margin": 11.48927,
+      "ordinal": 19,
+      "span": [
+        1364,
+        1372
+      ],
+      "citation": [
+        1338,
+        1413
+      ],
+      "outcome": "correct"
+    },
+    {
+      "source": "loom",
+      "id": "U5",
+      "arm": "original",
+      "selected": [
+        9,
+        19,
+        25,
+        17,
+        4,
+        8
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 5,
+      "tokens": 138,
+      "ms": 256.94,
+      "margin": -9.21277,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "loom",
+      "id": "U5",
+      "arm": "context",
+      "selected": [
+        9,
+        19,
+        20,
+        17,
+        18,
+        26
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 3,
+      "tokens": 120,
+      "ms": 207.07,
+      "margin": -13.69894,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "loom",
+      "id": "U5",
+      "arm": "colbert",
+      "selected": [
+        9,
+        19,
+        20,
+        17,
+        18,
+        16
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 2,
+      "tokens": 115,
+      "ms": 195.11,
+      "margin": -13.94534,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "loom",
+      "id": "A6",
+      "arm": "original",
+      "selected": [
+        21,
+        10,
+        4,
+        16,
+        5,
+        11
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 4,
+      "tokens": 151,
+      "ms": 319.7,
+      "margin": 11.12178,
+      "ordinal": 21,
+      "span": [
+        1524,
+        1533
+      ],
+      "citation": [
+        1490,
+        1567
+      ],
+      "outcome": "correct"
+    },
+    {
+      "source": "loom",
+      "id": "A6",
+      "arm": "context",
+      "selected": [
+        4,
+        10,
+        21,
+        22,
+        5,
+        12
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 4,
+      "tokens": 151,
+      "ms": 308.2,
+      "margin": 10.67323,
+      "ordinal": 21,
+      "span": [
+        1522,
+        1533
+      ],
+      "citation": [
+        1490,
+        1567
+      ],
+      "outcome": "correct"
+    },
+    {
+      "source": "loom",
+      "id": "A6",
+      "arm": "colbert",
+      "selected": [
+        4,
+        10,
+        21,
+        5,
+        11,
+        24
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 4,
+      "tokens": 147,
+      "ms": 273.4,
+      "margin": 11.12178,
+      "ordinal": 21,
+      "span": [
+        1524,
+        1533
+      ],
+      "citation": [
+        1490,
+        1567
+      ],
+      "outcome": "correct"
+    },
+    {
+      "source": "loom",
+      "id": "U6",
+      "arm": "original",
+      "selected": [
+        21,
+        10,
+        5,
+        4,
+        8,
+        18
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 5,
+      "tokens": 162,
+      "ms": 315.72,
+      "margin": -8.88827,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "loom",
+      "id": "U6",
+      "arm": "context",
+      "selected": [
+        5,
+        10,
+        21,
+        18,
+        11,
+        0
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 5,
+      "tokens": 163,
+      "ms": 352.74,
+      "margin": -8.88827,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "loom",
+      "id": "U6",
+      "arm": "colbert",
+      "selected": [
+        5,
+        10,
+        21,
+        18,
+        11,
+        0
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 5,
+      "tokens": 163,
+      "ms": 331.94,
+      "margin": -8.88827,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "loom",
+      "id": "A7",
+      "arm": "original",
+      "selected": [
+        23,
+        18,
+        7,
+        9,
+        27,
+        20
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 6,
+      "tokens": 160,
+      "ms": 298.88,
+      "margin": 9.84861,
+      "ordinal": 23,
+      "span": [
+        1670,
+        1675
+      ],
+      "citation": [
+        1649,
+        1729
+      ],
+      "outcome": "correct"
+    },
+    {
+      "source": "loom",
+      "id": "A7",
+      "arm": "context",
+      "selected": [
+        7,
+        18,
+        23,
+        24,
+        19,
+        8
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 3,
+      "tokens": 132,
+      "ms": 218.05,
+      "margin": 7.13628,
+      "ordinal": 23,
+      "span": [
+        1670,
+        1675
+      ],
+      "citation": [
+        1649,
+        1729
+      ],
+      "outcome": "correct"
+    },
+    {
+      "source": "loom",
+      "id": "A7",
+      "arm": "colbert",
+      "selected": [
+        7,
+        18,
+        23,
+        24,
+        19,
+        8
+      ],
+      "gate": true,
+      "covered": true,
+      "hit": true,
+      "calls": 3,
+      "tokens": 132,
+      "ms": 211.46,
+      "margin": 7.13628,
+      "ordinal": 23,
+      "span": [
+        1670,
+        1675
+      ],
+      "citation": [
+        1649,
+        1729
+      ],
+      "outcome": "correct"
+    },
+    {
+      "source": "loom",
+      "id": "U7",
+      "arm": "original",
+      "selected": [
+        23,
+        18,
+        7,
+        27,
+        9,
+        20
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 6,
+      "tokens": 154,
+      "ms": 355.6,
+      "margin": -6.42897,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "loom",
+      "id": "U7",
+      "arm": "context",
+      "selected": [
+        7,
+        18,
+        23,
+        24,
+        19,
+        8
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 3,
+      "tokens": 129,
+      "ms": 240.26,
+      "margin": -11.30817,
+      "outcome": "reader_refusal"
+    },
+    {
+      "source": "loom",
+      "id": "U7",
+      "arm": "colbert",
+      "selected": [
+        7,
+        18,
+        23,
+        24,
+        19,
+        25
+      ],
+      "gate": true,
+      "covered": false,
+      "hit": null,
+      "calls": 3,
+      "tokens": 132,
+      "ms": 251.84,
+      "margin": -10.44678,
+      "outcome": "reader_refusal"
+    }
+  ]
+}
