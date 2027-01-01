@@ -10,6 +10,8 @@ Real-model checks, run by hand (never in CI; a few cents per run). The runner dr
 
 Every check is mechanical, no model judging a model: answer or refusal as expected, every quote found word for word in its source, the expected pages and terms, and for cards the status, the documents used and excluded, and the actions a correct card must give and must not give.
 
+The [transcript fixtures](transcripts/README.md) for #93 are separate from these runs.
+
 ## Newest results
 
 2026-12-23, GPT-6 Luna with the default settings:

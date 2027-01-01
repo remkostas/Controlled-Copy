@@ -1,0 +1,79 @@
+{
+  "document": "transcripts/rehearsal.md",
+  "split": "development",
+  "cases": [
+    {
+      "case_id": "T2-01A",
+      "title": "Context across sections",
+      "kind": "answer",
+      "question": "What was the director’s blackout cue for the shipwreck?",
+      "expected_pages": [],
+      "keywords": [
+        "red scarf"
+      ],
+      "min_keywords": 1,
+      "quote_must_contain": "When I drop the red scarf, kill everything."
+    },
+    {
+      "case_id": "T2-01R",
+      "title": "Unsupported contrast",
+      "kind": "refusal",
+      "question": "What was the director’s blackout cue for the dining room?"
+    },
+    {
+      "case_id": "T2-02A",
+      "title": "Context across sections",
+      "kind": "answer",
+      "question": "Which entrance was chosen for the children during the curtain call?",
+      "expected_pages": [],
+      "keywords": [
+        "trapdoor",
+        "piano"
+      ],
+      "min_keywords": 2,
+      "quote_must_contain": "Through the trapdoor beside the piano."
+    },
+    {
+      "case_id": "T2-02R",
+      "title": "Unsupported contrast",
+      "kind": "refusal",
+      "question": "Which entrance was chosen for the adults during the curtain call?"
+    },
+    {
+      "case_id": "T2-03A",
+      "title": "Within-section control",
+      "kind": "answer",
+      "question": "What did the director want for the flash of lightning?",
+      "expected_pages": [],
+      "keywords": [
+        "white"
+      ],
+      "min_keywords": 1,
+      "quote_must_contain": "Two short bursts of white."
+    },
+    {
+      "case_id": "T2-03R",
+      "title": "Unsupported contrast",
+      "kind": "refusal",
+      "question": "What did the director want for the flash of a camera?"
+    },
+    {
+      "case_id": "T2-04A",
+      "title": "Within-section control",
+      "kind": "answer",
+      "question": "Where should the missing dining room chair be borrowed from?",
+      "expected_pages": [],
+      "keywords": [
+        "foyer"
+      ],
+      "min_keywords": 1,
+      "quote_must_contain": "Borrow one from the foyer"
+    },
+    {
+      "case_id": "T2-04R",
+      "title": "Unsupported contrast",
+      "kind": "refusal",
+      "question": "Where should the missing dining room table be borrowed from?"
+    }
+  ]
+}

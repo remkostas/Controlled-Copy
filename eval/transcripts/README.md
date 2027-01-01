@@ -1,0 +1,15 @@
+# Transcript retrieval (#93)
+
+These are original fictional radio and rehearsal logs. Each JSON file follows the generic answer checks in run_eval.py. Its document path is relative to eval/. Use one Markdown file per fresh notebook. Keep the time headings: each marks a passage under D-009. The twelve passages exceed the usual six fused hits, but not the twenty candidates per search. This small set tests selection, not long-document candidate exhaustion.
+
+Use harbour and rehearsal for development. Reserve survey, including its whole source, until the approach and settings are fixed. Do not send case metadata to retrieval or generation. Only the question goes to the app. These files are not part of the current run_eval.py CLI.
+
+Each A case has an R contrast asking for an unstated fact. In pairs 01 and 02 the preceding section supplies context. The target section shares no significant search terms with the question. Pairs 03 and 04 are literal controls. The exact quote_must_contain string occurs once in the source. It anchors the expected span, not a required wording for the answer itself.
+
+## Comparison plan
+
+- Pin the commit, model, retrieval settings and source hashes. Start with D-009 and D-034 (floor 0.52). Change one factor at a time.
+- Before the floor, record whether a selected passage covers the full target span in the original text. Count protected hits too. Record best cosine and floor outcome separately, including for R cases. A refusal is not a retrieval miss by definition.
+- After generation, use the generic statement keywords and verified citation checks. Check the original source slice at each citation offset and confirm the viewer highlights it. Report correct answers, refusals by kind, answers on unsupported questions and errors separately.
+- Record provider calls by operation, token usage and elapsed time per case. Report unavailable values as unknown. Keep misses in the result file. Break out cross-section and control results by source and split.
+- Compare generic and governed evaluations before proposing a default change. Get cost approval before any paid runs.

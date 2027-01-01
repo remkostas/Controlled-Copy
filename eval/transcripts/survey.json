@@ -1,0 +1,80 @@
+{
+  "document": "transcripts/survey.md",
+  "split": "holdout",
+  "cases": [
+    {
+      "case_id": "T3-01A",
+      "title": "Context across sections",
+      "kind": "answer",
+      "question": "What did the botanist report as the earliest sign of new growth after the fire?",
+      "expected_pages": [],
+      "keywords": [
+        "green shoots",
+        "ash"
+      ],
+      "min_keywords": 2,
+      "quote_must_contain": "Three green shoots poking through the ash."
+    },
+    {
+      "case_id": "T3-01R",
+      "title": "Unsupported contrast",
+      "kind": "refusal",
+      "question": "What did the botanist report as the earliest sign of new growth after the flood?"
+    },
+    {
+      "case_id": "T3-02A",
+      "title": "Context across sections",
+      "kind": "answer",
+      "question": "Why did the photographer abandon the panorama?",
+      "expected_pages": [],
+      "keywords": [
+        "salt spray",
+        "focus ring"
+      ],
+      "min_keywords": 2,
+      "quote_must_contain": "Salt spray has jammed the focus ring."
+    },
+    {
+      "case_id": "T3-02R",
+      "title": "Unsupported contrast",
+      "kind": "refusal",
+      "question": "Why did the photographer abandon the portrait session?"
+    },
+    {
+      "case_id": "T3-03A",
+      "title": "Within-section control",
+      "kind": "answer",
+      "question": "Which route did the team plan to take back as the tide turned?",
+      "expected_pages": [],
+      "keywords": [
+        "inland trail"
+      ],
+      "min_keywords": 1,
+      "quote_must_contain": "The inland trail past the mill."
+    },
+    {
+      "case_id": "T3-03R",
+      "title": "Unsupported contrast",
+      "kind": "refusal",
+      "question": "Which route did the team take to reach the dunes that morning?"
+    },
+    {
+      "case_id": "T3-04A",
+      "title": "Within-section control",
+      "kind": "answer",
+      "question": "Where will the photographer upload the earlier frames?",
+      "expected_pages": [],
+      "keywords": [
+        "mill"
+      ],
+      "min_keywords": 1,
+      "quote_must_contain": "I'll upload them at the mill."
+    },
+    {
+      "case_id": "T3-04R",
+      "title": "Unsupported contrast",
+      "kind": "refusal",
+      "question": "Where will the photographer print the earlier frames?"
+    }
+  ]
+}

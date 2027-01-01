@@ -1,0 +1,79 @@
+{
+  "document": "transcripts/harbour.md",
+  "split": "development",
+  "cases": [
+    {
+      "case_id": "T1-01A",
+      "title": "Context across sections",
+      "kind": "answer",
+      "question": "How did the tug skipper describe visibility after the mist lifted?",
+      "expected_pages": [],
+      "keywords": [
+        "six windows",
+        "lighthouse"
+      ],
+      "min_keywords": 2,
+      "quote_must_contain": "I can count all six windows on the lighthouse now."
+    },
+    {
+      "case_id": "T1-01R",
+      "title": "Unsupported contrast",
+      "kind": "refusal",
+      "question": "How did the tug skipper describe visibility before sunrise?"
+    },
+    {
+      "case_id": "T1-02A",
+      "title": "Context across sections",
+      "kind": "answer",
+      "question": "What fouled the tug propeller?",
+      "expected_pages": [],
+      "keywords": [
+        "blue nylon"
+      ],
+      "min_keywords": 1,
+      "quote_must_contain": "A coil of blue nylon"
+    },
+    {
+      "case_id": "T1-02R",
+      "title": "Unsupported contrast",
+      "kind": "refusal",
+      "question": "What tool freed the tug propeller?"
+    },
+    {
+      "case_id": "T1-03A",
+      "title": "Within-section control",
+      "kind": "answer",
+      "question": "Which berth did the ferry request?",
+      "expected_pages": [],
+      "keywords": [
+        "south wall"
+      ],
+      "min_keywords": 1,
+      "quote_must_contain": "They asked for the south wall."
+    },
+    {
+      "case_id": "T1-03R",
+      "title": "Unsupported contrast",
+      "kind": "refusal",
+      "question": "Which berth did the ferry receive approval for?"
+    },
+    {
+      "case_id": "T1-04A",
+      "title": "Within-section control",
+      "kind": "answer",
+      "question": "Where were passengers directed to wait?",
+      "expected_pages": [],
+      "keywords": [
+        "customs shed"
+      ],
+      "min_keywords": 1,
+      "quote_must_contain": "Send them to the old customs shed."
+    },
+    {
+      "case_id": "T1-04R",
+      "title": "Unsupported contrast",
+      "kind": "refusal",
+      "question": "Where were passengers directed to collect refunds?"
+    }
+  ]
+}
