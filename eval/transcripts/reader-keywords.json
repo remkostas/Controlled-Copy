@@ -1,0 +1,104 @@
+{
+  "observatory": {
+    "observatory0A": [
+      "satellite"
+    ],
+    "observatory1A": [
+      "half speed"
+    ],
+    "observatory2A": [
+      "narrow green"
+    ],
+    "observatory3A": [
+      "courier"
+    ],
+    "observatory4A": [
+      "twelve degrees"
+    ],
+    "observatory5A": [
+      "red locker"
+    ]
+  },
+  "orchard": {
+    "orchard0A": [
+      "three"
+    ],
+    "orchard1A": [
+      "copper wire"
+    ],
+    "orchard2A": [
+      "cider barrels"
+    ],
+    "orchard3A": [
+      "Friday"
+    ],
+    "orchard4A": [
+      "Tuesday"
+    ],
+    "orchard5A": [
+      "pond"
+    ]
+  },
+  "bakery": {
+    "A0": [
+      "twice before noon"
+    ],
+    "A1": [
+      "short belt"
+    ],
+    "A2": [
+      "display"
+    ],
+    "A3": [
+      "bottom rack"
+    ],
+    "A4": [
+      "blue"
+    ],
+    "A5": [
+      "propane"
+    ]
+  },
+  "printing": {
+    "A0": [
+      "flip the negatives",
+      "expose again"
+    ],
+    "A1": [
+      "stairwell"
+    ],
+    "A2": [
+      "froze"
+    ],
+    "A3": [
+      "bookmarks"
+    ],
+    "A4": [
+      "brass"
+    ],
+    "A5": [
+      "Thursdays"
+    ]
+  },
+  "rescue": {
+    "A0": [
+      "toll house"
+    ],
+    "A1": [
+      "contacts",
+      "alcohol"
+    ],
+    "A2": [
+      "sunrise"
+    ],
+    "A3": [
+      "red tarp"
+    ],
+    "A4": [
+      "two"
+    ],
+    "A5": [
+      "amber"
+    ]
+  }
+}

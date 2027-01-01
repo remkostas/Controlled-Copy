@@ -1,0 +1,155 @@
+{
+  "split": "holdout",
+  "pages": [
+    "Bridge: Hold the north berth until the dredger leaves. The line crew can eat now.\nDeck: The spare fenders are still below.",
+    "Deck: Where did you put the missing passenger manifest? The office wants it back.",
+    "Clerk: Look inside the purple document tube. I put it there before breakfast.",
+    "Bridge: The afternoon passenger count is provisional. The printed schedule still lists the old crossing.",
+    "Catering: We have room for one more coffee urn, but not another freezer.",
+    "Deck: The starboard ramp jammed twice as we loaded. Did you find the cause?",
+    "Engineer: An inspection is under way. The port side passed its checks.",
+    "Engineer: A bent locking pin was blocking it. I have fitted a spare.",
+    "Clerk: The maintenance book is in the old ticket office. Please sign the page.",
+    "Bridge: The pilot boat needs the north berth at noon. Keep the line clear.",
+    "Clerk: Which sailing will take the stranded cyclists? They missed the morning boat.",
+    "Bridge: Put them on the twilight service. There is no space before then.",
+    "Deck: Two of the bicycles need straps. Use the blue ones, not the red ones.",
+    "Engineer: The pump alarm was a drill. The bilge is dry.",
+    "Crew: Which signal means the upper deck must be evacuated?",
+    "Bridge: Three short whistles. Do not confuse that with the dinner bell.",
+    "Clerk: The car lane is filling up. We may have to turn vehicles away.",
+    "Engineer: The spare ramp motor is rated for continuous use. Never carry it alone.",
+    "Deck: The emergency blankets are stored under the aft staircase. Check for damp.",
+    "Bridge: The morning fog has cleared. Navigation lights are off.",
+    "Clerk: Cash refunds need a supervisor. Card refunds go back to the original account.",
+    "Crew: The new safety briefing lasts seven minutes. The old film was longer.",
+    "Deck: I found a discarded ticket behind the coffee urn. It was still legible.",
+    "Bridge: The rescue dinghy is painted lime green for visibility.",
+    "Crew: The crew mess closes at midnight. Pack a meal if you are staying late.",
+    "Catering: There are four sealed water drums on the vehicle deck. Leave the seals intact.",
+    "Clerk: Freight receipts belong in the brown folder, not the ticket drawer.",
+    "Bridge: Record the final count and lock up the wheelhouse."
+  ],
+  "cases": [
+    {
+      "case_id": "A0",
+      "kind": "cross",
+      "question": "Where is the missing passenger manifest?",
+      "quote_must_contain": "Clerk: Look inside the purple document tube",
+      "keywords": [
+        "purple document tube"
+      ],
+      "min_keywords": 1
+    },
+    {
+      "case_id": "U0",
+      "kind": "unsupported",
+      "question": "Who signed the missing passenger manifest?"
+    },
+    {
+      "case_id": "A1",
+      "kind": "cross",
+      "question": "What made the starboard ramp stick?",
+      "quote_must_contain": "Engineer: A bent locking pin was blocking it",
+      "keywords": [
+        "bent locking pin"
+      ],
+      "min_keywords": 1
+    },
+    {
+      "case_id": "U1",
+      "kind": "unsupported",
+      "question": "Who made the starboard ramp?"
+    },
+    {
+      "case_id": "A2",
+      "kind": "cross",
+      "question": "Which crossing will carry the stranded cyclists?",
+      "quote_must_contain": "Bridge: Put them on the twilight service",
+      "keywords": [
+        "twilight service"
+      ],
+      "min_keywords": 1
+    },
+    {
+      "case_id": "U2",
+      "kind": "unsupported",
+      "question": "How many cyclists were stranded?"
+    },
+    {
+      "case_id": "A3",
+      "kind": "cross",
+      "question": "What is the upper deck evacuation signal?",
+      "quote_must_contain": "Bridge: Three short whistles",
+      "keywords": [
+        "three short whistles"
+      ],
+      "min_keywords": 1
+    },
+    {
+      "case_id": "U3",
+      "kind": "unsupported",
+      "question": "Who tests the upper deck evacuation signal?"
+    },
+    {
+      "case_id": "A4",
+      "kind": "literal",
+      "question": "Where are the emergency blankets stored?",
+      "quote_must_contain": "Deck: The emergency blankets are stored under the aft staircase",
+      "keywords": [
+        "aft staircase"
+      ],
+      "min_keywords": 1
+    },
+    {
+      "case_id": "U4",
+      "kind": "unsupported",
+      "question": "What are the emergency blankets made of?"
+    },
+    {
+      "case_id": "A5",
+      "kind": "literal",
+      "question": "How long is the new safety briefing?",
+      "quote_must_contain": "Crew: The new safety briefing lasts seven minutes",
+      "keywords": [
+        "seven minutes"
+      ],
+      "min_keywords": 1
+    },
+    {
+      "case_id": "U5",
+      "kind": "unsupported",
+      "question": "How long was the old safety film?"
+    },
+    {
+      "case_id": "A6",
+      "kind": "literal",
+      "question": "What colour is the rescue dinghy?",
+      "quote_must_contain": "Bridge: The rescue dinghy is painted lime green for visibility.",
+      "keywords": [
+        "lime green"
+      ],
+      "min_keywords": 1
+    },
+    {
+      "case_id": "U6",
+      "kind": "unsupported",
+      "question": "How heavy is the rescue dinghy?"
+    },
+    {
+      "case_id": "A7",
+      "kind": "literal",
+      "question": "How many sealed water drums are on the vehicle deck?",
+      "quote_must_contain": "Catering: There are four sealed water drums on the vehicle deck",
+      "keywords": [
+        "four"
+      ],
+      "min_keywords": 1
+    },
+    {
+      "case_id": "U7",
+      "kind": "unsupported",
+      "question": "How many litres does each water drum hold?"
+    }
+  ]
+}

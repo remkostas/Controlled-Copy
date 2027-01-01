@@ -1,0 +1,155 @@
+{
+  "split": "holdout",
+  "pages": [
+    "Workshop notes. The new trainees have finished their first week on the floor.",
+    "A damaged shuttle was removed from the demonstration loom. The repair estimate is due soon.",
+    "What will replace the imported dye in the blue scarves?",
+    "We settled on local woad after comparing all the samples.",
+    "The red scarves will remain in storage while we prepare the exhibition.",
+    "The sample cards have been numbered. There is one missing from the first bundle.",
+    "Why did the first batch of linen shrink?",
+    "The rinse was too hot. We checked the thermometer against a second one.",
+    "The second batch of linen passed inspection. Several rolls still need wrapping.",
+    "Where will the visiting apprentices sleep during the weaving fair?",
+    "The hall is reserved for the judges. I also checked the inn.",
+    "They will stay in the converted granary across the canal.",
+    "The apprentices will demonstrate their work in the afternoon. No photographs are allowed.",
+    "The repair bench has moved to the west wall. It is now closer to the window.",
+    "Which pattern won the winter tapestry commission?",
+    "The broken spiral took first place. The committee liked its uneven edges.",
+    "The spring tapestry has been returned to its owner. The catalogue needs an update.",
+    "The master weaver signs every certificate with violet ink.",
+    "The narrow loom has room for only one operator. Keep the aisle clear.",
+    "The weaving fair opens on Saturday. The first demonstration is for children.",
+    "A tool cabinet is being repaired. Take care when opening the top drawer.",
+    "The reserve bobbins are kept in a cedar box. The everyday set is on the shelf.",
+    "We no longer accept orders by telephone. Customers can write to the workshop.",
+    "The drying room uses solar power. Its ventilation is separate from the main hall.",
+    "Do not place wet samples in the catalogue. The binding is fragile.",
+    "The afternoon group will visit the dye garden. The entrance by the canal is closed.",
+    "The charity auction raised enough to repair the roof. Accounts will follow.",
+    "Please sweep the floor before locking up. Leave the hallway light on."
+  ],
+  "cases": [
+    {
+      "case_id": "A0",
+      "kind": "cross",
+      "question": "What will they use instead of imported dye for the blue scarves?",
+      "quote_must_contain": "We settled on local woad after comparing all the samples.",
+      "keywords": [
+        "local woad"
+      ],
+      "min_keywords": 1
+    },
+    {
+      "case_id": "U0",
+      "kind": "unsupported",
+      "question": "Where did the imported dye for the blue scarves come from?"
+    },
+    {
+      "case_id": "A1",
+      "kind": "cross",
+      "question": "Why did the first linen batch shrink?",
+      "quote_must_contain": "The rinse was too hot",
+      "keywords": [
+        "too hot"
+      ],
+      "min_keywords": 1
+    },
+    {
+      "case_id": "U1",
+      "kind": "unsupported",
+      "question": "How many metres of linen shrank?"
+    },
+    {
+      "case_id": "A2",
+      "kind": "cross",
+      "question": "Where will the visiting apprentices stay overnight?",
+      "quote_must_contain": "They will stay in the converted granary across the canal.",
+      "keywords": [
+        "converted granary"
+      ],
+      "min_keywords": 1
+    },
+    {
+      "case_id": "U2",
+      "kind": "unsupported",
+      "question": "How many apprentices are visiting?"
+    },
+    {
+      "case_id": "A3",
+      "kind": "cross",
+      "question": "Which design won the winter tapestry commission?",
+      "quote_must_contain": "The broken spiral took first place",
+      "keywords": [
+        "broken spiral"
+      ],
+      "min_keywords": 1
+    },
+    {
+      "case_id": "U3",
+      "kind": "unsupported",
+      "question": "How much was the winter tapestry commission worth?"
+    },
+    {
+      "case_id": "A4",
+      "kind": "literal",
+      "question": "What colour ink does the master weaver use on certificates?",
+      "quote_must_contain": "The master weaver signs every certificate with violet ink.",
+      "keywords": [
+        "violet"
+      ],
+      "min_keywords": 1
+    },
+    {
+      "case_id": "U4",
+      "kind": "unsupported",
+      "question": "How many certificates did the master weaver sign?"
+    },
+    {
+      "case_id": "A5",
+      "kind": "literal",
+      "question": "When does the weaving fair open?",
+      "quote_must_contain": "The weaving fair opens on Saturday",
+      "keywords": [
+        "Saturday"
+      ],
+      "min_keywords": 1
+    },
+    {
+      "case_id": "U5",
+      "kind": "unsupported",
+      "question": "When does the weaving fair close?"
+    },
+    {
+      "case_id": "A6",
+      "kind": "literal",
+      "question": "Where are the reserve bobbins stored?",
+      "quote_must_contain": "The reserve bobbins are kept in a cedar box",
+      "keywords": [
+        "cedar box"
+      ],
+      "min_keywords": 1
+    },
+    {
+      "case_id": "U6",
+      "kind": "unsupported",
+      "question": "How many reserve bobbins are there?"
+    },
+    {
+      "case_id": "A7",
+      "kind": "literal",
+      "question": "What energy source powers the drying room?",
+      "quote_must_contain": "The drying room uses solar power",
+      "keywords": [
+        "solar"
+      ],
+      "min_keywords": 1
+    },
+    {
+      "case_id": "U7",
+      "kind": "unsupported",
+      "question": "How big is the drying room?"
+    }
+  ]
+}
