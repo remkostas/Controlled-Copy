@@ -1,0 +1,114 @@
+{
+  "document": "transcripts/cave.md",
+  "split": "holdout",
+  "cases": [
+    {
+      "case_id": "C3-01A",
+      "title": "Context across sections",
+      "kind": "answer",
+      "question": "What obscured the station mark at Lantern Bend?",
+      "expected_pages": [],
+      "keywords": [
+        "fine roots"
+      ],
+      "min_keywords": 1,
+      "quote_must_contain": "A curtain of fine roots hung over it."
+    },
+    {
+      "case_id": "C3-01R",
+      "title": "Unsupported contrast",
+      "kind": "refusal",
+      "question": "What colour was the station mark at Lantern Bend?"
+    },
+    {
+      "case_id": "C3-02A",
+      "title": "Context across sections",
+      "kind": "answer",
+      "question": "Where did the team recover the lost compass from the Silt Choir traverse?",
+      "expected_pages": [],
+      "keywords": [
+        "hollow stalagmite"
+      ],
+      "min_keywords": 1,
+      "quote_must_contain": "It was inside a hollow stalagmite."
+    },
+    {
+      "case_id": "C3-02R",
+      "title": "Unsupported contrast",
+      "kind": "refusal",
+      "question": "What brand was the lost compass from the Silt Choir traverse?"
+    },
+    {
+      "case_id": "C3-03A",
+      "title": "Context across sections",
+      "kind": "answer",
+      "question": "How many side passages were counted along Velvet Spine?",
+      "expected_pages": [],
+      "keywords": [
+        "seven"
+      ],
+      "min_keywords": 1,
+      "quote_must_contain": "Seven altogether, including that little crawl overhead."
+    },
+    {
+      "case_id": "C3-03R",
+      "title": "Unsupported contrast",
+      "kind": "refusal",
+      "question": "How many side passages along Velvet Spine were photographed?"
+    },
+    {
+      "case_id": "C3-04A",
+      "title": "Context across sections",
+      "kind": "answer",
+      "question": "Which symbol represents loose gravel within the Bell Jar inset?",
+      "expected_pages": [],
+      "keywords": [
+        "three open circles"
+      ],
+      "min_keywords": 1,
+      "quote_must_contain": "We settled on three open circles in a row."
+    },
+    {
+      "case_id": "C3-04R",
+      "title": "Unsupported contrast",
+      "kind": "refusal",
+      "question": "What symbol was chosen for solid bedrock on the Bell Jar inset?"
+    },
+    {
+      "case_id": "C3-05A",
+      "title": "Within-section control",
+      "kind": "answer",
+      "question": "What is the survey tape at Clay Fan fastened to?",
+      "expected_pages": [],
+      "keywords": [
+        "sandstone pillar"
+      ],
+      "min_keywords": 1,
+      "quote_must_contain": "The survey tape at Clay Fan is fastened to a sandstone pillar."
+    },
+    {
+      "case_id": "C3-05R",
+      "title": "Unsupported contrast",
+      "kind": "refusal",
+      "question": "How long is the survey tape at Clay Fan?"
+    },
+    {
+      "case_id": "C3-06A",
+      "title": "Within-section control",
+      "kind": "answer",
+      "question": "What scale does the final plan of Flint Apron use?",
+      "expected_pages": [],
+      "keywords": [
+        "one to five hundred"
+      ],
+      "min_keywords": 1,
+      "quote_must_contain": "The final plan of Flint Apron uses a scale of one to five hundred."
+    },
+    {
+      "case_id": "C3-06R",
+      "title": "Unsupported contrast",
+      "kind": "refusal",
+      "question": "What paper size does the final plan of Flint Apron use?"
+    }
+  ]
+}

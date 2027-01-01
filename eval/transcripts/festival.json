@@ -1,0 +1,114 @@
+{
+  "document": "transcripts/festival.md",
+  "split": "development",
+  "cases": [
+    {
+      "case_id": "C1-01A",
+      "title": "Context across sections",
+      "kind": "answer",
+      "question": "What tore the shade sail above Willow Lawn?",
+      "expected_pages": [],
+      "keywords": [
+        "snapped poplar branch"
+      ],
+      "min_keywords": 1,
+      "quote_must_contain": "A snapped poplar branch punched straight through one corner."
+    },
+    {
+      "case_id": "C1-01R",
+      "title": "Unsupported contrast",
+      "kind": "refusal",
+      "question": "What size patch did the sewing tent cut for the shade sail above Willow Lawn?"
+    },
+    {
+      "case_id": "C1-02A",
+      "title": "Context across sections",
+      "kind": "answer",
+      "question": "Where did you move the refill trailer from Fern Walk?",
+      "expected_pages": [],
+      "keywords": [
+        "stone dovecote"
+      ],
+      "min_keywords": 1,
+      "quote_must_contain": "It's beside a stone dovecote opposite catering."
+    },
+    {
+      "case_id": "C1-02R",
+      "title": "Unsupported contrast",
+      "kind": "refusal",
+      "question": "Which vehicle towed the refill trailer from Fern Walk?"
+    },
+    {
+      "case_id": "C1-03A",
+      "title": "Context across sections",
+      "kind": "answer",
+      "question": "How many folding stools arrived for the quiet deck?",
+      "expected_pages": [],
+      "keywords": [
+        "Twenty-three"
+      ],
+      "min_keywords": 1,
+      "quote_must_contain": "Twenty-three altogether, including two with canvas backs."
+    },
+    {
+      "case_id": "C1-03R",
+      "title": "Unsupported contrast",
+      "kind": "refusal",
+      "question": "How many folding stools were ordered for the quiet deck?"
+    },
+    {
+      "case_id": "C1-04A",
+      "title": "Context across sections",
+      "kind": "answer",
+      "question": "Which symbol marks the gluten-free lunch vouchers?",
+      "expected_pages": [],
+      "keywords": [
+        "purple acorn"
+      ],
+      "min_keywords": 1,
+      "quote_must_contain": "Look for a purple acorn in one corner."
+    },
+    {
+      "case_id": "C1-04R",
+      "title": "Unsupported contrast",
+      "kind": "refusal",
+      "question": "Which symbol marks the vegan lunch vouchers?"
+    },
+    {
+      "case_id": "C1-05A",
+      "title": "Within-section control",
+      "kind": "answer",
+      "question": "Where are the ear defenders available?",
+      "expected_pages": [],
+      "keywords": [
+        "yellow caravan"
+      ],
+      "min_keywords": 1,
+      "quote_must_contain": "The ear defenders are available at the yellow caravan by Birch Stage."
+    },
+    {
+      "case_id": "C1-05R",
+      "title": "Unsupported contrast",
+      "kind": "refusal",
+      "question": "What deposit is required for the ear defenders?"
+    },
+    {
+      "case_id": "C1-06A",
+      "title": "Within-section control",
+      "kind": "answer",
+      "question": "Where does the parade assemble?",
+      "expected_pages": [],
+      "keywords": [
+        "chalk circle"
+      ],
+      "min_keywords": 1,
+      "quote_must_contain": "The parade assembles at the chalk circle behind the windmill."
+    },
+    {
+      "case_id": "C1-06R",
+      "title": "Unsupported contrast",
+      "kind": "refusal",
+      "question": "Where does the parade finish?"
+    }
+  ]
+}

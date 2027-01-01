@@ -57,3 +57,15 @@ PYTHONPATH=src python eval/run_transcripts.py /path/to/encoder --long \
 ```
 
 After freezing a challenger, pass --holdout for museum or --external FILE for a page replay, and request only the baseline and chosen window. The row itself is the normal 20-candidate run, including fake generation. candidate_sweep contains two extra searches with 40 and all passages per ranking, reusing the question vector. They use the actual search function, not an estimate based on truncating ranks. Their search_ms excludes embedding and generation. No extra generator calls are made. The all search exposes the full vector rank and, for lexical matches, the full FTS rank. A non-null fused_rank means candidate inclusion, not selection. The protected hits can make the final list longer than six. A window changes only the text embedded, never the stored citation or the text searched by FTS.
+
+## Context and query round (#93)
+
+Freeze festival and kiln as development and cave as an unseen holdout. Each source has four cross-section questions, two literal controls and six unsupported contrasts. Compare the original search against three independent changes:
+
+1. Context: a local model describes the current section using earlier dialogue. Add the description to the embedding input only.
+2. Parent-child: search groups of three consecutive sections. Return their original children, in group rank then source order.
+3. Query: append a locally generated paraphrase to the query embedding only. Keep the original question for FTS and answering.
+
+Keep the original search's evidence gate, and never let a challenger exceed its passage count. Use 20 candidates, six fused passages plus protected hits and floor 0.52 for the reference. Record the alternative gate separately. Only original source lines may be selected as answers. Test a local extractive reader on the same questions in all arms. Count refusal, invalid output, verified correct and wrong answers, and answers to unsupported questions separately. A verified quote is not by itself a correct answer.
+
+Select one challenger before opening cave. Rank by most covered quotations selected with the original gate open, then fewest unsupported answers, then most correct answers, then least added model calls. Compare that arm with the reference on cave and the previous NASA replay. Report losses as well as gains. Do not tune on either. No model gets expected answers, labels or case IDs. No generated description or paraphrase may serve as evidence.

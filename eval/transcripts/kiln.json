@@ -1,0 +1,114 @@
+{
+  "document": "transcripts/kiln.md",
+  "split": "development",
+  "cases": [
+    {
+      "case_id": "C2-01A",
+      "title": "Context across sections",
+      "kind": "answer",
+      "question": "What stuck to the base of the largest cider jug?",
+      "expected_pages": [],
+      "keywords": [
+        "kiln wash"
+      ],
+      "min_keywords": 1,
+      "quote_must_contain": "A scrap of kiln wash came away with it."
+    },
+    {
+      "case_id": "C2-01R",
+      "title": "Unsupported contrast",
+      "kind": "refusal",
+      "question": "What tool was used to clean the base of the largest cider jug?"
+    },
+    {
+      "case_id": "C2-02A",
+      "title": "Context across sections",
+      "kind": "answer",
+      "question": "Where was the spare plaster mould for the scalloped bowls put?",
+      "expected_pages": [],
+      "keywords": [
+        "short bench"
+      ],
+      "min_keywords": 1,
+      "quote_must_contain": "It's under the short bench beside the pugmill."
+    },
+    {
+      "case_id": "C2-02R",
+      "title": "Unsupported contrast",
+      "kind": "refusal",
+      "question": "Where was the spare plaster mould for the scalloped bowls originally bought?"
+    },
+    {
+      "case_id": "C2-03A",
+      "title": "Context across sections",
+      "kind": "answer",
+      "question": "What colour did the new copper slip turn on white stoneware?",
+      "expected_pages": [],
+      "keywords": [
+        "duck egg blue"
+      ],
+      "min_keywords": 1,
+      "quote_must_contain": "A pale duck egg blue, even along those raised ridges."
+    },
+    {
+      "case_id": "C2-03R",
+      "title": "Unsupported contrast",
+      "kind": "refusal",
+      "question": "What percentage of copper oxide was in the new copper slip tested on white stoneware?"
+    },
+    {
+      "case_id": "C2-04A",
+      "title": "Context across sections",
+      "kind": "answer",
+      "question": "How many breakfast beakers survived trimming this morning?",
+      "expected_pages": [],
+      "keywords": [
+        "Nineteen"
+      ],
+      "min_keywords": 1,
+      "quote_must_contain": "Nineteen altogether, including those two with thumb dents."
+    },
+    {
+      "case_id": "C2-04R",
+      "title": "Unsupported contrast",
+      "kind": "refusal",
+      "question": "How many breakfast beakers were there before trimming this morning?"
+    },
+    {
+      "case_id": "C2-05A",
+      "title": "Within-section control",
+      "kind": "answer",
+      "question": "Which clay is the tile class using?",
+      "expected_pages": [],
+      "keywords": [
+        "buff earthenware"
+      ],
+      "min_keywords": 1,
+      "quote_must_contain": "The tile class is using buff earthenware."
+    },
+    {
+      "case_id": "C2-05R",
+      "title": "Unsupported contrast",
+      "kind": "refusal",
+      "question": "Which clay did the previous tile class use?"
+    },
+    {
+      "case_id": "C2-06A",
+      "title": "Within-section control",
+      "kind": "answer",
+      "question": "Where do the display stands go?",
+      "expected_pages": [],
+      "keywords": [
+        "oak chest"
+      ],
+      "min_keywords": 1,
+      "quote_must_contain": "The display stands go in the oak chest by the shop door."
+    },
+    {
+      "case_id": "C2-06R",
+      "title": "Unsupported contrast",
+      "kind": "refusal",
+      "question": "How much did the display stands cost?"
+    }
+  ]
+}
