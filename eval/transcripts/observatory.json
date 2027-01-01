@@ -1,0 +1,100 @@
+{
+  "split": "holdout",
+  "pages": [
+    "00:10 A / Twilight calibration finished. Save the raw frames as well as the stack.",
+    "00:18 B / Guide camera in standby. Weather feed is late again.",
+    "00:29 A / Why did we abort the first comet exposure?",
+    "00:30 B / A satellite crossed the field.",
+    "00:40 B / Next exposure will start after the meridian flip. Guide lock looks good.",
+    "01:11 A / The dome drive sounds odd. What did maintenance recommend?",
+    "01:16 B / Run it at half speed.",
+    "01:17 A / Understood. I'll log that in the morning.",
+    "01:23 B / The outer door sticks when it freezes. Use the other exit.",
+    "01:26 A / Which filter gave the best contrast on the nebula?",
+    "01:27 B / I need to compare the frames first.",
+    "01:30 A / Fine. No rush.",
+    "01:32 B / The narrow green one.",
+    "01:45 A / Moonlight is starting to wash out the faint stars.",
+    "02:00 B / We have a spare filter wheel downstairs but no motor for it.",
+    "02:19 A / How will we get the images to the visiting team? The network is down.",
+    "02:21 B / I'll send a portable disk by courier.",
+    "02:30 A / The network technician is on leave this week.",
+    "02:57 B / Second comet sequence completed. No streaks this time.",
+    "03:10 A / Air temperature has dropped again. Watch the dome for ice.",
+    "03:12 B / The mirror heater is set to twelve degrees.",
+    "03:14 B / Heater indicator is steady. All systems nominal.",
+    "03:50 A / Dark frames recorded. The archive job can wait.",
+    "04:01 B / The backup battery is in the red locker.",
+    "04:05 A / Leave the battery charger plugged in overnight.",
+    "04:27 B / The drive has gone quiet. Closing the dome now.",
+    "04:30 A / Day shift takes over at sunrise."
+  ],
+  "cases": [
+    {
+      "case_id": "observatory0A",
+      "question": "Why was the first comet shot abandoned?",
+      "quote_must_contain": "A satellite crossed the field.",
+      "kind": "cross"
+    },
+    {
+      "case_id": "observatory0R",
+      "question": "How long had the first comet shot lasted before it was abandoned?",
+      "kind": "unsupported"
+    },
+    {
+      "case_id": "observatory1A",
+      "question": "What advice did maintenance give for operating the dome drive?",
+      "quote_must_contain": "Run it at half speed.",
+      "kind": "cross"
+    },
+    {
+      "case_id": "observatory1R",
+      "question": "How much did maintenance charge for inspecting the dome drive?",
+      "kind": "unsupported"
+    },
+    {
+      "case_id": "observatory2A",
+      "question": "Which filter worked best for the nebula?",
+      "quote_must_contain": "The narrow green one.",
+      "kind": "cross"
+    },
+    {
+      "case_id": "observatory2R",
+      "question": "Which brand made the best filter for the nebula?",
+      "kind": "unsupported"
+    },
+    {
+      "case_id": "observatory3A",
+      "question": "How would the visitors receive their images during the network outage?",
+      "quote_must_contain": "I'll send a portable disk by courier.",
+      "kind": "cross"
+    },
+    {
+      "case_id": "observatory3R",
+      "question": "What was the total size of the images for the visiting team?",
+      "kind": "unsupported"
+    },
+    {
+      "case_id": "observatory4A",
+      "question": "What is the mirror heater set to?",
+      "quote_must_contain": "The mirror heater is set to twelve degrees.",
+      "kind": "literal"
+    },
+    {
+      "case_id": "observatory4R",
+      "question": "What is the mirror heater power rating?",
+      "kind": "unsupported"
+    },
+    {
+      "case_id": "observatory5A",
+      "question": "Where is the backup battery?",
+      "quote_must_contain": "The backup battery is in the red locker.",
+      "kind": "literal"
+    },
+    {
+      "case_id": "observatory5R",
+      "question": "What is the backup battery voltage?",
+      "kind": "unsupported"
+    }
+  ]
+}

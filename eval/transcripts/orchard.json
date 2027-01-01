@@ -1,0 +1,99 @@
+{
+  "split": "holdout",
+  "pages": [
+    "Gate: Two wagons went through before dawn. The approach is muddy.",
+    "Picker: We have room for one more in the upper shed.",
+    "Desk: Did the storm cause any damage to the pear trees?",
+    "Scout: Three limbs snapped clean off.",
+    "Picker: Bruised fruit goes to the press, not the shop.",
+    "Gate: The tractor is back. Nobody signed the mileage book.",
+    "Desk: Which tool did you use to clear the blocked irrigation pipe?",
+    "Line: A length of stiff copper wire.",
+    "Scout: The pears on the west slope are still too firm.",
+    "Gate: Visitors should keep to the painted track.",
+    "Desk: We need the location of the spare ladder.",
+    "Scout: Wait while I check with the night shift.",
+    "Scout: Behind the cider barrels.",
+    "Picker: The ladder on the truck is missing a rung.",
+    "Desk: Can we still use the north bridge after the storm?",
+    "Gate: Closed until Friday.",
+    "Desk: Please let the wagon drivers know before lunch.",
+    "Line: Water pressure is normal again. The pump is off.",
+    "Picker: Put the yellow labels on the windfalls.",
+    "Scout: I found a broken fence near the compost heap.",
+    "Gate: A van is waiting for directions to the farm shop.",
+    "Line: The irrigation timer needs resetting tomorrow.",
+    "Picker: The apple harvest starts on Tuesday.",
+    "Desk: Send the harvest totals to accounts.",
+    "Scout: The beehives are beside the pond.",
+    "Gate: The last wagon is empty. We are shutting down."
+  ],
+  "cases": [
+    {
+      "case_id": "orchard0A",
+      "question": "What happened to the pear trees in the storm?",
+      "quote_must_contain": "Three limbs snapped clean off.",
+      "kind": "cross"
+    },
+    {
+      "case_id": "orchard0R",
+      "question": "How old were the pear trees damaged in the storm?",
+      "kind": "unsupported"
+    },
+    {
+      "case_id": "orchard1A",
+      "question": "How did they unblock the irrigation pipe?",
+      "quote_must_contain": "A length of stiff copper wire.",
+      "kind": "cross"
+    },
+    {
+      "case_id": "orchard1R",
+      "question": "What diameter was the blocked irrigation pipe?",
+      "kind": "unsupported"
+    },
+    {
+      "case_id": "orchard2A",
+      "question": "Where was the spare ladder kept?",
+      "quote_must_contain": "Behind the cider barrels.",
+      "kind": "cross"
+    },
+    {
+      "case_id": "orchard2R",
+      "question": "What was the spare ladder made of?",
+      "kind": "unsupported"
+    },
+    {
+      "case_id": "orchard3A",
+      "question": "What was the ruling on using the north bridge?",
+      "quote_must_contain": "Closed until Friday.",
+      "kind": "cross"
+    },
+    {
+      "case_id": "orchard3R",
+      "question": "What was the weight limit on the north bridge?",
+      "kind": "unsupported"
+    },
+    {
+      "case_id": "orchard4A",
+      "question": "When does the apple harvest start?",
+      "quote_must_contain": "The apple harvest starts on Tuesday.",
+      "kind": "literal"
+    },
+    {
+      "case_id": "orchard4R",
+      "question": "How many workers will start the apple harvest?",
+      "kind": "unsupported"
+    },
+    {
+      "case_id": "orchard5A",
+      "question": "Where are the beehives?",
+      "quote_must_contain": "The beehives are beside the pond.",
+      "kind": "literal"
+    },
+    {
+      "case_id": "orchard5R",
+      "question": "How many beehives are there?",
+      "kind": "unsupported"
+    }
+  ]
+}

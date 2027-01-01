@@ -1,0 +1,6 @@
+# Fixed probes for #93
+
+Orchard and observatory are new one-shot source holdouts. Synthetic short pages, not PDFs. No tuning or winner selection. Use the encoder and MiniLM from README. Use NASA HTML only as a separate diagnostic, never for a decision. No generation. Check original slices and full target offsets, not rendered citations.
+
+1. Gate only. Keep the actual D-009 selection and D-034 gate. For blocked questions only, also admit if any selected original passage scored against the question by MiniLM has raw logit >= 0. No context. This is a fixed relevance proxy, not a probability. Require more selected-and-open anchors overall, no source loss and no extra unsupported admissions. Passing only warrants answer testing, never shipping.
+2. Ranking only. Keep the reference gate, budget and first two protected hits per list. Score each original candidate with MiniLM against question, using previous plus current passage as input, descending logit then source order. Compare same pool with exhaustive scoring as a recall ceiling, not a scalable proposal. Return only the current original passage. Require more cross-turn selections overall, no lost anchors and more gated hits, reporting pool misses separately. No joint variant. Record tokens, calls and local timings separately. No claim about unsupported answers without generation.
