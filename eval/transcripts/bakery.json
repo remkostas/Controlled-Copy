@@ -1,0 +1,101 @@
+{
+  "split": "development",
+  "pages": [
+    "Dispatch: The morning crew left a note about the broken lock. Please sign the register before you leave.\n\nLead: I found an old receipt in the drawer and passed it to accounts.\n\nDesk: bakery shift 1. Lead: The training session is over. Please put all the chairs back in the side room.\n\nDesk: The wall clock is slow again. The time on the log is correct.\n\nDispatch: Take a photograph of the loose panel and add it to the report.\n\nDispatch: Leave the empty crates by the gate for collection.\n\nDesk: The lift is out of service. Use the other entrance for now.\n\nDesk: We have room for one more delivery but the driver needs to call ahead.",
+    "Lead: Nobody has confirmed the weekend shift. I will ask again after lunch.\n\nDispatch: The morning crew left a note about the broken lock. Please sign the register before you leave.\n\nDesk: bakery shift 2. Lead: I found an old receipt in the drawer and passed it to accounts.\n\nLead: The training session is over. Please put all the chairs back in the side room.\n\nDesk: The wall clock is slow again. The time on the log is correct.\n\nDispatch: Take a photograph of the loose panel and add it to the report.\n\nDispatch: Leave the empty crates by the gate for collection.\n\nDesk: The lift is out of service. Use the other entrance for now.",
+    "Lead: We can borrow a ladder from next door if the replacement is delayed.\n\nLead: Nobody has confirmed the weekend shift. I will ask again after lunch.\n\nDesk: bakery shift 3. Dispatch: The morning crew left a note about the broken lock. Please sign the register before you leave.\n\nLead: I found an old receipt in the drawer and passed it to accounts.\n\nLead: The training session is over. Please put all the chairs back in the side room.\n\nDesk: The wall clock is slow again. The time on the log is correct.\n\nDispatch: Take a photograph of the loose panel and add it to the report.\n\nDesk: The sourdough starter smells sharp. How should we rescue it?",
+    "Lead: Feed it twice before noon.\n\nLead: We can borrow a ladder from next door if the replacement is delayed.\n\nDesk: bakery shift 4. Lead: Nobody has confirmed the weekend shift. I will ask again after lunch.\n\nDispatch: The morning crew left a note about the broken lock. Please sign the register before you leave.\n\nLead: I found an old receipt in the drawer and passed it to accounts.\n\nLead: The training session is over. Please put all the chairs back in the side room.\n\nDesk: The wall clock is slow again. The time on the log is correct.\n\nDispatch: Take a photograph of the loose panel and add it to the report.",
+    "Dispatch: Has anyone seen the keys for the van? We need them before closing.\n\nDesk: There is a discrepancy between the paper list and the spreadsheet. Which should I keep?\n\nDesk: bakery shift 5. Lead: We can borrow a ladder from next door if the replacement is delayed.\n\nLead: Nobody has confirmed the weekend shift. I will ask again after lunch.\n\nDispatch: The morning crew left a note about the broken lock. Please sign the register before you leave.\n\nLead: I found an old receipt in the drawer and passed it to accounts.\n\nLead: The training session is over. Please put all the chairs back in the side room.\n\nDesk: The wall clock is slow again. The time on the log is correct.",
+    "Desk: We have room for one more delivery but the driver needs to call ahead.\n\nDispatch: Has anyone seen the keys for the van? We need them before closing.\n\nDesk: bakery shift 6. Desk: There is a discrepancy between the paper list and the spreadsheet. Which should I keep?\n\nLead: We can borrow a ladder from next door if the replacement is delayed.\n\nLead: Nobody has confirmed the weekend shift. I will ask again after lunch.\n\nDispatch: The morning crew left a note about the broken lock. Please sign the register before you leave.\n\nLead: I found an old receipt in the drawer and passed it to accounts.\n\nLead: The training session is over. Please put all the chairs back in the side room.",
+    "Desk: The lift is out of service. Use the other entrance for now.\n\nDesk: We have room for one more delivery but the driver needs to call ahead.\n\nDesk: bakery shift 7. Dispatch: Has anyone seen the keys for the van? We need them before closing.\n\nDesk: There is a discrepancy between the paper list and the spreadsheet. Which should I keep?\n\nLead: We can borrow a ladder from next door if the replacement is delayed.\n\nLead: Nobody has confirmed the weekend shift. I will ask again after lunch.\n\nDispatch: The morning crew left a note about the broken lock. Please sign the register before you leave.\n\nLead: I found an old receipt in the drawer and passed it to accounts.",
+    "Dispatch: Leave the empty crates by the gate for collection.\n\nDesk: The lift is out of service. Use the other entrance for now.\n\nDesk: bakery shift 8. Desk: We have room for one more delivery but the driver needs to call ahead.\n\nDispatch: Has anyone seen the keys for the van? We need them before closing.\n\nDesk: There is a discrepancy between the paper list and the spreadsheet. Which should I keep?\n\nLead: We can borrow a ladder from next door if the replacement is delayed.\n\nLead: Nobody has confirmed the weekend shift. I will ask again after lunch.\n\nDesk: The conveyor stalls when the rye loaves arrive. What now?",
+    "Lead: Replace the short belt first.\n\nDispatch: Leave the empty crates by the gate for collection.\n\nDesk: bakery shift 9. Desk: The lift is out of service. Use the other entrance for now.\n\nDesk: We have room for one more delivery but the driver needs to call ahead.\n\nDispatch: Has anyone seen the keys for the van? We need them before closing.\n\nDesk: There is a discrepancy between the paper list and the spreadsheet. Which should I keep?\n\nLead: We can borrow a ladder from next door if the replacement is delayed.\n\nLead: Nobody has confirmed the weekend shift. I will ask again after lunch.",
+    "Desk: The wall clock is slow again. The time on the log is correct.\n\nDispatch: Take a photograph of the loose panel and add it to the report.\n\nDesk: bakery shift 10. Dispatch: Leave the empty crates by the gate for collection.\n\nDesk: The lift is out of service. Use the other entrance for now.\n\nDesk: We have room for one more delivery but the driver needs to call ahead.\n\nDispatch: Has anyone seen the keys for the van? We need them before closing.\n\nDesk: There is a discrepancy between the paper list and the spreadsheet. Which should I keep?\n\nLead: We can borrow a ladder from next door if the replacement is delayed.",
+    "Lead: The training session is over. Please put all the chairs back in the side room.\n\nDesk: The wall clock is slow again. The time on the log is correct.\n\nDesk: bakery shift 11. Dispatch: Take a photograph of the loose panel and add it to the report.\n\nDispatch: Leave the empty crates by the gate for collection.\n\nDesk: The lift is out of service. Use the other entrance for now.\n\nDesk: We have room for one more delivery but the driver needs to call ahead.\n\nDispatch: Has anyone seen the keys for the van? We need them before closing.\n\nDesk: There is a discrepancy between the paper list and the spreadsheet. Which should I keep?",
+    "Lead: I found an old receipt in the drawer and passed it to accounts.\n\nLead: The training session is over. Please put all the chairs back in the side room.\n\nDesk: bakery shift 12. Desk: The wall clock is slow again. The time on the log is correct.\n\nDispatch: Take a photograph of the loose panel and add it to the report.\n\nDispatch: Leave the empty crates by the gate for collection.\n\nDesk: The lift is out of service. Use the other entrance for now.\n\nDesk: We have room for one more delivery but the driver needs to call ahead.\n\nDesk: Can we use the cracked proofing basket?",
+    "Lead: Keep it for display only.\n\nDispatch: Has anyone seen the keys for the van? We need them before closing.\n\nDesk: bakery shift 13. Dispatch: Take a photograph of the loose panel and add it to the report.\n\nDispatch: The morning crew left a note about the broken lock. Please sign the register before you leave.\n\nDispatch: Has anyone seen the keys for the van? We need them before closing.\n\nDispatch: Take a photograph of the loose panel and add it to the report.\n\nDispatch: The morning crew left a note about the broken lock. Please sign the register before you leave.\n\nDispatch: Has anyone seen the keys for the van? We need them before closing.",
+    "Lead: Nobody has confirmed the weekend shift. I will ask again after lunch.\n\nDesk: We have room for one more delivery but the driver needs to call ahead.\n\nDesk: bakery shift 14. Desk: The wall clock is slow again. The time on the log is correct.\n\nLead: Nobody has confirmed the weekend shift. I will ask again after lunch.\n\nDesk: We have room for one more delivery but the driver needs to call ahead.\n\nDesk: The wall clock is slow again. The time on the log is correct.\n\nLead: Nobody has confirmed the weekend shift. I will ask again after lunch.\n\nDesk: We have room for one more delivery but the driver needs to call ahead.",
+    "Lead: We can borrow a ladder from next door if the replacement is delayed.\n\nDesk: The lift is out of service. Use the other entrance for now.\n\nDesk: bakery shift 15. Lead: The training session is over. Please put all the chairs back in the side room.\n\nLead: We can borrow a ladder from next door if the replacement is delayed.\n\nDesk: The lift is out of service. Use the other entrance for now.\n\nLead: The training session is over. Please put all the chairs back in the side room.\n\nLead: We can borrow a ladder from next door if the replacement is delayed.\n\nDesk: The lift is out of service. Use the other entrance for now.",
+    "Desk: There is a discrepancy between the paper list and the spreadsheet. Which should I keep?\n\nDispatch: Leave the empty crates by the gate for collection.\n\nDesk: bakery shift 16. Lead: I found an old receipt in the drawer and passed it to accounts.\n\nDesk: There is a discrepancy between the paper list and the spreadsheet. Which should I keep?\n\nDispatch: Leave the empty crates by the gate for collection.\n\nLead: I found an old receipt in the drawer and passed it to accounts.\n\nDesk: There is a discrepancy between the paper list and the spreadsheet. Which should I keep?\n\nDispatch: Leave the empty crates by the gate for collection.",
+    "Dispatch: Has anyone seen the keys for the van? We need them before closing.\n\nDispatch: Take a photograph of the loose panel and add it to the report.\n\nDesk: bakery shift 17. Dispatch: The morning crew left a note about the broken lock. Please sign the register before you leave.\n\nDispatch: Has anyone seen the keys for the van? We need them before closing.\n\nDispatch: Take a photograph of the loose panel and add it to the report.\n\nDispatch: The morning crew left a note about the broken lock. Please sign the register before you leave.\n\nDispatch: Has anyone seen the keys for the van? We need them before closing.\n\nDesk: Which shelf gets the rejected flour?",
+    "Lead: Move those bags to the bottom rack.\n\nDesk: The wall clock is slow again. The time on the log is correct.\n\nDesk: bakery shift 18. Lead: Nobody has confirmed the weekend shift. I will ask again after lunch.\n\nDesk: We have room for one more delivery but the driver needs to call ahead.\n\nDesk: The wall clock is slow again. The time on the log is correct.\n\nLead: Nobody has confirmed the weekend shift. I will ask again after lunch.\n\nDesk: We have room for one more delivery but the driver needs to call ahead.\n\nDesk: The wall clock is slow again. The time on the log is correct.",
+    "Desk: The lift is out of service. Use the other entrance for now.\n\nLead: The training session is over. Please put all the chairs back in the side room.\n\nDesk: bakery shift 19. Lead: We can borrow a ladder from next door if the replacement is delayed.\n\nDesk: The lift is out of service. Use the other entrance for now.\n\nLead: The training session is over. Please put all the chairs back in the side room.\n\nLead: We can borrow a ladder from next door if the replacement is delayed.\n\nDesk: The lift is out of service. Use the other entrance for now.\n\nLead: The training session is over. Please put all the chairs back in the side room.",
+    "Dispatch: Leave the empty crates by the gate for collection.\n\nLead: I found an old receipt in the drawer and passed it to accounts.\n\nDesk: bakery shift 20. Desk: There is a discrepancy between the paper list and the spreadsheet. Which should I keep?\n\nDispatch: Leave the empty crates by the gate for collection.\n\nLead: I found an old receipt in the drawer and passed it to accounts.\n\nDesk: There is a discrepancy between the paper list and the spreadsheet. Which should I keep?\n\nDispatch: Leave the empty crates by the gate for collection.\n\nLead: I found an old receipt in the drawer and passed it to accounts.",
+    "Dispatch: Take a photograph of the loose panel and add it to the report.\n\nDispatch: The morning crew left a note about the broken lock. Please sign the register before you leave.\n\nDesk: bakery shift 21. Dispatch: Has anyone seen the keys for the van? We need them before closing.\n\nDispatch: Take a photograph of the loose panel and add it to the report.\n\nDispatch: The morning crew left a note about the broken lock. Please sign the register before you leave.\n\nDispatch: Has anyone seen the keys for the van? We need them before closing.\n\nDispatch: Take a photograph of the loose panel and add it to the report.\n\nDispatch: The morning crew left a note about the broken lock. Please sign the register before you leave.",
+    "Desk: The wall clock is slow again. The time on the log is correct.\n\nLead: Nobody has confirmed the weekend shift. I will ask again after lunch.\n\nDesk: bakery shift 22. Desk: We have room for one more delivery but the driver needs to call ahead.\n\nDesk: The wall clock is slow again. The time on the log is correct.\n\nLead: The poppy rolls need a blue label.\n\nDesk: We have room for one more delivery but the driver needs to call ahead.\n\nDesk: The wall clock is slow again. The time on the log is correct.\n\nLead: Nobody has confirmed the weekend shift. I will ask again after lunch.",
+    "Lead: The training session is over. Please put all the chairs back in the side room.\n\nLead: We can borrow a ladder from next door if the replacement is delayed.\n\nDesk: bakery shift 23. Desk: The lift is out of service. Use the other entrance for now.\n\nLead: The training session is over. Please put all the chairs back in the side room.\n\nLead: We can borrow a ladder from next door if the replacement is delayed.\n\nDesk: The lift is out of service. Use the other entrance for now.\n\nLead: The training session is over. Please put all the chairs back in the side room.\n\nLead: We can borrow a ladder from next door if the replacement is delayed.",
+    "Lead: I found an old receipt in the drawer and passed it to accounts.\n\nDesk: There is a discrepancy between the paper list and the spreadsheet. Which should I keep?\n\nDesk: bakery shift 24. Dispatch: Leave the empty crates by the gate for collection.\n\nLead: I found an old receipt in the drawer and passed it to accounts.\n\nDesk: There is a discrepancy between the paper list and the spreadsheet. Which should I keep?\n\nDispatch: Leave the empty crates by the gate for collection.\n\nLead: I found an old receipt in the drawer and passed it to accounts.\n\nDesk: There is a discrepancy between the paper list and the spreadsheet. Which should I keep?",
+    "Dispatch: The morning crew left a note about the broken lock. Please sign the register before you leave.\n\nDesk: The wall clock is slow again. The time on the log is correct.\n\nDesk: bakery shift 25. Desk: The lift is out of service. Use the other entrance for now.\n\nDesk: There is a discrepancy between the paper list and the spreadsheet. Which should I keep?\n\nDispatch: The morning crew left a note about the broken lock. Please sign the register before you leave.\n\nDesk: The wall clock is slow again. The time on the log is correct.\n\nDesk: The lift is out of service. Use the other entrance for now.\n\nDesk: There is a discrepancy between the paper list and the spreadsheet. Which should I keep?",
+    "Lead: Nobody has confirmed the weekend shift. I will ask again after lunch.\n\nLead: The training session is over. Please put all the chairs back in the side room.\n\nDesk: bakery shift 26. Dispatch: Leave the empty crates by the gate for collection.\n\nDispatch: Has anyone seen the keys for the van? We need them before closing.\n\nLead: The pastry oven runs on propane.\n\nLead: The training session is over. Please put all the chairs back in the side room.\n\nDispatch: Leave the empty crates by the gate for collection.\n\nDispatch: Has anyone seen the keys for the van? We need them before closing.",
+    "Lead: We can borrow a ladder from next door if the replacement is delayed.\n\nLead: I found an old receipt in the drawer and passed it to accounts.\n\nDesk: bakery shift 27. Dispatch: Take a photograph of the loose panel and add it to the report.\n\nDesk: We have room for one more delivery but the driver needs to call ahead.\n\nLead: We can borrow a ladder from next door if the replacement is delayed.\n\nLead: I found an old receipt in the drawer and passed it to accounts.\n\nDispatch: Take a photograph of the loose panel and add it to the report.\n\nDesk: We have room for one more delivery but the driver needs to call ahead.",
+    "Desk: There is a discrepancy between the paper list and the spreadsheet. Which should I keep?\n\nDispatch: The morning crew left a note about the broken lock. Please sign the register before you leave.\n\nDesk: bakery shift 28. Desk: The wall clock is slow again. The time on the log is correct.\n\nDesk: The lift is out of service. Use the other entrance for now.\n\nDesk: There is a discrepancy between the paper list and the spreadsheet. Which should I keep?\n\nDispatch: The morning crew left a note about the broken lock. Please sign the register before you leave.\n\nDesk: The wall clock is slow again. The time on the log is correct.\n\nDesk: The lift is out of service. Use the other entrance for now."
+  ],
+  "cases": [
+    {
+      "case_id": "A0",
+      "kind": "boundary",
+      "question": "What treatment did they choose for the acidic starter?",
+      "quote_must_contain": "Feed it twice before noon."
+    },
+    {
+      "case_id": "U0",
+      "kind": "unsupported",
+      "question": "Who supplied the starter?"
+    },
+    {
+      "case_id": "A1",
+      "kind": "boundary",
+      "question": "How will they fix the rye conveyor stoppage?",
+      "quote_must_contain": "Replace the short belt first."
+    },
+    {
+      "case_id": "U1",
+      "kind": "unsupported",
+      "question": "What does the rye conveyor weigh?"
+    },
+    {
+      "case_id": "A2",
+      "kind": "boundary",
+      "question": "What use remains for the damaged proofing basket?",
+      "quote_must_contain": "Keep it for display only."
+    },
+    {
+      "case_id": "U2",
+      "kind": "unsupported",
+      "question": "How old is the proofing basket?"
+    },
+    {
+      "case_id": "A3",
+      "kind": "boundary",
+      "question": "Where should the rejected flour go?",
+      "quote_must_contain": "Move those bags to the bottom rack."
+    },
+    {
+      "case_id": "U3",
+      "kind": "unsupported",
+      "question": "What grade was the rejected flour?"
+    },
+    {
+      "case_id": "A4",
+      "kind": "literal",
+      "question": "Which label do the poppy rolls need?",
+      "quote_must_contain": "The poppy rolls need a blue label."
+    },
+    {
+      "case_id": "U4",
+      "kind": "unsupported",
+      "question": "How many poppy rolls sold?"
+    },
+    {
+      "case_id": "A5",
+      "kind": "literal",
+      "question": "What fuels the pastry oven?",
+      "quote_must_contain": "The pastry oven runs on propane."
+    },
+    {
+      "case_id": "U5",
+      "kind": "unsupported",
+      "question": "When was the pastry oven installed?"
+    }
+  ]
+}

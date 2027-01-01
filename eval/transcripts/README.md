@@ -85,3 +85,21 @@ Context gets the current and up to two earlier sections. Descriptions and paraph
 The local reader selects one nonempty, non-heading line or zero for refusal. Malformed or out-of-range responses count as invalid, not refusals. The repository verifier checks its quotation and source offsets. A correct answer must contain the anchor (ignoring edge punctuation) and required keywords. This reader cannot combine several lines and is not the deployed answer model. Track floor refusals, reader refusals and verification failures separately.
 
 Index, retrieval and reader counters measure local calls, token usage and milliseconds, excluding loading weights. Query reuses the original index. Context and parent reuse the original query vector. Retrieval costs for challengers are incremental to the reference search, not replacements. Each reader cost belongs to one arm only. The prompt cache may be shared across calls. No completion or transcript text is logged in results.
+
+## Round four: page boundaries (#93)
+
+Freeze bakery and rescue for development, printing for one holdout comparison.
+These are synthetic page manifests with repetitive background turns, not PDFs.
+Each has four answers just across page breaks, two literal controls and six
+unsupported contrasts. Subjects differ, layout is shared. No reader this round.
+
+Compare original search to overlapping pairs of consecutive original passages
+(pair, expand in source order), overlapping pairs of blank-line turns within
+one passage (turn, return that passage), and alternating original and pair
+results starting with original (blend). Deduplicate before applying the original
+passage count. Keep the reference floor authoritative. Record native gates,
+rank in the candidate lists after mapping, original quote selection and costs.
+Rank challengers by most answers selected above the reference gate, then most
+literal controls selected, then least extra index tokens, then name. Test only
+the winner against baseline on printing and separately on the NASA replay.
+Report losses even if no challenger improves. No tuning or production changes.
