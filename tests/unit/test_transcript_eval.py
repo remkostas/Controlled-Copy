@@ -66,3 +66,45 @@ def test_selection_is_independent_of_floor_and_fake_verification(
     assert high["fts_rank"] == high["fused_rank"] == 1
     assert unsupported["outcome"] == "unsupported_answer"
     assert "quote_selected" not in unsupported
+
+
+def test_candidate_sweep_reuses_query_and_separates_pool_from_selection(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    monkeypatch.syspath_prepend(str(Path(__file__).resolve().parents[2] / "eval"))
+    import run_transcripts
+
+    class RankedEncoder(Encoder):
+        def run(self, text: str) -> np.ndarray:
+            super().run(text)
+            if text == "Which object?":
+                return np.array([1, 0], dtype=np.float32)
+            return np.array([1, int(text.split()[-1])], dtype=np.float32)
+
+    pages = [f"Sample number {i}" for i in range(1, 49)]
+    cases = [
+        dict(
+            case_id=str(i),
+            title="Example",
+            kind="answer",
+            question="Which object?",
+            quote_must_contain=pages[i - 1],
+            keywords=["sample"],
+            min_keywords=1,
+        )
+        for i in (27, 45)
+    ]
+    path = tmp_path / "long.json"
+    path.write_text(json.dumps(dict(document="long", split="external", pages=pages, cases=cases)))
+    encoder = RankedEncoder()
+    run = run_transcripts.run(path, "baseline", encoder, None, sweep=True)
+    assert encoder.calls == len(pages) + len(cases)
+    first, second = run["rows"]
+    for row in (first, second):
+        assert row["fused_rank"] is None and row["vector_rank"] is None
+        assert row["fake_calls"] == 1
+        full = row["candidate_sweep"]["all"]
+        assert full["vector_rank"] == full["fused_rank"] == int(row["case_id"])
+        assert not full["quote_selected"] and full["selected"] == 6
+    assert first["candidate_sweep"]["40"]["vector_rank"] == 27
+    assert second["candidate_sweep"]["40"]["vector_rank"] is None

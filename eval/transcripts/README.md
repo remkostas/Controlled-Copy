@@ -48,3 +48,12 @@ Freeze rail and greenhouse for development and museum as a fresh holdout. Each h
 Compare the unmodified baseline, one preceding section and two preceding sections in the embedding only. Measure full vector and lexical rank, candidate inclusion and actual selection at 20, 40 and all candidates per search. Keep D-009 fusion, six plus protected hits and D-034's 0.52 gate fixed. Separate improvements in candidate inclusion from quotation selection and from selection with the gate open. Do not select a wider pool on candidate inclusion alone.
 
 Before opening museum, choose one challenger by covered quotations selected with the gate open, then fewer unsupported gates, then smaller pool and shorter window. Keep the baseline as comparator. Report the two development sources separately. Use the same frozen comparison on the external replay. No production change on these synthetic results alone.
+
+Run the long development comparison with the same model directories as above:
+
+```sh
+PYTHONPATH=src python eval/run_transcripts.py /path/to/encoder --long \
+  --variants baseline previous previous_two > long-development.json
+```
+
+After freezing a challenger, pass --holdout for museum or --external FILE for a page replay, and request only the baseline and chosen window. The row itself is the normal 20-candidate run, including fake generation. candidate_sweep contains two extra searches with 40 and all passages per ranking, reusing the question vector. They use the actual search function, not an estimate based on truncating ranks. Their search_ms excludes embedding and generation. No extra generator calls are made. The all search exposes the full vector rank and, for lexical matches, the full FTS rank. A non-null fused_rank means candidate inclusion, not selection. The protected hits can make the final list longer than six. A window changes only the text embedded, never the stored citation or the text searched by FTS.

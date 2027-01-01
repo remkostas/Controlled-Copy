@@ -7,6 +7,7 @@ import hashlib
 import json
 import re
 from contextlib import closing
+from dataclasses import replace
 from pathlib import Path
 from time import perf_counter
 from unittest.mock import patch
@@ -25,7 +26,7 @@ from controlled_copy.services import Services
 from controlled_copy.storage.db import CORE_MIGRATIONS, apply_migrations, connect
 from controlled_copy.storage.repo import NewSource, Repo
 
-VARIANTS = ("baseline", "previous", "pairs", "speakers", "rerank")
+VARIANTS = ("baseline", "previous", "previous_two", "pairs", "speakers", "rerank")
 
 
 class LocalModel:
@@ -60,8 +61,9 @@ class LocalModel:
 
 def embedding_texts(chunks, variant):
     texts = [chunk.text for chunk in chunks]
-    if variant == "previous":
-        return ["\n\n".join(texts[max(0, i - 1) : i + 1]) for i in range(len(texts))]
+    if variant in {"previous", "previous_two"}:
+        depth = 1 if variant == "previous" else 2
+        return ["\n\n".join(texts[max(0, i - depth) : i + 1]) for i in range(len(texts))]
     if variant == "pairs":
         return ["\n\n".join(texts[i : i + 2]) for i in range(0, len(texts), 2) for _ in texts[i : i + 2]]
     if variant == "speakers":
@@ -79,10 +81,10 @@ def embedding_texts(chunks, variant):
     return texts
 
 
-def probe(services, source, question, encoder, ranker):
+def probe(services, source, question, query_vector, ranker=None):
     # Observe the real candidate lists without copying the app's cosine or FTS logic.
     with patch.object(search, "select_top", wraps=search.select_top) as select:
-        result = search.retrieve(services, [source], question, query_vector=encoder.run(question))
+        result = search.retrieve(services, [source], question, query_vector=query_vector)
     rankings, _ = select.call_args.args
     fused = [cid for cid, _ in search.rrf(rankings)]
     if ranker:
@@ -93,20 +95,28 @@ def probe(services, source, question, encoder, ranker):
     return result, (*rankings, fused)
 
 
-def evaluate(services, source, text, case, encoder, ranker):
+def selection(result, rankings, target, floor):
+    metrics = dict(selected=len(result.passages), above_floor=result.above_floor(floor))
+    if target is not None:
+        for key, ids in zip(("fts_rank", "vector_rank", "fused_rank"), rankings, strict=True):
+            metrics[key] = ids.index(target) + 1 if target in ids else None
+        metrics["quote_selected"] = any(p.chunk_id == target for p in result.passages)
+    return metrics
+
+
+def evaluate(services, source, text, case, encoder, ranker, sweep=False):
     start = perf_counter()
     tokens = encoder.tokens
     rank_calls, rank_tokens = (ranker.calls, ranker.tokens) if ranker else (0, 0)
-    result, rankings = probe(services, source, case["question"], encoder, ranker)
+    vector = encoder.run(case["question"])
+    result, rankings = probe(services, source, case["question"], vector, ranker)
     elapsed = perf_counter() - start
     above = result.above_floor(services.settings.evidence_floor)
     row = dict(
         case_id=case["case_id"],
         kind=case["kind"],
         group=case["title"],
-        selected=len(result.passages),
         best_cosine=round(result.best_cosine, 6),
-        above_floor=above,
         retrieval_ms=round(elapsed * 1000, 2),
         embedding_calls=1,
         embedding_tokens=encoder.tokens - tokens,
@@ -139,18 +149,32 @@ def evaluate(services, source, text, case, encoder, ranker):
             enough = sum(k.lower() in said for k in case["keywords"]) >= case["min_keywords"]
             row["outcome"] = "correct" if hit and enough else "wrong_answer"
     row["total_ms"] = round((perf_counter() - start) * 1000, 2)
+    target = None
+    if sweep or case["kind"] == "answer":
+        chunks = services.repo.chunks_for_sources([source])
     if case["kind"] == "answer":
         quote = case["quote_must_contain"]
         if text.count(quote) != 1:
             raise ValueError("Expected one exact target span")
-        (target,) = [c["id"] for c in services.repo.chunks_for_sources([source]) if quote in c["text"]]
-        for key, ids in zip(("fts_rank", "vector_rank", "fused_rank"), rankings, strict=True):
-            row[key] = ids.index(target) + 1 if target in ids else None
-        row["quote_selected"] = any(p.chunk_id == target for p in result.passages)
+        (target,) = [c["id"] for c in chunks if quote in c["text"]]
+    floor = services.settings.evidence_floor
+    row.update(selection(result, rankings, target, floor))
+    if sweep:
+        # Diagnostic searches only. Never send extra passages to the generator.
+        row["candidate_sweep"] = {}
+        for label, width in (("40", 40), ("all", len(chunks))):
+            settings = services.settings.model_copy(update={"retrieval_candidates": width})
+            wider = replace(services, settings=settings)
+            before = perf_counter()
+            hits, lists = probe(wider, source, case["question"], vector)
+            elapsed_ms = round((perf_counter() - before) * 1000, 2)
+            row["candidate_sweep"][label] = dict(
+                **selection(hits, lists, target, floor), search_ms=elapsed_ms
+            )
     return row
 
 
-def run(path, variant, encoder, ranker):
+def run(path, variant, encoder, ranker, sweep=False):
     manifest = json.loads(path.read_text())
     pages = manifest.get("pages")
     if pages:
@@ -199,7 +223,7 @@ def run(path, variant, encoder, ranker):
             calls=encoder.calls - calls,
             ms=round((perf_counter() - start) * 1000, 2),
         )
-        rows = [evaluate(services, source, text, case, encoder, ranker) for case in manifest["cases"]]
+        rows = [evaluate(services, source, text, case, encoder, ranker, sweep) for case in manifest["cases"]]
         return dict(
             **provenance(path),
             document=manifest["document"],
@@ -216,18 +240,25 @@ def main():
     parser.add_argument("encoder", type=Path)
     parser.add_argument("--ranker", type=Path)
     parser.add_argument("--variants", nargs="+", choices=VARIANTS, default=["baseline"])
+    parser.add_argument(
+        "--long", action="store_true", help="Use longer transcripts and replay candidate limits"
+    )
     split = parser.add_mutually_exclusive_group()
     split.add_argument("--holdout", action="store_true")
     split.add_argument("--external", type=Path, help="Local manifest with extracted pages")
     args = parser.parse_args()
     if "rerank" in args.variants and not args.ranker:
         parser.error("rerank needs --ranker")
+    if args.long and "rerank" in args.variants:
+        parser.error("Candidate sweeps compare hybrid search without reranking")
     encoder = LocalModel(args.encoder)
     ranker = LocalModel(args.ranker) if args.ranker else None
     names = ["survey"] if args.holdout else ["harbour", "rehearsal"]
+    if args.long:
+        names = ["museum"] if args.holdout else ["rail", "greenhouse"]
     paths = [args.external] if args.external else [EVAL / "transcripts" / f"{name}.json" for name in names]
     runs = [
-        run(path, variant, encoder, ranker if variant == "rerank" else None)
+        run(path, variant, encoder, ranker if variant == "rerank" else None, args.long)
         for variant in args.variants
         for path in paths
     ]
