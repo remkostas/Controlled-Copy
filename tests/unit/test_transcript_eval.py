@@ -179,3 +179,23 @@ def test_context_reader_must_choose_an_existing_line(
     reader = LocalReader()
     monkeypatch.setattr(reader, "generate", lambda prompt, limit: reply)
     assert run_context.read_answer("Question?", [], "", reader) == (outcome, None)
+
+
+def test_page_windows_keep_original_evidence(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> None:
+    monkeypatch.syspath_prepend(str(Path(__file__).resolve().parents[2] / "eval"))
+    import run_pages
+
+    path = tmp_path / "pages.json"
+    case = dict(case_id="one", kind="literal", question="Unrelated?", quote_must_contain="Brass.")
+    path.write_text(json.dumps(dict(pages=["Start.\n\nBrass.\n\nEnd.", "Next.", "Last."], cases=[case])))
+    _, text, _, chunks = run_pages.load_source(path)
+    turns = list(run_pages.windows(text, chunks, "turn"))
+    assert [unit.text for unit, _ in turns] == ["Start.\n\nBrass.", "Brass.\n\nEnd.", "Next.", "Last."]
+    assert all(text[u.char_start : u.char_end] == u.text for u, _ in turns)
+    assert [ids for _, ids in run_pages.windows(text, chunks, "pair")] == [(0, 1), (1, 2)]
+    assert run_pages.blend([0, 2, 3], [0, 1, 4]) == [0, 2, 1]
+    rows = run_pages.run(path, Encoder(), run_pages.ARMS)["rows"]
+    assert len(rows) == 4
+    for row in rows:
+        assert not row["gate"] and row["quote_selected"]
+        assert len(set(row["ordinals"])) == len(row["ordinals"]) <= len(rows[0]["ordinals"])

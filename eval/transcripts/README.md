@@ -103,3 +103,21 @@ Rank challengers by most answers selected above the reference gate, then most
 literal controls selected, then least extra index tokens, then name. Test only
 the winner against baseline on printing and separately on the NASA replay.
 Report losses even if no challenger improves. No tuning or production changes.
+
+Run from a clean checkout with the same encoder as round one:
+
+```sh
+PYTHONPATH=src python eval/run_pages.py /path/to/encoder > /tmp/development.json
+```
+
+After selection add --challenger NAME and either --holdout or --external FILE.
+Use a different output file for each. The baseline uses 20 candidates per list,
+six fused results plus protected hits and floor 0.52. Index ranks are one-based
+FTS, vector and fused positions after expanding units to unique original passages.
+Null means no mapped hit in that list or no target. Ordinals are zero-based.
+For blend, index fields describe the pair search shared with pair, not a third
+search. Its selection alternates the two expanded lists before deduplication.
+Index seconds include storage. Search milliseconds exclude the shared query
+embedding and final mapping to the budget. The baseline index and query are
+required for every challenger. Character counts measure evidence size, not
+reader tokens. The gate is always the baseline's, even if index_gate differs.
