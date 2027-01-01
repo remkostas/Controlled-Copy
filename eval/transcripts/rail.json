@@ -1,0 +1,150 @@
+{
+  "document": "transcripts/rail.md",
+  "split": "development",
+  "cases": [
+    {
+      "case_id": "L1-01A",
+      "title": "Context across sections",
+      "kind": "answer",
+      "question": "What jammed the ticket barrier at Moss End?",
+      "expected_pages": [],
+      "keywords": [
+        "brass coat button"
+      ],
+      "min_keywords": 1,
+      "quote_must_contain": "A brass coat button was wedged under the flap."
+    },
+    {
+      "case_id": "L1-01R",
+      "title": "Unsupported contrast",
+      "kind": "refusal",
+      "question": "What tool was used to clear the ticket barrier at Moss End?"
+    },
+    {
+      "case_id": "L1-02A",
+      "title": "Context across sections",
+      "kind": "answer",
+      "question": "Where was the missing luggage trolley from Bellcut station found?",
+      "expected_pages": [],
+      "keywords": [
+        "weighbridge"
+      ],
+      "min_keywords": 1,
+      "quote_must_contain": "It was behind the old weighbridge."
+    },
+    {
+      "case_id": "L1-02R",
+      "title": "Unsupported contrast",
+      "kind": "refusal",
+      "question": "Which wheel on the missing luggage trolley from Bellcut station needed replacing?"
+    },
+    {
+      "case_id": "L1-03A",
+      "title": "Context across sections",
+      "kind": "answer",
+      "question": "What did the driver of the quarry freight see near Chalk Arch?",
+      "expected_pages": [],
+      "keywords": [
+        "fence panels"
+      ],
+      "min_keywords": 1,
+      "quote_must_contain": "Two broken fence panels lying flat on the bank."
+    },
+    {
+      "case_id": "L1-03R",
+      "title": "Unsupported contrast",
+      "kind": "refusal",
+      "question": "What speed did the driver of the quarry freight report near Chalk Arch?"
+    },
+    {
+      "case_id": "L1-04A",
+      "title": "Context across sections",
+      "kind": "answer",
+      "question": "How many folding bikes were loaded on the orchard excursion?",
+      "expected_pages": [],
+      "keywords": [
+        "seventeen"
+      ],
+      "min_keywords": 1,
+      "quote_must_contain": "Seventeen in all, including the little red one."
+    },
+    {
+      "case_id": "L1-04R",
+      "title": "Unsupported contrast",
+      "kind": "refusal",
+      "question": "How many folding bikes were booked for the orchard excursion in advance?"
+    },
+    {
+      "case_id": "L1-05A",
+      "title": "Context across sections",
+      "kind": "answer",
+      "question": "What was catching the drip in the Brindle Halt waiting room?",
+      "expected_pages": [],
+      "keywords": [
+        "mixing bowl"
+      ],
+      "min_keywords": 1,
+      "quote_must_contain": "They've put a green mixing bowl underneath it."
+    },
+    {
+      "case_id": "L1-05R",
+      "title": "Unsupported contrast",
+      "kind": "refusal",
+      "question": "What was used to dry the floor in the Brindle Halt waiting room?"
+    },
+    {
+      "case_id": "L1-06A",
+      "title": "Context across sections",
+      "kind": "answer",
+      "question": "What colour tags were used for the replacement lanterns sent to Pike Junction?",
+      "expected_pages": [],
+      "keywords": [
+        "violet"
+      ],
+      "min_keywords": 1,
+      "quote_must_contain": "Those were bright violet, same as the ones on the spare batteries."
+    },
+    {
+      "case_id": "L1-06R",
+      "title": "Unsupported contrast",
+      "kind": "refusal",
+      "question": "What colour tags did stores use for the previous batch of lanterns sent to Pike Junction?"
+    },
+    {
+      "case_id": "L1-07A",
+      "title": "Within-section control",
+      "kind": "answer",
+      "question": "Which platform did the Reed Vale branch service depart from?",
+      "expected_pages": [],
+      "keywords": [
+        "platform six"
+      ],
+      "min_keywords": 1,
+      "quote_must_contain": "The Reed Vale branch service departed from platform six."
+    },
+    {
+      "case_id": "L1-07R",
+      "title": "Unsupported contrast",
+      "kind": "refusal",
+      "question": "Which platform did the morning express arrive on for the Reed Vale connection?"
+    },
+    {
+      "case_id": "L1-08A",
+      "title": "Within-section control",
+      "kind": "answer",
+      "question": "Where is the spare ramp stored at Cinderwick?",
+      "expected_pages": [],
+      "keywords": [
+        "blue locker"
+      ],
+      "min_keywords": 1,
+      "quote_must_contain": "The spare ramp at Cinderwick is stored in the blue locker beside the lift."
+    },
+    {
+      "case_id": "L1-08R",
+      "title": "Unsupported contrast",
+      "kind": "refusal",
+      "question": "Where is the spare wheelchair stored at Cinderwick?"
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "document": "transcripts/museum.md",
+  "split": "holdout",
+  "cases": [
+    {
+      "case_id": "L3-01A",
+      "title": "Context across sections",
+      "kind": "answer",
+      "question": "What did the conservator find inside the hollow foot of the porcelain barber bowl?",
+      "expected_pages": [],
+      "keywords": [
+        "brass pins"
+      ],
+      "min_keywords": 1,
+      "quote_must_contain": "Three brass pins wrapped in tissue."
+    },
+    {
+      "case_id": "L3-01R",
+      "title": "Unsupported contrast",
+      "kind": "refusal",
+      "question": "What did the conservator find beneath the rim of the porcelain barber bowl?"
+    },
+    {
+      "case_id": "L3-02A",
+      "title": "Context across sections",
+      "kind": "answer",
+      "question": "Which edge of the silk dyer's banner showed fresh fading?",
+      "expected_pages": [],
+      "keywords": [
+        "lower hem"
+      ],
+      "min_keywords": 1,
+      "quote_must_contain": "Along the lower hem only."
+    },
+    {
+      "case_id": "L3-02R",
+      "title": "Unsupported contrast",
+      "kind": "refusal",
+      "question": "Which edge of the silk dyer's banner showed insect damage?"
+    },
+    {
+      "case_id": "L3-03A",
+      "title": "Context across sections",
+      "kind": "answer",
+      "question": "Where should the wax fruit display move during roof repairs?",
+      "expected_pages": [],
+      "keywords": [
+        "print room"
+      ],
+      "min_keywords": 1,
+      "quote_must_contain": "Use the old print room beside the freight lift."
+    },
+    {
+      "case_id": "L3-03R",
+      "title": "Unsupported contrast",
+      "kind": "refusal",
+      "question": "Where was the wax fruit display kept during floor repairs last winter?"
+    },
+    {
+      "case_id": "L3-04A",
+      "title": "Context across sections",
+      "kind": "answer",
+      "question": "What caused the green marks on the ivory dressmaker's gauge?",
+      "expected_pages": [],
+      "keywords": [
+        "copper rivet"
+      ],
+      "min_keywords": 1,
+      "quote_must_contain": "Corrosion from a copper rivet."
+    },
+    {
+      "case_id": "L3-04R",
+      "title": "Unsupported contrast",
+      "kind": "refusal",
+      "question": "What caused the crack in the ivory dressmaker's gauge?"
+    },
+    {
+      "case_id": "L3-05A",
+      "title": "Context across sections",
+      "kind": "answer",
+      "question": "How many loose teeth survived from the bone comb in the wigmaker's kit?",
+      "expected_pages": [],
+      "keywords": [
+        "seven"
+      ],
+      "min_keywords": 1,
+      "quote_must_contain": "Seven altogether."
+    },
+    {
+      "case_id": "L3-05R",
+      "title": "Unsupported contrast",
+      "kind": "refusal",
+      "question": "How many teeth did the bone comb in the wigmaker's kit originally have?"
+    },
+    {
+      "case_id": "L3-06A",
+      "title": "Context across sections",
+      "kind": "answer",
+      "question": "Which material was chosen for the temporary cradle lining under the glass leech jar?",
+      "expected_pages": [],
+      "keywords": [
+        "polyester satin"
+      ],
+      "min_keywords": 1,
+      "quote_must_contain": "We went with smooth polyester satin."
+    },
+    {
+      "case_id": "L3-06R",
+      "title": "Unsupported contrast",
+      "kind": "refusal",
+      "question": "Which material was chosen for the permanent cradle lining under the glass leech jar?"
+    },
+    {
+      "case_id": "L3-07A",
+      "title": "Within-section control",
+      "kind": "answer",
+      "question": "What did the light meter read at the gilding press?",
+      "expected_pages": [],
+      "keywords": [
+        "38 lux"
+      ],
+      "min_keywords": 1,
+      "quote_must_contain": "The light meter read 38 lux at the gilding press."
+    },
+    {
+      "case_id": "L3-07R",
+      "title": "Unsupported contrast",
+      "kind": "refusal",
+      "question": "What did the light meter read at the gilding press with the work lamps on?"
+    },
+    {
+      "case_id": "L3-08A",
+      "title": "Within-section control",
+      "kind": "answer",
+      "question": "What was the peak relative humidity in the trumpet case?",
+      "expected_pages": [],
+      "keywords": [
+        "57"
+      ],
+      "min_keywords": 1,
+      "quote_must_contain": "Peak relative humidity in the trumpet case was 57 percent."
+    },
+    {
+      "case_id": "L3-08R",
+      "title": "Unsupported contrast",
+      "kind": "refusal",
+      "question": "What was the minimum relative humidity in the trumpet case?"
+    }
+  ]
+}

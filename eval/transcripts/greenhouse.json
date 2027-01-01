@@ -1,0 +1,152 @@
+{
+  "document": "transcripts/greenhouse.md",
+  "split": "development",
+  "cases": [
+    {
+      "case_id": "L2-01A",
+      "title": "Context across sections",
+      "kind": "answer",
+      "question": "What was blocking the basil mist nozzle?",
+      "expected_pages": [],
+      "keywords": [
+        "green tape"
+      ],
+      "min_keywords": 1,
+      "quote_must_contain": "A strip of green tape was wedged inside the tip."
+    },
+    {
+      "case_id": "L2-01R",
+      "title": "Unsupported contrast",
+      "kind": "refusal",
+      "question": "What was blocking the sage mist nozzle?"
+    },
+    {
+      "case_id": "L2-02A",
+      "title": "Context across sections",
+      "kind": "answer",
+      "question": "Where should the surplus ferns be moved before the tour?",
+      "expected_pages": [],
+      "keywords": [
+        "gravel strip",
+        "orchid house"
+      ],
+      "min_keywords": 2,
+      "quote_must_contain": "Use the gravel strip behind the orchid house."
+    },
+    {
+      "case_id": "L2-02R",
+      "title": "Unsupported contrast",
+      "kind": "refusal",
+      "question": "Where should the surplus ferns be moved for winter storage?"
+    },
+    {
+      "case_id": "L2-03A",
+      "title": "Context across sections",
+      "kind": "answer",
+      "question": "How many tomato grafts failed the bend check?",
+      "expected_pages": [],
+      "keywords": [
+        "eleven"
+      ],
+      "min_keywords": 1,
+      "quote_must_contain": "Eleven snapped clean through at the join."
+    },
+    {
+      "case_id": "L2-03R",
+      "title": "Unsupported contrast",
+      "kind": "refusal",
+      "question": "How many tomato grafts passed the bend check?"
+    },
+    {
+      "case_id": "L2-04A",
+      "title": "Context across sections",
+      "kind": "answer",
+      "question": "What caused the pressure drop on the melon line?",
+      "expected_pages": [],
+      "keywords": [
+        "split coupling"
+      ],
+      "min_keywords": 1,
+      "quote_must_contain": "A split coupling was leaking under the steps."
+    },
+    {
+      "case_id": "L2-04R",
+      "title": "Unsupported contrast",
+      "kind": "refusal",
+      "question": "What caused the pressure drop on the squash line?"
+    },
+    {
+      "case_id": "L2-05A",
+      "title": "Context across sections",
+      "kind": "answer",
+      "question": "Which label colour did the shop request for the dwarf citrus?",
+      "expected_pages": [],
+      "keywords": [
+        "violet"
+      ],
+      "min_keywords": 1,
+      "quote_must_contain": "They want violet with silver lettering."
+    },
+    {
+      "case_id": "L2-05R",
+      "title": "Unsupported contrast",
+      "kind": "refusal",
+      "question": "Which label colour did the shop request for the mint?"
+    },
+    {
+      "case_id": "L2-06A",
+      "title": "Context across sections",
+      "kind": "answer",
+      "question": "What was the minimum overnight temperature in the cucumber tunnel?",
+      "expected_pages": [],
+      "keywords": [
+        "thirteen"
+      ],
+      "min_keywords": 1,
+      "quote_must_contain": "Lowest point was thirteen degrees Celsius."
+    },
+    {
+      "case_id": "L2-06R",
+      "title": "Unsupported contrast",
+      "kind": "refusal",
+      "question": "What was the maximum overnight temperature in the cucumber tunnel?"
+    },
+    {
+      "case_id": "L2-07A",
+      "title": "Within-section control",
+      "kind": "answer",
+      "question": "Where are the empty lavender crates stored?",
+      "expected_pages": [],
+      "keywords": [
+        "brick shed",
+        "weighbridge"
+      ],
+      "min_keywords": 2,
+      "quote_must_contain": "The empty lavender crates are stored in the brick shed by the weighbridge."
+    },
+    {
+      "case_id": "L2-07R",
+      "title": "Unsupported contrast",
+      "kind": "refusal",
+      "question": "Where are the full lavender crates stored?"
+    },
+    {
+      "case_id": "L2-08A",
+      "title": "Within-section control",
+      "kind": "answer",
+      "question": "What time is the parsley sprinkler test scheduled for?",
+      "expected_pages": [],
+      "keywords": [
+        "half past two"
+      ],
+      "min_keywords": 1,
+      "quote_must_contain": "The parsley sprinkler test is scheduled for half past two."
+    },
+    {
+      "case_id": "L2-08R",
+      "title": "Unsupported contrast",
+      "kind": "refusal",
+      "question": "What time is the coriander sprinkler test scheduled for?"
+    }
+  ]
+}

@@ -40,3 +40,11 @@ The baseline uses the first BGE-M3 token vector per passage and question, CPU in
 No variant rewrites stored text, FTS input or citation offsets. A null rank means outside that candidate list. Selection is measured independently of passing the floor. All timings are elapsed milliseconds, including local inference but excluding model loading. Indexing and question costs are separate. Each local forward pass counts as a call. Token counts for embeddings and reranking include special tokens. The fake provider estimates tokens from characters.
 
 This probes one search and one optional generation, not conversation rewriting or retries. The fake provider quotes the first sentence of the first passage. Its outcomes test scoring and verification, not real model quality. A correct fake answer needs statement keywords and an original verified span containing the target (edge punctuation ignored as in the verifier). The runner checks source slices, not browser rendering. Keep real generation, browser checks and regression evaluations separate.
+
+## Long-source round (#93)
+
+Freeze rail and greenhouse for development and museum as a fresh holdout. Each has 48 or more timestamp sections, six cross-section questions, two literal controls and eight unsupported contrasts. All are original fictional logs. Unlike the first round, some relevant context is several turns away.
+
+Compare the unmodified baseline, one preceding section and two preceding sections in the embedding only. Measure full vector and lexical rank, candidate inclusion and actual selection at 20, 40 and all candidates per search. Keep D-009 fusion, six plus protected hits and D-034's 0.52 gate fixed. Separate improvements in candidate inclusion from quotation selection and from selection with the gate open. Do not select a wider pool on candidate inclusion alone.
+
+Before opening museum, choose one challenger by covered quotations selected with the gate open, then fewer unsupported gates, then smaller pool and shorter window. Keep the baseline as comparator. Report the two development sources separately. Use the same frozen comparison on the external replay. No production change on these synthetic results alone.
