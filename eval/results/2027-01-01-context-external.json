@@ -1,0 +1,93 @@
+{
+  "encoder": {
+    "tokenizer.json": "6710678b12670bc442b99edc952c4d996ae309a7020c1fa0096dd245c2faf790",
+    "model_quantized.onnx": "0826f8c1ab9edf1801db86c61919d4d108e8bfc0b809ec823ad366882ff0b77d"
+  },
+  "onnxruntime": "1.32.0",
+  "generator": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+  "llama_cpp": "0.3.38",
+  "runs": [
+    {
+      "commit": "3c241aab92f74d4934ca9e87c132528ec3828df0",
+      "dirty": false,
+      "cases_sha256": "ae93bf7e9f9f20ed",
+      "document": "NASA technical transcript sections 365-389",
+      "split": "external",
+      "source_sha256": "1c2d7db2924c8ab0526fbc1eafa8a599904ac3f9c15be1214eeadda9b744c18d",
+      "index": {
+        "baseline": {
+          "ms": 49992.17,
+          "embedding_calls": 56,
+          "embedding_tokens": 10747,
+          "local_calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0
+        },
+        "parent": {
+          "ms": 54819.63,
+          "embedding_calls": 19,
+          "embedding_tokens": 10673,
+          "local_calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0
+        }
+      },
+      "rows": [
+        {
+          "case_id": "replay",
+          "kind": "answer",
+          "arm": "baseline",
+          "gate": true,
+          "native_gate": true,
+          "best_cosine": 0.522279,
+          "selected": 6,
+          "retrieval": {
+            "ms": 70.31,
+            "embedding_calls": 1,
+            "embedding_tokens": 13,
+            "local_calls": 0,
+            "input_tokens": 0,
+            "output_tokens": 0
+          },
+          "reader": {
+            "ms": 18369.17,
+            "embedding_calls": 0,
+            "embedding_tokens": 0,
+            "local_calls": 1,
+            "input_tokens": 1724,
+            "output_tokens": 5
+          },
+          "outcome": "invalid_output",
+          "quote_selected": false
+        },
+        {
+          "case_id": "replay",
+          "kind": "answer",
+          "arm": "parent",
+          "gate": true,
+          "native_gate": false,
+          "best_cosine": 0.508682,
+          "selected": 6,
+          "retrieval": {
+            "ms": 1.72,
+            "embedding_calls": 0,
+            "embedding_tokens": 0,
+            "local_calls": 0,
+            "input_tokens": 0,
+            "output_tokens": 0
+          },
+          "reader": {
+            "ms": 22300.27,
+            "embedding_calls": 0,
+            "embedding_tokens": 0,
+            "local_calls": 1,
+            "input_tokens": 2097,
+            "output_tokens": 5
+          },
+          "outcome": "invalid_output",
+          "quote_selected": false
+        }
+      ]
+    }
+  ]
+}

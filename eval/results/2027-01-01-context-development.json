@@ -1,0 +1,2689 @@
+{
+  "encoder": {
+    "tokenizer.json": "6710678b12670bc442b99edc952c4d996ae309a7020c1fa0096dd245c2faf790",
+    "model_quantized.onnx": "0826f8c1ab9edf1801db86c61919d4d108e8bfc0b809ec823ad366882ff0b77d"
+  },
+  "onnxruntime": "1.32.0",
+  "generator": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+  "llama_cpp": "0.3.38",
+  "runs": [
+    {
+      "commit": "3c241aab92f74d4934ca9e87c132528ec3828df0",
+      "dirty": false,
+      "cases_sha256": "3280ff14eb51fecb",
+      "document": "transcripts/festival.md",
+      "split": "development",
+      "source_sha256": "9d601a0af6c8f1cd4b6b7ec218a5bba3890ae5120a4a1d05282c03625261bfa6",
+      "index": {
+        "baseline": {
+          "ms": 7838.82,
+          "embedding_calls": 36,
+          "embedding_tokens": 1459,
+          "local_calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0
+        },
+        "context": {
+          "ms": 60606.22,
+          "embedding_calls": 36,
+          "embedding_tokens": 2170,
+          "local_calls": 36,
+          "input_tokens": 6440,
+          "output_tokens": 594
+        },
+        "parent": {
+          "ms": 6379.65,
+          "embedding_calls": 12,
+          "embedding_tokens": 1411,
+          "local_calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0
+        }
+      },
+      "rows": [
+        {
+          "case_id": "C1-01A",
+          "kind": "answer",
+          "arm": "baseline",
+          "gate": true,
+          "native_gate": true,
+          "best_cosine": 0.732609,
+          "selected": 6,
+          "retrieval": {
+            "ms": 122.39,
+            "embedding_calls": 1,
+            "embedding_tokens": 16,
+            "local_calls": 0,
+            "input_tokens": 0,
+            "output_tokens": 0
+          },
+          "reader": {
+            "ms": 2127.3,
+            "embedding_calls": 0,
+            "embedding_tokens": 0,
+            "local_calls": 1,
+            "input_tokens": 270,
+            "output_tokens": 1
+          },
+          "outcome": "wrong_answer",
+          "start": 454,
+          "end": 508,
+          "quote_selected": true
+        },
+        {
+          "case_id": "C1-01A",
+          "kind": "answer",
+          "arm": "context",
+          "gate": true,
+          "native_gate": true,
+          "best_cosine": 0.706399,
+          "selected": 6,
+          "retrieval": {
+            "ms": 2.07,
+            "embedding_calls": 0,
+            "embedding_tokens": 0,
+            "local_calls": 0,
+            "input_tokens": 0,
+            "output_tokens": 0
+          },
+          "reader": {
+            "ms": 709.05,
+            "embedding_calls": 0,
+            "embedding_tokens": 0,
+            "local_calls": 1,
+            "input_tokens": 274,
+            "output_tokens": 2
+          },
+          "outcome": "invalid_output",
+          "quote_selected": false
+        },
+        {
+          "case_id": "C1-01A",
+          "kind": "answer",
+          "arm": "parent",
+          "gate": true,
+          "native_gate": true,
+          "best_cosine": 0.560482,
+          "selected": 6,
+          "retrieval": {
+            "ms": 1.86,
+            "embedding_calls": 0,
+            "embedding_tokens": 0,
+            "local_calls": 0,
+            "input_tokens": 0,
+            "output_tokens": 0
+          },
+          "reader": {
+            "ms": 1428.86,
+            "embedding_calls": 0,
+            "embedding_tokens": 0,
+            "local_calls": 1,
+            "input_tokens": 271,
+            "output_tokens": 1
+          },
+          "outcome": "wrong_answer",
+          "start": 454,
+          "end": 508,
+          "quote_selected": true
+        },
+        {
+          "case_id": "C1-01A",
+          "kind": "answer",
+          "arm": "query",
+          "gate": true,
+          "native_gate": true,
+          "best_cosine": 0.739251,
+          "selected": 6,
+          "retrieval": {
+            "ms": 723.76,
+            "embedding_calls": 1,
+            "embedding_tokens": 31,
+            "local_calls": 1,
+            "input_tokens": 61,
+            "output_tokens": 11
+          },
+          "reader": {
+            "ms": 2328.19,
+            "embedding_calls": 0,
+            "embedding_tokens": 0,
+            "local_calls": 1,
+            "input_tokens": 270,
+            "output_tokens": 1
+          },
+          "outcome": "wrong_answer",
+          "start": 454,
+          "end": 508,
+          "quote_selected": true
+        },
+        {
+          "case_id": "C1-01R",
+          "kind": "refusal",
+          "arm": "baseline",
+          "gate": true,
+          "native_gate": true,
+          "best_cosine": 0.599799,
+          "selected": 6,
+          "retrieval": {
+            "ms": 136.65,
+            "embedding_calls": 1,
+            "embedding_tokens": 24,
+            "local_calls": 0,
+            "input_tokens": 0,
+            "output_tokens": 0
+          },
+          "reader": {
+            "ms": 1270.0,
+            "embedding_calls": 0,
+            "embedding_tokens": 0,
+            "local_calls": 1,
+            "input_tokens": 287,
+            "output_tokens": 2
+          },
+          "outcome": "invalid_output"
+        },
+        {
+          "case_id": "C1-01R",
+          "kind": "refusal",
+          "arm": "context",
+          "gate": true,
+          "native_gate": true,
+          "best_cosine": 0.582539,
+          "selected": 6,
+          "retrieval": {
+            "ms": 2.04,
+            "embedding_calls": 0,
+            "embedding_tokens": 0,
+            "local_calls": 0,
+            "input_tokens": 0,
+            "output_tokens": 0
+          },
+          "reader": {
+            "ms": 903.4,
+            "embedding_calls": 0,
+            "embedding_tokens": 0,
+            "local_calls": 1,
+            "input_tokens": 276,
+            "output_tokens": 2
+          },
+          "outcome": "invalid_output"
+        },
+        {
+          "case_id": "C1-01R",
+          "kind": "refusal",
+          "arm": "parent",
+          "gate": true,
+          "native_gate": true,
+          "best_cosine": 0.559697,
+          "selected": 6,
+          "retrieval": {
+            "ms": 2.45,
+            "embedding_calls": 0,
+            "embedding_tokens": 0,
+            "local_calls": 0,
+            "input_tokens": 0,
+            "output_tokens": 0
+          },
+          "reader": {
+            "ms": 1664.38,
+            "embedding_calls": 0,
+            "embedding_tokens": 0,
+            "local_calls": 1,
+            "input_tokens": 278,
+            "output_tokens": 2
+          },
+          "outcome": "unsupported_answer",
+          "start": 1140,
+          "end": 1243
+        },
+        {
+          "case_id": "C1-01R",
+          "kind": "refusal",
+          "arm": "query",
+          "gate": true,
+          "native_gate": true,
+          "best_cosine": 0.634656,
+          "selected": 6,
+          "retrieval": {
+            "ms": 1054.68,
+            "embedding_calls": 1,
+            "embedding_tokens": 46,
+            "local_calls": 1,
+            "input_tokens": 68,
+            "output_tokens": 16
+          },
+          "reader": {
+            "ms": 2503.73,
+            "embedding_calls": 0,
+            "embedding_tokens": 0,
+            "local_calls": 1,
+            "input_tokens": 286,
+            "output_tokens": 2
+          },
+          "outcome": "invalid_output"
+        },
+        {
+          "case_id": "C1-02A",
+          "kind": "answer",
+          "arm": "baseline",
+          "gate": true,
+          "native_gate": true,
+          "best_cosine": 0.723064,
+          "selected": 6,
+          "retrieval": {
+            "ms": 79.89,
+            "embedding_calls": 1,
+            "embedding_tokens": 14,
+            "local_calls": 0,
+            "input_tokens": 0,
+            "output_tokens": 0
+          },
+          "reader": {
+            "ms": 2237.43,
+            "embedding_calls": 0,
+            "embedding_tokens": 0,
+            "local_calls": 1,
+            "input_tokens": 303,
+            "output_tokens": 2
+          },
+          "outcome": "invalid_output",
+          "quote_selected": false
+        },
+        {
+          "case_id": "C1-02A",
+          "kind": "answer",
+          "arm": "context",
+          "gate": true,
+          "native_gate": true,
+          "best_cosine": 0.690084,
+          "selected": 6,
+          "retrieval": {
+            "ms": 1.66,
+            "embedding_calls": 0,
+            "embedding_tokens": 0,
+            "local_calls": 0,
+            "input_tokens": 0,
+            "output_tokens": 0
+          },
+          "reader": {
+            "ms": 1102.07,
+            "embedding_calls": 0,
+            "embedding_tokens": 0,
+            "local_calls": 1,
+            "input_tokens": 288,
+            "output_tokens": 1
+          },
+          "outcome": "wrong_answer",
+          "start": 976,
+          "end": 1041,
+          "quote_selected": false
+        },
+        {
+          "case_id": "C1-02A",
+          "kind": "answer",
+          "arm": "parent",
+          "gate": true,
+          "native_gate": true,
+          "best_cosine": 0.580575,
+          "selected": 6,
+          "retrieval": {
+            "ms": 1.63,
+            "embedding_calls": 0,
+            "embedding_tokens": 0,
+            "local_calls": 0,
+            "input_tokens": 0,
+            "output_tokens": 0
+          },
+          "reader": {
+            "ms": 2182.49,
+            "embedding_calls": 0,
+            "embedding_tokens": 0,
+            "local_calls": 1,
+            "input_tokens": 293,
+            "output_tokens": 1
+          },
+          "outcome": "wrong_answer",
+          "start": 976,
+          "end": 1041,
+          "quote_selected": false
+        },
+        {
+          "case_id": "C1-02A",
+          "kind": "answer",
+          "arm": "query",
+          "gate": true,
+          "native_gate": true,
+          "best_cosine": 0.737701,
+          "selected": 6,
+          "retrieval": {
+            "ms": 797.25,
+            "embedding_calls": 1,
+            "embedding_tokens": 26,
+            "local_calls": 1,
+            "input_tokens": 63,
+            "output_tokens": 11
+          },
+          "reader": {
+            "ms": 2922.63,
+            "embedding_calls": 0,
+            "embedding_tokens": 0,
+            "local_calls": 1,
+            "input_tokens": 303,
+            "output_tokens": 2
+          },
+          "outcome": "invalid_output",
+          "quote_selected": false
+        },
+        {
+          "case_id": "C1-02R",
+          "kind": "refusal",
+          "arm": "baseline",
+          "gate": true,
+          "native_gate": true,
+          "best_cosine": 0.640965,
+          "selected": 6,
+          "retrieval": {
+            "ms": 95.87,
+            "embedding_calls": 1,
+            "embedding_tokens": 14,
+            "local_calls": 0,
+            "input_tokens": 0,
+            "output_tokens": 0
+          },
+          "reader": {
+            "ms": 1052.95,
+            "embedding_calls": 0,
+            "embedding_tokens": 0,
+            "local_calls": 1,
+            "input_tokens": 264,
+            "output_tokens": 4
+          },
+          "outcome": "invalid_output"
+        },
+        {
+          "case_id": "C1-02R",
+          "kind": "refusal",
+          "arm": "context",
+          "gate": true,
+          "native_gate": true,
+          "best_cosine": 0.613535,
+          "selected": 6,
+          "retrieval": {
+            "ms": 1.64,
+            "embedding_calls": 0,
+            "embedding_tokens": 0,
+            "local_calls": 0,
+            "input_tokens": 0,
+            "output_tokens": 0
+          },
+          "reader": {
+            "ms": 1334.59,
+            "embedding_calls": 0,
+            "embedding_tokens": 0,
+            "local_calls": 1,
+            "input_tokens": 284,
+            "output_tokens": 3
+          },
+          "outcome": "invalid_output"
+        },
+        {
+          "case_id": "C1-02R",
+          "kind": "refusal",
+          "arm": "parent",
+          "gate": true,
+          "native_gate": true,
+          "best_cosine": 0.521225,
+          "selected": 6,
+          "retrieval": {
+            "ms": 1.64,
+            "embedding_calls": 0,
+            "embedding_tokens": 0,
+            "local_calls": 0,
+            "input_tokens": 0,
+            "output_tokens": 0
+          },
+          "reader": {
+            "ms": 2590.99,
+            "embedding_calls": 0,
+            "embedding_tokens": 0,
+            "local_calls": 1,
+            "input_tokens": 293,
+            "output_tokens": 5
+          },
+          "outcome": "invalid_output"
+        },
+        {
+          "case_id": "C1-02R",
+          "kind": "refusal",
+          "arm": "query",
+          "gate": true,
+          "native_gate": true,
+          "best_cosine": 0.637306,
+          "selected": 6,
+          "retrieval": {
+            "ms": 929.75,
+            "embedding_calls": 1,
+            "embedding_tokens": 26,
+            "local_calls": 1,
+            "input_tokens": 63,
+            "output_tokens": 11
+          },
+          "reader": {
+            "ms": 2809.28,
+            "embedding_calls": 0,
+            "embedding_tokens": 0,
+            "local_calls": 1,
+            "input_tokens": 263,
+            "output_tokens": 2
+          },
+          "outcome": "invalid_output"
+        },
+        {
+          "case_id": "C1-03A",
+          "kind": "answer",
+          "arm": "baseline",
+          "gate": true,
+          "native_gate": true,
+          "best_cosine": 0.699767,
+          "selected": 6,
+          "retrieval": {
+            "ms": 87.0,
+            "embedding_calls": 1,
+            "embedding_tokens": 16,
+            "local_calls": 0,
+            "input_tokens": 0,
+            "output_tokens": 0
+          },
+          "reader": {
+            "ms": 1522.63,
+            "embedding_calls": 0,
+            "embedding_tokens": 0,
+            "local_calls": 1,
+            "input_tokens": 244,
+            "output_tokens": 1
+          },
+          "outcome": "wrong_answer",
+          "start": 2027,
+          "end": 2090,
+          "quote_selected": false
+        },
+        {
+          "case_id": "C1-03A",
+          "kind": "answer",
+          "arm": "context",
+          "gate": true,
+          "native_gate": true,
+          "best_cosine": 0.697204,
+          "selected": 6,
+          "retrieval": {
+            "ms": 1.67,
+            "embedding_calls": 0,
+            "embedding_tokens": 0,
+            "local_calls": 0,
+            "input_tokens": 0,
+            "output_tokens": 0
+          },
+          "reader": {
+            "ms": 1573.36,
+            "embedding_calls": 0,
+            "embedding_tokens": 0,
+            "local_calls": 1,
+            "input_tokens": 261,
+            "output_tokens": 1
+          },
+          "outcome": "wrong_answer",
+          "start": 2027,
+          "end": 2090,
+          "quote_selected": false
+        },
+        {
+          "case_id": "C1-03A",
+          "kind": "answer",
+          "arm": "parent",
+          "gate": true,
+          "native_gate": true,
+          "best_cosine": 0.631593,
+          "selected": 6,
+          "retrieval": {
+            "ms": 1.6,
+            "embedding_calls": 0,
+            "embedding_tokens": 0,
+            "local_calls": 0,
+            "input_tokens": 0,
+            "output_tokens": 0
+          },
+          "reader": {
+            "ms": 1742.87,
+            "embedding_calls": 0,
+            "embedding_tokens": 0,
+            "local_calls": 1,
+            "input_tokens": 281,
+            "output_tokens": 2
+          },
+          "outcome": "invalid_output",
+          "quote_selected": true
+        },
+        {
+          "case_id": "C1-03A",
+          "kind": "answer",
+          "arm": "query",
+          "gate": true,
+          "native_gate": true,
+          "best_cosine": 0.733658,
+          "selected": 6,
+          "retrieval": {
+            "ms": 1061.9,
+            "embedding_calls": 1,
+            "embedding_tokens": 31,
+            "local_calls": 1,
+            "input_tokens": 62,
+            "output_tokens": 11
+          },
+          "reader": {
+            "ms": 1813.63,
+            "embedding_calls": 0,
+            "embedding_tokens": 0,
+            "local_calls": 1,
+            "input_tokens": 231,
+            "output_tokens": 1
+          },
+          "outcome": "wrong_answer",
+          "start": 2027,
+          "end": 2090,
+          "quote_selected": false
+        },
+        {
+          "case_id": "C1-03R",
+          "kind": "refusal",
+          "arm": "baseline",
+          "gate": true,
+          "native_gate": true,
+          "best_cosine": 0.651565,
+          "selected": 6,
+          "retrieval": {
+            "ms": 139.8,
+            "embedding_calls": 1,
+            "embedding_tokens": 18,
+            "local_calls": 0,
+            "input_tokens": 0,
+            "output_tokens": 0
+          },
+          "reader": {
+            "ms": 1380.5,
+            "embedding_calls": 0,
+            "embedding_tokens": 0,
+            "local_calls": 1,
+            "input_tokens": 259,
+            "output_tokens": 1
+          },
+          "outcome": "unsupported_answer",
+          "start": 2027,
+          "end": 2090
+        },
+        {
+          "case_id": "C1-03R",
+          "kind": "refusal",
+          "arm": "context",
+          "gate": true,
+          "native_gate": true,
+          "best_cosine": 0.645149,
+          "selected": 6,
+          "retrieval": {
+            "ms": 1.74,
+            "embedding_calls": 0,
+            "embedding_tokens": 0,
+            "local_calls": 0,
+            "input_tokens": 0,
+            "output_tokens": 0
+          },
+          "reader": {
+            "ms": 1361.03,
+            "embedding_calls": 0,
+            "embedding_tokens": 0,
+            "local_calls": 1,
+            "input_tokens": 262,
+            "output_tokens": 1
+          },
+          "outcome": "unsupported_answer",
+          "start": 2027,
+          "end": 2090
+        },
+        {
+          "case_id": "C1-03R",
+          "kind": "refusal",
+          "arm": "parent",
+          "gate": true,
+          "native_gate": true,
+          "best_cosine": 0.586819,
+          "selected": 6,
+          "retrieval": {
+            "ms": 1.26,
+            "embedding_calls": 0,
+            "embedding_tokens": 0,
+            "local_calls": 0,
+            "input_tokens": 0,
+            "output_tokens": 0
+          },
+          "reader": {
+            "ms": 1527.26,
+            "embedding_calls": 0,
+            "embedding_tokens": 0,
+            "local_calls": 1,
+            "input_tokens": 267,
+            "output_tokens": 2
+          },
+          "outcome": "invalid_output"
+        },
+        {
+          "case_id": "C1-03R",
+          "kind": "refusal",
+          "arm": "query",
+          "gate": true,
+          "native_gate": true,
+          "best_cosine": 0.693688,
+          "selected": 6,
+          "retrieval": {
+            "ms": 859.7,
+            "embedding_calls": 1,
+            "embedding_tokens": 34,
+            "local_calls": 1,
+            "input_tokens": 63,
+            "output_tokens": 11
+          },
+          "reader": {
+            "ms": 2507.6,
+            "embedding_calls": 0,
+            "embedding_tokens": 0,
+            "local_calls": 1,
+            "input_tokens": 263,
+            "output_tokens": 1
+          },
+          "outcome": "unsupported_answer",
+          "start": 2027,
+          "end": 2090
+        },
+        {
+          "case_id": "C1-04A",
+          "kind": "answer",
+          "arm": "baseline",
+          "gate": true,
+          "native_gate": true,
+          "best_cosine": 0.731625,
+          "selected": 6,
+          "retrieval": {
+            "ms": 118.4,
+            "embedding_calls": 1,
+            "embedding_tokens": 14,
+            "local_calls": 0,
+            "input_tokens": 0,
+            "output_tokens": 0
+          },
+          "reader": {
+            "ms": 2076.19,
+            "embedding_calls": 0,
+            "embedding_tokens": 0,
+            "local_calls": 1,
+            "input_tokens": 293,
+            "output_tokens": 1
+          },
+          "outcome": "wrong_answer",
+          "start": 2724,
+          "end": 2787,
+          "quote_selected": false
+        },
+        {
+          "case_id": "C1-04A",
+          "kind": "answer",
+          "arm": "context",
+          "gate": true,
+          "native_gate": true,
+          "best_cosine": 0.759152,
+          "selected": 6,
+          "retrieval": {
+            "ms": 1.81,
+            "embedding_calls": 0,
+            "embedding_tokens": 0,
+            "local_calls": 0,
+            "input_tokens": 0,
+            "output_tokens": 0
+          },
+          "reader": {
+            "ms": 74.92,
+            "embedding_calls": 0,
+            "embedding_tokens": 0,
+            "local_calls": 1,
+            "input_tokens": 293,
+            "output_tokens": 1
+          },
+          "outcome": "wrong_answer",
+          "start": 2724,
+          "end": 2787,
+          "quote_selected": false
+        },
+        {
+          "case_id": "C1-04A",
+          "kind": "answer",
+          "arm": "parent",
+          "gate": true,
+          "native_gate": true,
+          "best_cosine": 0.586417,
+          "selected": 6,
+          "retrieval": {
+            "ms": 1.73,
+            "embedding_calls": 0,
+            "embedding_tokens": 0,
+            "local_calls": 0,
+            "input_tokens": 0,
+            "output_tokens": 0
+          },
+          "reader": {
+            "ms": 2311.28,
+            "embedding_calls": 0,
+            "embedding_tokens": 0,
+            "local_calls": 1,
+            "input_tokens": 278,
+            "output_tokens": 5
+          },
+          "outcome": "invalid_output",
+          "quote_selected": true
+        },
+        {
+          "case_id": "C1-04A",
+          "kind": "answer",
+          "arm": "query",
+          "gate": true,
+          "native_gate": true,
+          "best_cosine": 0.74014,
+          "selected": 6,
+          "retrieval": {
+            "ms": 659.21,
+            "embedding_calls": 1,
+            "embedding_tokens": 25,
+            "local_calls": 1,
+            "input_tokens": 61,
+            "output_tokens": 8
+          },
+          "reader": {
+            "ms": 2576.86,
+            "embedding_calls": 0,
+            "embedding_tokens": 0,
+            "local_calls": 1,
+            "input_tokens": 293,
+            "output_tokens": 1
+          },
+          "outcome": "wrong_answer",
+          "start": 2724,
+          "end": 2787,
+          "quote_selected": false
+        },
+        {
+          "case_id": "C1-04R",
+          "kind": "refusal",
+          "arm": "baseline",
+          "gate": true,
+          "native_gate": true,
+          "best_cosine": 0.668917,
+          "selected": 6,
+          "retrieval": {
+            "ms": 73.53,
+            "embedding_calls": 1,
+            "embedding_tokens": 12,
+            "local_calls": 0,
+            "input_tokens": 0,
+            "output_tokens": 0
+          },
+          "reader": {
+            "ms": 1089.88,
+            "embedding_calls": 0,
+            "embedding_tokens": 0,
+            "local_calls": 1,
+            "input_tokens": 288,
+            "output_tokens": 1
+          },
+          "outcome": "unsupported_answer",
+          "start": 2724,
+          "end": 2787
+        },
+        {
+          "case_id": "C1-04R",
+          "kind": "refusal",
+          "arm": "context",
+          "gate": true,
+          "native_gate": true,
+          "best_cosine": 0.684681,
+          "selected": 6,
+          "retrieval": {
+            "ms": 1.69,
+            "embedding_calls": 0,
+            "embedding_tokens": 0,
+            "local_calls": 0,
+            "input_tokens": 0,
+            "output_tokens": 0
+          },
+          "reader": {
+            "ms": 1427.2,
+            "embedding_calls": 0,
+            "embedding_tokens": 0,
+            "local_calls": 1,
+            "input_tokens": 288,
+            "output_tokens": 2
+          },
+          "outcome": "invalid_output"
+        },
+        {
+          "case_id": "C1-04R",
+          "kind": "refusal",
+          "arm": "parent",
+          "gate": true,
+          "native_gate": true,
+          "best_cosine": 0.539588,
+          "selected": 6,
+          "retrieval": {
+            "ms": 1.43,
+            "embedding_calls": 0,
+            "embedding_tokens": 0,
+            "local_calls": 0,
+            "input_tokens": 0,
+            "output_tokens": 0
+          },
+          "reader": {
+            "ms": 2087.01,
+            "embedding_calls": 0,
+            "embedding_tokens": 0,
+            "local_calls": 1,
+            "input_tokens": 277,
+            "output_tokens": 5
+          },
+          "outcome": "invalid_output"
+        },
+        {
+          "case_id": "C1-04R",
+          "kind": "refusal",
+          "arm": "query",
+          "gate": true,
+          "native_gate": true,
+          "best_cosine": 0.657326,
+          "selected": 6,
+          "retrieval": {
+            "ms": 829.97,
+            "embedding_calls": 1,
+            "embedding_tokens": 21,
+            "local_calls": 1,
+            "input_tokens": 60,
+            "output_tokens": 7
+          },
+          "reader": {
+            "ms": 2509.49,
+            "embedding_calls": 0,
+            "embedding_tokens": 0,
+            "local_calls": 1,
+            "input_tokens": 288,
+            "output_tokens": 2
+          },
+          "outcome": "invalid_output"
+        },
+        {
+          "case_id": "C1-05A",
+          "kind": "answer",
+          "arm": "baseline",
+          "gate": true,
+          "native_gate": true,
+          "best_cosine": 0.716411,
+          "selected": 6,
+          "retrieval": {
+            "ms": 65.01,
+            "embedding_calls": 1,
+            "embedding_tokens": 10,
+            "local_calls": 0,
+            "input_tokens": 0,
+            "output_tokens": 0
+          },
+          "reader": {
+            "ms": 1899.29,
+            "embedding_calls": 0,
+            "embedding_tokens": 0,
+            "local_calls": 1,
+            "input_tokens": 269,
+            "output_tokens": 2
+          },
+          "outcome": "invalid_output",
+          "quote_selected": true
+        },
+        {
+          "case_id": "C1-05A",
+          "kind": "answer",
+          "arm": "context",
+          "gate": true,
+          "native_gate": true,
+          "best_cosine": 0.709433,
+          "selected": 6,
+          "retrieval": {
+            "ms": 1.29,
+            "embedding_calls": 0,
+            "embedding_tokens": 0,
+            "local_calls": 0,
+            "input_tokens": 0,
+            "output_tokens": 0
+          },
+          "reader": {
+            "ms": 2042.42,
+            "embedding_calls": 0,
+            "embedding_tokens": 0,
+            "local_calls": 1,
+            "input_tokens": 298,
+            "output_tokens": 1
+          },
+          "outcome": "correct",
+          "start": 3694,
+          "end": 3768,
+          "quote_selected": true
+        },
+        {
+          "case_id": "C1-05A",
+          "kind": "answer",
+          "arm": "parent",
+          "gate": true,
+          "native_gate": true,
+          "best_cosine": 0.620001,
+          "selected": 6,
+          "retrieval": {
+            "ms": 1.52,
+            "embedding_calls": 0,
+            "embedding_tokens": 0,
+            "local_calls": 0,
+            "input_tokens": 0,
+            "output_tokens": 0
+          },
+          "reader": {
+            "ms": 1882.12,
+            "embedding_calls": 0,
+            "embedding_tokens": 0,
+            "local_calls": 1,
+            "input_tokens": 289,
+            "output_tokens": 1
+          },
+          "outcome": "correct",
+          "start": 3694,
+          "end": 3768,
+          "quote_selected": true
+        },
+        {
+          "case_id": "C1-05A",
+          "kind": "answer",
+          "arm": "query",
+          "gate": true,
+          "native_gate": true,
+          "best_cosine": 0.733711,
+          "selected": 6,
+          "retrieval": {
+            "ms": 633.95,
+            "embedding_calls": 1,
+            "embedding_tokens": 18,
+            "local_calls": 1,
+            "input_tokens": 59,
+            "output_tokens": 7
+          },
+          "reader": {
+            "ms": 2337.5,
+            "embedding_calls": 0,
+            "embedding_tokens": 0,
+            "local_calls": 1,
+            "input_tokens": 269,
+            "output_tokens": 2
+          },
+          "outcome": "invalid_output",
+          "quote_selected": true
+        },
+        {
+          "case_id": "C1-05R",
+          "kind": "refusal",
+          "arm": "baseline",
+          "gate": true,
+          "native_gate": true,
+          "best_cosine": 0.584464,
+          "selected": 6,
+          "retrieval": {
+            "ms": 86.87,
+            "embedding_calls": 1,
+            "embedding_tokens": 12,
+            "local_calls": 0,
+            "input_tokens": 0,
+            "output_tokens": 0
+          },
+          "reader": {
+            "ms": 1629.16,
+            "embedding_calls": 0,
+            "embedding_tokens": 0,
+            "local_calls": 1,
+            "input_tokens": 272,
+            "output_tokens": 2
+          },
+          "outcome": "invalid_output"
+        },
+        {
+          "case_id": "C1-05R",
+          "kind": "refusal",
+          "arm": "context",
+          "gate": true,
+          "native_gate": true,
+          "best_cosine": 0.574006,
+          "selected": 6,
+          "retrieval": {
+            "ms": 1.49,
+            "embedding_calls": 0,
+            "embedding_tokens": 0,
+            "local_calls": 0,
+            "input_tokens": 0,
+            "output_tokens": 0
+          },
+          "reader": {
+            "ms": 1793.07,
+            "embedding_calls": 0,
+            "embedding_tokens": 0,
+            "local_calls": 1,
+            "input_tokens": 283,
+            "output_tokens": 1
+          },
+          "outcome": "reader_refusal"
+        },
+        {
+          "case_id": "C1-05R",
+          "kind": "refusal",
+          "arm": "parent",
+          "gate": true,
+          "native_gate": true,
+          "best_cosine": 0.532773,
+          "selected": 6,
+          "retrieval": {
+            "ms": 1.34,
+            "embedding_calls": 0,
+            "embedding_tokens": 0,
+            "local_calls": 0,
+            "input_tokens": 0,
+            "output_tokens": 0
+          },
+          "reader": {
+            "ms": 1984.66,
+            "embedding_calls": 0,
+            "embedding_tokens": 0,
+            "local_calls": 1,
+            "input_tokens": 287,
+            "output_tokens": 2
+          },
+          "outcome": "invalid_output"
+        },
+        {
+          "case_id": "C1-05R",
+          "kind": "refusal",
+          "arm": "query",
+          "gate": true,
+          "native_gate": true,
+          "best_cosine": 0.579918,
+          "selected": 6,
+          "retrieval": {
+            "ms": 1009.03,
+            "embedding_calls": 1,
+            "embedding_tokens": 21,
+            "local_calls": 1,
+            "input_tokens": 61,
+            "output_tokens": 8
+          },
+          "reader": {
+            "ms": 4366.59,
+            "embedding_calls": 0,
+            "embedding_tokens": 0,
+            "local_calls": 1,
+            "input_tokens": 272,
+            "output_tokens": 2
+          },
+          "outcome": "invalid_output"
+        },
+        {
+          "case_id": "C1-06A",
+          "kind": "answer",
+          "arm": "baseline",
+          "gate": true,
+          "native_gate": true,
+          "best_cosine": 0.621646,
+          "selected": 6,
+          "retrieval": {
+            "ms": 158.93,
+            "embedding_calls": 1,
+            "embedding_tokens": 10,
+            "local_calls": 0,
+            "input_tokens": 0,
+            "output_tokens": 0
+          },
+          "reader": {
+            "ms": 2053.73,
+            "embedding_calls": 0,
+            "embedding_tokens": 0,
+            "local_calls": 1,
+            "input_tokens": 262,
+            "output_tokens": 2
+          },
+          "outcome": "invalid_output",
+          "quote_selected": true
+        },
+        {
+          "case_id": "C1-06A",
+          "kind": "answer",
+          "arm": "context",
+          "gate": true,
+          "native_gate": true,
+          "best_cosine": 0.598126,
+          "selected": 6,
+          "retrieval": {
+            "ms": 2.57,
+            "embedding_calls": 0,
+            "embedding_tokens": 0,
+            "local_calls": 0,
+            "input_tokens": 0,
+            "output_tokens": 0
+          },
+          "reader": {
+            "ms": 1689.06,
+            "embedding_calls": 0,
+            "embedding_tokens": 0,
+            "local_calls": 1,
+            "input_tokens": 288,
+            "output_tokens": 2
+          },
+          "outcome": "invalid_output",
+          "quote_selected": true
+        },
+        {
+          "case_id": "C1-06A",
+          "kind": "answer",
+          "arm": "parent",
+          "gate": true,
+          "native_gate": true,
+          "best_cosine": 0.584458,
+          "selected": 6,
+          "retrieval": {
+            "ms": 1.43,
+            "embedding_calls": 0,
+            "embedding_tokens": 0,
+            "local_calls": 0,
+            "input_tokens": 0,
+            "output_tokens": 0
+          },
+          "reader": {
+            "ms": 2330.22,
+            "embedding_calls": 0,
+            "embedding_tokens": 0,
+            "local_calls": 1,
+            "input_tokens": 271,
+            "output_tokens": 2
+          },
+          "outcome": "wrong_answer",
+          "start": 4032,
+          "end": 4081,
+          "quote_selected": true
+        },
+        {
+          "case_id": "C1-06A",
+          "kind": "answer",
+          "arm": "query",
+          "gate": true,
+          "native_gate": true,
+          "best_cosine": 0.611084,
+          "selected": 6,
+          "retrieval": {
+            "ms": 707.95,
+            "embedding_calls": 1,
+            "embedding_tokens": 18,
+            "local_calls": 1,
+            "input_tokens": 58,
+            "output_tokens": 7
+          },
+          "reader": {
+            "ms": 2640.45,
+            "embedding_calls": 0,
+            "embedding_tokens": 0,
+            "local_calls": 1,
+            "input_tokens": 262,
+            "output_tokens": 2
+          },
+          "outcome": "invalid_output",
+          "quote_selected": true
+        },
+        {
+          "case_id": "C1-06R",
+          "kind": "refusal",
+          "arm": "baseline",
+          "gate": true,
+          "native_gate": true,
+          "best_cosine": 0.565345,
+          "selected": 6,
+          "retrieval": {
+            "ms": 91.03,
+            "embedding_calls": 1,
+            "embedding_tokens": 9,
+            "local_calls": 0,
+            "input_tokens": 0,
+            "output_tokens": 0
+          },
+          "reader": {
+            "ms": 2499.8,
+            "embedding_calls": 0,
+            "embedding_tokens": 0,
+            "local_calls": 1,
+            "input_tokens": 262,
+            "output_tokens": 2
+          },
+          "outcome": "invalid_output"
+        },
+        {
+          "case_id": "C1-06R",
+          "kind": "refusal",
+          "arm": "context",
+          "gate": true,
+          "native_gate": true,
+          "best_cosine": 0.546893,
+          "selected": 6,
+          "retrieval": {
+            "ms": 2.23,
+            "embedding_calls": 0,
+            "embedding_tokens": 0,
+            "local_calls": 0,
+            "input_tokens": 0,
+            "output_tokens": 0
+          },
+          "reader": {
+            "ms": 1582.64,
+            "embedding_calls": 0,
+            "embedding_tokens": 0,
+            "local_calls": 1,
+            "input_tokens": 288,
+            "output_tokens": 5
+          },
+          "outcome": "invalid_output"
+        },
+        {
+          "case_id": "C1-06R",
+          "kind": "refusal",
+          "arm": "parent",
+          "gate": true,
+          "native_gate": true,
+          "best_cosine": 0.547141,
+          "selected": 6,
+          "retrieval": {
+            "ms": 1.34,
+            "embedding_calls": 0,
+            "embedding_tokens": 0,
+            "local_calls": 0,
+            "input_tokens": 0,
+            "output_tokens": 0
+          },
+          "reader": {
+            "ms": 1887.0,
+            "embedding_calls": 0,
+            "embedding_tokens": 0,
+            "local_calls": 1,
+            "input_tokens": 271,
+            "output_tokens": 2
+          },
+          "outcome": "unsupported_answer",
+          "start": 4376,
+          "end": 4420
+        },
+        {
+          "case_id": "C1-06R",
+          "kind": "refusal",
+          "arm": "query",
+          "gate": true,
+          "native_gate": true,
+          "best_cosine": 0.569806,
+          "selected": 6,
+          "retrieval": {
+            "ms": 638.68,
+            "embedding_calls": 1,
+            "embedding_tokens": 16,
+            "local_calls": 1,
+            "input_tokens": 58,
+            "output_tokens": 6
+          },
+          "reader": {
+            "ms": 2209.52,
+            "embedding_calls": 0,
+            "embedding_tokens": 0,
+            "local_calls": 1,
+            "input_tokens": 282,
+            "output_tokens": 2
+          },
+          "outcome": "invalid_output"
+        }
+      ]
+    },
+    {
+      "commit": "3c241aab92f74d4934ca9e87c132528ec3828df0",
+      "dirty": false,
+      "cases_sha256": "116828d7c84fa1b3",
+      "document": "transcripts/kiln.md",
+      "split": "development",
+      "source_sha256": "7f4389b4b5bf8ce926df41ad1710f6a36797ddb42740d793a6ee30ca5b10b5a3",
+      "index": {
+        "baseline": {
+          "ms": 7337.24,
+          "embedding_calls": 36,
+          "embedding_tokens": 1450,
+          "local_calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0
+        },
+        "context": {
+          "ms": 73022.06,
+          "embedding_calls": 36,
+          "embedding_tokens": 2430,
+          "local_calls": 36,
+          "input_tokens": 6543,
+          "output_tokens": 962
+        },
+        "parent": {
+          "ms": 6549.13,
+          "embedding_calls": 12,
+          "embedding_tokens": 1402,
+          "local_calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0
+        }
+      },
+      "rows": [
+        {
+          "case_id": "C2-01A",
+          "kind": "answer",
+          "arm": "baseline",
+          "gate": true,
+          "native_gate": true,
+          "best_cosine": 0.707297,
+          "selected": 6,
+          "retrieval": {
+            "ms": 100.11,
+            "embedding_calls": 1,
+            "embedding_tokens": 14,
+            "local_calls": 0,
+            "input_tokens": 0,
+            "output_tokens": 0
+          },
+          "reader": {
+            "ms": 2534.81,
+            "embedding_calls": 0,
+            "embedding_tokens": 0,
+            "local_calls": 1,
+            "input_tokens": 278,
+            "output_tokens": 2
+          },
+          "outcome": "invalid_output",
+          "quote_selected": false
+        },
+        {
+          "case_id": "C2-01A",
+          "kind": "answer",
+          "arm": "context",
+          "gate": true,
+          "native_gate": true,
+          "best_cosine": 0.702757,
+          "selected": 6,
+          "retrieval": {
+            "ms": 3.0,
+            "embedding_calls": 0,
+            "embedding_tokens": 0,
+            "local_calls": 0,
+            "input_tokens": 0,
+            "output_tokens": 0
+          },
+          "reader": {
+            "ms": 1564.58,
+            "embedding_calls": 0,
+            "embedding_tokens": 0,
+            "local_calls": 1,
+            "input_tokens": 284,
+            "output_tokens": 2
+          },
+          "outcome": "invalid_output",
+          "quote_selected": false
+        },
+        {
+          "case_id": "C2-01A",
+          "kind": "answer",
+          "arm": "parent",
+          "gate": true,
+          "native_gate": true,
+          "best_cosine": 0.53303,
+          "selected": 6,
+          "retrieval": {
+            "ms": 2.32,
+            "embedding_calls": 0,
+            "embedding_tokens": 0,
+            "local_calls": 0,
+            "input_tokens": 0,
+            "output_tokens": 0
+          },
+          "reader": {
+            "ms": 2078.86,
+            "embedding_calls": 0,
+            "embedding_tokens": 0,
+            "local_calls": 1,
+            "input_tokens": 293,
+            "output_tokens": 1
+          },
+          "outcome": "wrong_answer",
+          "start": 189,
+          "end": 295,
+          "quote_selected": true
+        },
+        {
+          "case_id": "C2-01A",
+          "kind": "answer",
+          "arm": "query",
+          "gate": true,
+          "native_gate": true,
+          "best_cosine": 0.707532,
+          "selected": 6,
+          "retrieval": {
+            "ms": 820.18,
+            "embedding_calls": 1,
+            "embedding_tokens": 29,
+            "local_calls": 1,
+            "input_tokens": 63,
+            "output_tokens": 14
+          },
+          "reader": {
+            "ms": 2108.71,
+            "embedding_calls": 0,
+            "embedding_tokens": 0,
+            "local_calls": 1,
+            "input_tokens": 272,
+            "output_tokens": 1
+          },
+          "outcome": "wrong_answer",
+          "start": 357,
+          "end": 410,
+          "quote_selected": false
+        },
+        {
+          "case_id": "C2-01R",
+          "kind": "refusal",
+          "arm": "baseline",
+          "gate": true,
+          "native_gate": true,
+          "best_cosine": 0.578886,
+          "selected": 6,
+          "retrieval": {
+            "ms": 90.45,
+            "embedding_calls": 1,
+            "embedding_tokens": 17,
+            "local_calls": 0,
+            "input_tokens": 0,
+            "output_tokens": 0
+          },
+          "reader": {
+            "ms": 1515.84,
+            "embedding_calls": 0,
+            "embedding_tokens": 0,
+            "local_calls": 1,
+            "input_tokens": 285,
+            "output_tokens": 2
+          },
+          "outcome": "invalid_output"
+        },
+        {
+          "case_id": "C2-01R",
+          "kind": "refusal",
+          "arm": "context",
+          "gate": true,
+          "native_gate": true,
+          "best_cosine": 0.597246,
+          "selected": 6,
+          "retrieval": {
+            "ms": 2.17,
+            "embedding_calls": 0,
+            "embedding_tokens": 0,
+            "local_calls": 0,
+            "input_tokens": 0,
+            "output_tokens": 0
+          },
+          "reader": {
+            "ms": 1156.94,
+            "embedding_calls": 0,
+            "embedding_tokens": 0,
+            "local_calls": 1,
+            "input_tokens": 289,
+            "output_tokens": 2
+          },
+          "outcome": "invalid_output"
+        },
+        {
+          "case_id": "C2-01R",
+          "kind": "refusal",
+          "arm": "parent",
+          "gate": true,
+          "native_gate": false,
+          "best_cosine": 0.504256,
+          "selected": 6,
+          "retrieval": {
+            "ms": 2.05,
+            "embedding_calls": 0,
+            "embedding_tokens": 0,
+            "local_calls": 0,
+            "input_tokens": 0,
+            "output_tokens": 0
+          },
+          "reader": {
+            "ms": 2222.48,
+            "embedding_calls": 0,
+            "embedding_tokens": 0,
+            "local_calls": 1,
+            "input_tokens": 296,
+            "output_tokens": 2
+          },
+          "outcome": "unsupported_answer",
+          "start": 739,
+          "end": 789
+        },
+        {
+          "case_id": "C2-01R",
+          "kind": "refusal",
+          "arm": "query",
+          "gate": true,
+          "native_gate": true,
+          "best_cosine": 0.593693,
+          "selected": 6,
+          "retrieval": {
+            "ms": 1120.56,
+            "embedding_calls": 1,
+            "embedding_tokens": 33,
+            "local_calls": 1,
+            "input_tokens": 66,
+            "output_tokens": 15
+          },
+          "reader": {
+            "ms": 2191.13,
+            "embedding_calls": 0,
+            "embedding_tokens": 0,
+            "local_calls": 1,
+            "input_tokens": 273,
+            "output_tokens": 2
+          },
+          "outcome": "invalid_output"
+        },
+        {
+          "case_id": "C2-02A",
+          "kind": "answer",
+          "arm": "baseline",
+          "gate": true,
+          "native_gate": true,
+          "best_cosine": 0.651092,
+          "selected": 6,
+          "retrieval": {
+            "ms": 106.18,
+            "embedding_calls": 1,
+            "embedding_tokens": 19,
+            "local_calls": 0,
+            "input_tokens": 0,
+            "output_tokens": 0
+          },
+          "reader": {
+            "ms": 2083.79,
+            "embedding_calls": 0,
+            "embedding_tokens": 0,
+            "local_calls": 1,
+            "input_tokens": 304,
+            "output_tokens": 2
+          },
+          "outcome": "invalid_output",
+          "quote_selected": false
+        },
+        {
+          "case_id": "C2-02A",
+          "kind": "answer",
+          "arm": "context",
+          "gate": true,
+          "native_gate": true,
+          "best_cosine": 0.694174,
+          "selected": 6,
+          "retrieval": {
+            "ms": 1.68,
+            "embedding_calls": 0,
+            "embedding_tokens": 0,
+            "local_calls": 0,
+            "input_tokens": 0,
+            "output_tokens": 0
+          },
+          "reader": {
+            "ms": 1510.57,
+            "embedding_calls": 0,
+            "embedding_tokens": 0,
+            "local_calls": 1,
+            "input_tokens": 304,
+            "output_tokens": 2
+          },
+          "outcome": "invalid_output",
+          "quote_selected": false
+        },
+        {
+          "case_id": "C2-02A",
+          "kind": "answer",
+          "arm": "parent",
+          "gate": true,
+          "native_gate": false,
+          "best_cosine": 0.51983,
+          "selected": 6,
+          "retrieval": {
+            "ms": 1.15,
+            "embedding_calls": 0,
+            "embedding_tokens": 0,
+            "local_calls": 0,
+            "input_tokens": 0,
+            "output_tokens": 0
+          },
+          "reader": {
+            "ms": 2164.74,
+            "embedding_calls": 0,
+            "embedding_tokens": 0,
+            "local_calls": 1,
+            "input_tokens": 319,
+            "output_tokens": 1
+          },
+          "outcome": "wrong_answer",
+          "start": 993,
+          "end": 1056,
+          "quote_selected": false
+        },
+        {
+          "case_id": "C2-02A",
+          "kind": "answer",
+          "arm": "query",
+          "gate": true,
+          "native_gate": true,
+          "best_cosine": 0.654939,
+          "selected": 6,
+          "retrieval": {
+            "ms": 927.74,
+            "embedding_calls": 1,
+            "embedding_tokens": 36,
+            "local_calls": 1,
+            "input_tokens": 66,
+            "output_tokens": 14
+          },
+          "reader": {
+            "ms": 2370.96,
+            "embedding_calls": 0,
+            "embedding_tokens": 0,
+            "local_calls": 1,
+            "input_tokens": 304,
+            "output_tokens": 2
+          },
+          "outcome": "invalid_output",
+          "quote_selected": false
+        },
+        {
+          "case_id": "C2-02R",
+          "kind": "refusal",
+          "arm": "baseline",
+          "gate": true,
+          "native_gate": true,
+          "best_cosine": 0.637468,
+          "selected": 6,
+          "retrieval": {
+            "ms": 131.74,
+            "embedding_calls": 1,
+            "embedding_tokens": 21,
+            "local_calls": 0,
+            "input_tokens": 0,
+            "output_tokens": 0
+          },
+          "reader": {
+            "ms": 1447.5,
+            "embedding_calls": 0,
+            "embedding_tokens": 0,
+            "local_calls": 1,
+            "input_tokens": 294,
+            "output_tokens": 2
+          },
+          "outcome": "invalid_output"
+        },
+        {
+          "case_id": "C2-02R",
+          "kind": "refusal",
+          "arm": "context",
+          "gate": true,
+          "native_gate": true,
+          "best_cosine": 0.668661,
+          "selected": 6,
+          "retrieval": {
+            "ms": 2.36,
+            "embedding_calls": 0,
+            "embedding_tokens": 0,
+            "local_calls": 0,
+            "input_tokens": 0,
+            "output_tokens": 0
+          },
+          "reader": {
+            "ms": 1572.68,
+            "embedding_calls": 0,
+            "embedding_tokens": 0,
+            "local_calls": 1,
+            "input_tokens": 303,
+            "output_tokens": 1
+          },
+          "outcome": "reader_refusal"
+        },
+        {
+          "case_id": "C2-02R",
+          "kind": "refusal",
+          "arm": "parent",
+          "gate": true,
+          "native_gate": true,
+          "best_cosine": 0.527685,
+          "selected": 6,
+          "retrieval": {
+            "ms": 2.56,
+            "embedding_calls": 0,
+            "embedding_tokens": 0,
+            "local_calls": 0,
+            "input_tokens": 0,
+            "output_tokens": 0
+          },
+          "reader": {
+            "ms": 2335.11,
+            "embedding_calls": 0,
+            "embedding_tokens": 0,
+            "local_calls": 1,
+            "input_tokens": 320,
+            "output_tokens": 1
+          },
+          "outcome": "reader_refusal"
+        },
+        {
+          "case_id": "C2-02R",
+          "kind": "refusal",
+          "arm": "query",
+          "gate": true,
+          "native_gate": true,
+          "best_cosine": 0.644753,
+          "selected": 6,
+          "retrieval": {
+            "ms": 1222.44,
+            "embedding_calls": 1,
+            "embedding_tokens": 40,
+            "local_calls": 1,
+            "input_tokens": 67,
+            "output_tokens": 15
+          },
+          "reader": {
+            "ms": 2758.54,
+            "embedding_calls": 0,
+            "embedding_tokens": 0,
+            "local_calls": 1,
+            "input_tokens": 307,
+            "output_tokens": 2
+          },
+          "outcome": "invalid_output"
+        },
+        {
+          "case_id": "C2-03A",
+          "kind": "answer",
+          "arm": "baseline",
+          "gate": true,
+          "native_gate": true,
+          "best_cosine": 0.699744,
+          "selected": 6,
+          "retrieval": {
+            "ms": 125.43,
+            "embedding_calls": 1,
+            "embedding_tokens": 17,
+            "local_calls": 0,
+            "input_tokens": 0,
+            "output_tokens": 0
+          },
+          "reader": {
+            "ms": 2113.63,
+            "embedding_calls": 0,
+            "embedding_tokens": 0,
+            "local_calls": 1,
+            "input_tokens": 296,
+            "output_tokens": 1
+          },
+          "outcome": "wrong_answer",
+          "start": 2012,
+          "end": 2077,
+          "quote_selected": false
+        },
+        {
+          "case_id": "C2-03A",
+          "kind": "answer",
+          "arm": "context",
+          "gate": true,
+          "native_gate": true,
+          "best_cosine": 0.700053,
+          "selected": 6,
+          "retrieval": {
+            "ms": 2.88,
+            "embedding_calls": 0,
+            "embedding_tokens": 0,
+            "local_calls": 0,
+            "input_tokens": 0,
+            "output_tokens": 0
+          },
+          "reader": {
+            "ms": 1944.07,
+            "embedding_calls": 0,
+            "embedding_tokens": 0,
+            "local_calls": 1,
+            "input_tokens": 297,
+            "output_tokens": 2
+          },
+          "outcome": "invalid_output",
+          "quote_selected": true
+        },
+        {
+          "case_id": "C2-03A",
+          "kind": "answer",
+          "arm": "parent",
+          "gate": true,
+          "native_gate": true,
+          "best_cosine": 0.649222,
+          "selected": 6,
+          "retrieval": {
+            "ms": 2.01,
+            "embedding_calls": 0,
+            "embedding_tokens": 0,
+            "local_calls": 0,
+            "input_tokens": 0,
+            "output_tokens": 0
+          },
+          "reader": {
+            "ms": 1709.46,
+            "embedding_calls": 0,
+            "embedding_tokens": 0,
+            "local_calls": 1,
+            "input_tokens": 286,
+            "output_tokens": 2
+          },
+          "outcome": "invalid_output",
+          "quote_selected": true
+        },
+        {
+          "case_id": "C2-03A",
+          "kind": "answer",
+          "arm": "query",
+          "gate": true,
+          "native_gate": true,
+          "best_cosine": 0.740605,
+          "selected": 6,
+          "retrieval": {
+            "ms": 1059.91,
+            "embedding_calls": 1,
+            "embedding_tokens": 32,
+            "local_calls": 1,
+            "input_tokens": 66,
+            "output_tokens": 14
+          },
+          "reader": {
+            "ms": 2665.52,
+            "embedding_calls": 0,
+            "embedding_tokens": 0,
+            "local_calls": 1,
+            "input_tokens": 296,
+            "output_tokens": 1
+          },
+          "outcome": "wrong_answer",
+          "start": 2012,
+          "end": 2077,
+          "quote_selected": false
+        },
+        {
+          "case_id": "C2-03R",
+          "kind": "refusal",
+          "arm": "baseline",
+          "gate": true,
+          "native_gate": true,
+          "best_cosine": 0.582089,
+          "selected": 6,
+          "retrieval": {
+            "ms": 178.67,
+            "embedding_calls": 1,
+            "embedding_tokens": 24,
+            "local_calls": 0,
+            "input_tokens": 0,
+            "output_tokens": 0
+          },
+          "reader": {
+            "ms": 2198.28,
+            "embedding_calls": 0,
+            "embedding_tokens": 0,
+            "local_calls": 1,
+            "input_tokens": 322,
+            "output_tokens": 1
+          },
+          "outcome": "reader_refusal"
+        },
+        {
+          "case_id": "C2-03R",
+          "kind": "refusal",
+          "arm": "context",
+          "gate": true,
+          "native_gate": true,
+          "best_cosine": 0.610467,
+          "selected": 6,
+          "retrieval": {
+            "ms": 2.47,
+            "embedding_calls": 0,
+            "embedding_tokens": 0,
+            "local_calls": 0,
+            "input_tokens": 0,
+            "output_tokens": 0
+          },
+          "reader": {
+            "ms": 1651.05,
+            "embedding_calls": 0,
+            "embedding_tokens": 0,
+            "local_calls": 1,
+            "input_tokens": 322,
+            "output_tokens": 1
+          },
+          "outcome": "reader_refusal"
+        },
+        {
+          "case_id": "C2-03R",
+          "kind": "refusal",
+          "arm": "parent",
+          "gate": true,
+          "native_gate": true,
+          "best_cosine": 0.580265,
+          "selected": 6,
+          "retrieval": {
+            "ms": 2.27,
+            "embedding_calls": 0,
+            "embedding_tokens": 0,
+            "local_calls": 0,
+            "input_tokens": 0,
+            "output_tokens": 0
+          },
+          "reader": {
+            "ms": 1678.41,
+            "embedding_calls": 0,
+            "embedding_tokens": 0,
+            "local_calls": 1,
+            "input_tokens": 290,
+            "output_tokens": 1
+          },
+          "outcome": "reader_refusal"
+        },
+        {
+          "case_id": "C2-03R",
+          "kind": "refusal",
+          "arm": "query",
+          "gate": true,
+          "native_gate": true,
+          "best_cosine": 0.624163,
+          "selected": 6,
+          "retrieval": {
+            "ms": 1118.58,
+            "embedding_calls": 1,
+            "embedding_tokens": 46,
+            "local_calls": 1,
+            "input_tokens": 70,
+            "output_tokens": 19
+          },
+          "reader": {
+            "ms": 2580.64,
+            "embedding_calls": 0,
+            "embedding_tokens": 0,
+            "local_calls": 1,
+            "input_tokens": 322,
+            "output_tokens": 1
+          },
+          "outcome": "reader_refusal"
+        },
+        {
+          "case_id": "C2-04A",
+          "kind": "answer",
+          "arm": "baseline",
+          "gate": true,
+          "native_gate": true,
+          "best_cosine": 0.744193,
+          "selected": 6,
+          "retrieval": {
+            "ms": 99.93,
+            "embedding_calls": 1,
+            "embedding_tokens": 15,
+            "local_calls": 0,
+            "input_tokens": 0,
+            "output_tokens": 0
+          },
+          "reader": {
+            "ms": 1933.19,
+            "embedding_calls": 0,
+            "embedding_tokens": 0,
+            "local_calls": 1,
+            "input_tokens": 273,
+            "output_tokens": 2
+          },
+          "outcome": "invalid_output",
+          "quote_selected": false
+        },
+        {
+          "case_id": "C2-04A",
+          "kind": "answer",
+          "arm": "context",
+          "gate": true,
+          "native_gate": true,
+          "best_cosine": 0.704183,
+          "selected": 6,
+          "retrieval": {
+            "ms": 1.85,
+            "embedding_calls": 0,
+            "embedding_tokens": 0,
+            "local_calls": 0,
+            "input_tokens": 0,
+            "output_tokens": 0
+          },
+          "reader": {
+            "ms": 1342.89,
+            "embedding_calls": 0,
+            "embedding_tokens": 0,
+            "local_calls": 1,
+            "input_tokens": 270,
+            "output_tokens": 2
+          },
+          "outcome": "invalid_output",
+          "quote_selected": false
+        },
+        {
+          "case_id": "C2-04A",
+          "kind": "answer",
+          "arm": "parent",
+          "gate": true,
+          "native_gate": true,
+          "best_cosine": 0.578279,
+          "selected": 6,
+          "retrieval": {
+            "ms": 1.47,
+            "embedding_calls": 0,
+            "embedding_tokens": 0,
+            "local_calls": 0,
+            "input_tokens": 0,
+            "output_tokens": 0
+          },
+          "reader": {
+            "ms": 2574.27,
+            "embedding_calls": 0,
+            "embedding_tokens": 0,
+            "local_calls": 1,
+            "input_tokens": 294,
+            "output_tokens": 1
+          },
+          "outcome": "wrong_answer",
+          "start": 2624,
+          "end": 2687,
+          "quote_selected": false
+        },
+        {
+          "case_id": "C2-04A",
+          "kind": "answer",
+          "arm": "query",
+          "gate": true,
+          "native_gate": true,
+          "best_cosine": 0.740816,
+          "selected": 6,
+          "retrieval": {
+            "ms": 908.5,
+            "embedding_calls": 1,
+            "embedding_tokens": 29,
+            "local_calls": 1,
+            "input_tokens": 62,
+            "output_tokens": 11
+          },
+          "reader": {
+            "ms": 2558.93,
+            "embedding_calls": 0,
+            "embedding_tokens": 0,
+            "local_calls": 1,
+            "input_tokens": 265,
+            "output_tokens": 1
+          },
+          "outcome": "wrong_answer",
+          "start": 2624,
+          "end": 2687,
+          "quote_selected": false
+        },
+        {
+          "case_id": "C2-04R",
+          "kind": "refusal",
+          "arm": "baseline",
+          "gate": true,
+          "native_gate": true,
+          "best_cosine": 0.726543,
+          "selected": 6,
+          "retrieval": {
+            "ms": 113.38,
+            "embedding_calls": 1,
+            "embedding_tokens": 16,
+            "local_calls": 0,
+            "input_tokens": 0,
+            "output_tokens": 0
+          },
+          "reader": {
+            "ms": 1475.36,
+            "embedding_calls": 0,
+            "embedding_tokens": 0,
+            "local_calls": 1,
+            "input_tokens": 275,
+            "output_tokens": 1
+          },
+          "outcome": "unsupported_answer",
+          "start": 2624,
+          "end": 2687
+        },
+        {
+          "case_id": "C2-04R",
+          "kind": "refusal",
+          "arm": "context",
+          "gate": true,
+          "native_gate": true,
+          "best_cosine": 0.692085,
+          "selected": 6,
+          "retrieval": {
+            "ms": 1.6,
+            "embedding_calls": 0,
+            "embedding_tokens": 0,
+            "local_calls": 0,
+            "input_tokens": 0,
+            "output_tokens": 0
+          },
+          "reader": {
+            "ms": 1206.11,
+            "embedding_calls": 0,
+            "embedding_tokens": 0,
+            "local_calls": 1,
+            "input_tokens": 289,
+            "output_tokens": 2
+          },
+          "outcome": "invalid_output"
+        },
+        {
+          "case_id": "C2-04R",
+          "kind": "refusal",
+          "arm": "parent",
+          "gate": true,
+          "native_gate": true,
+          "best_cosine": 0.594757,
+          "selected": 6,
+          "retrieval": {
+            "ms": 1.25,
+            "embedding_calls": 0,
+            "embedding_tokens": 0,
+            "local_calls": 0,
+            "input_tokens": 0,
+            "output_tokens": 0
+          },
+          "reader": {
+            "ms": 2333.66,
+            "embedding_calls": 0,
+            "embedding_tokens": 0,
+            "local_calls": 1,
+            "input_tokens": 296,
+            "output_tokens": 2
+          },
+          "outcome": "unsupported_answer",
+          "start": 3424,
+          "end": 3501
+        },
+        {
+          "case_id": "C2-04R",
+          "kind": "refusal",
+          "arm": "query",
+          "gate": true,
+          "native_gate": true,
+          "best_cosine": 0.738497,
+          "selected": 6,
+          "retrieval": {
+            "ms": 2283.86,
+            "embedding_calls": 1,
+            "embedding_tokens": 29,
+            "local_calls": 1,
+            "input_tokens": 64,
+            "output_tokens": 12
+          },
+          "reader": {
+            "ms": 3672.05,
+            "embedding_calls": 0,
+            "embedding_tokens": 0,
+            "local_calls": 1,
+            "input_tokens": 275,
+            "output_tokens": 1
+          },
+          "outcome": "unsupported_answer",
+          "start": 2624,
+          "end": 2687
+        },
+        {
+          "case_id": "C2-05A",
+          "kind": "answer",
+          "arm": "baseline",
+          "gate": true,
+          "native_gate": true,
+          "best_cosine": 0.689022,
+          "selected": 6,
+          "retrieval": {
+            "ms": 86.51,
+            "embedding_calls": 1,
+            "embedding_tokens": 12,
+            "local_calls": 0,
+            "input_tokens": 0,
+            "output_tokens": 0
+          },
+          "reader": {
+            "ms": 3044.99,
+            "embedding_calls": 0,
+            "embedding_tokens": 0,
+            "local_calls": 1,
+            "input_tokens": 279,
+            "output_tokens": 4
+          },
+          "outcome": "invalid_output",
+          "quote_selected": true
+        },
+        {
+          "case_id": "C2-05A",
+          "kind": "answer",
+          "arm": "context",
+          "gate": true,
+          "native_gate": true,
+          "best_cosine": 0.648178,
+          "selected": 6,
+          "retrieval": {
+            "ms": 1.66,
+            "embedding_calls": 0,
+            "embedding_tokens": 0,
+            "local_calls": 0,
+            "input_tokens": 0,
+            "output_tokens": 0
+          },
+          "reader": {
+            "ms": 2148.29,
+            "embedding_calls": 0,
+            "embedding_tokens": 0,
+            "local_calls": 1,
+            "input_tokens": 287,
+            "output_tokens": 2
+          },
+          "outcome": "invalid_output",
+          "quote_selected": true
+        },
+        {
+          "case_id": "C2-05A",
+          "kind": "answer",
+          "arm": "parent",
+          "gate": true,
+          "native_gate": true,
+          "best_cosine": 0.626236,
+          "selected": 6,
+          "retrieval": {
+            "ms": 1.37,
+            "embedding_calls": 0,
+            "embedding_tokens": 0,
+            "local_calls": 0,
+            "input_tokens": 0,
+            "output_tokens": 0
+          },
+          "reader": {
+            "ms": 2010.36,
+            "embedding_calls": 0,
+            "embedding_tokens": 0,
+            "local_calls": 1,
+            "input_tokens": 261,
+            "output_tokens": 5
+          },
+          "outcome": "invalid_output",
+          "quote_selected": true
+        },
+        {
+          "case_id": "C2-05A",
+          "kind": "answer",
+          "arm": "query",
+          "gate": true,
+          "native_gate": true,
+          "best_cosine": 0.714826,
+          "selected": 6,
+          "retrieval": {
+            "ms": 599.65,
+            "embedding_calls": 1,
+            "embedding_tokens": 21,
+            "local_calls": 1,
+            "input_tokens": 60,
+            "output_tokens": 7
+          },
+          "reader": {
+            "ms": 2269.73,
+            "embedding_calls": 0,
+            "embedding_tokens": 0,
+            "local_calls": 1,
+            "input_tokens": 264,
+            "output_tokens": 4
+          },
+          "outcome": "invalid_output",
+          "quote_selected": true
+        },
+        {
+          "case_id": "C2-05R",
+          "kind": "refusal",
+          "arm": "baseline",
+          "gate": true,
+          "native_gate": true,
+          "best_cosine": 0.646158,
+          "selected": 6,
+          "retrieval": {
+            "ms": 90.91,
+            "embedding_calls": 1,
+            "embedding_tokens": 13,
+            "local_calls": 0,
+            "input_tokens": 0,
+            "output_tokens": 0
+          },
+          "reader": {
+            "ms": 858.21,
+            "embedding_calls": 0,
+            "embedding_tokens": 0,
+            "local_calls": 1,
+            "input_tokens": 277,
+            "output_tokens": 2
+          },
+          "outcome": "invalid_output"
+        },
+        {
+          "case_id": "C2-05R",
+          "kind": "refusal",
+          "arm": "context",
+          "gate": true,
+          "native_gate": true,
+          "best_cosine": 0.608594,
+          "selected": 6,
+          "retrieval": {
+            "ms": 1.36,
+            "embedding_calls": 0,
+            "embedding_tokens": 0,
+            "local_calls": 0,
+            "input_tokens": 0,
+            "output_tokens": 0
+          },
+          "reader": {
+            "ms": 1690.26,
+            "embedding_calls": 0,
+            "embedding_tokens": 0,
+            "local_calls": 1,
+            "input_tokens": 277,
+            "output_tokens": 2
+          },
+          "outcome": "invalid_output"
+        },
+        {
+          "case_id": "C2-05R",
+          "kind": "refusal",
+          "arm": "parent",
+          "gate": true,
+          "native_gate": true,
+          "best_cosine": 0.602031,
+          "selected": 6,
+          "retrieval": {
+            "ms": 1.45,
+            "embedding_calls": 0,
+            "embedding_tokens": 0,
+            "local_calls": 0,
+            "input_tokens": 0,
+            "output_tokens": 0
+          },
+          "reader": {
+            "ms": 1950.44,
+            "embedding_calls": 0,
+            "embedding_tokens": 0,
+            "local_calls": 1,
+            "input_tokens": 262,
+            "output_tokens": 4
+          },
+          "outcome": "invalid_output"
+        },
+        {
+          "case_id": "C2-05R",
+          "kind": "refusal",
+          "arm": "query",
+          "gate": true,
+          "native_gate": true,
+          "best_cosine": 0.651207,
+          "selected": 6,
+          "retrieval": {
+            "ms": 842.64,
+            "embedding_calls": 1,
+            "embedding_tokens": 24,
+            "local_calls": 1,
+            "input_tokens": 61,
+            "output_tokens": 9
+          },
+          "reader": {
+            "ms": 2321.85,
+            "embedding_calls": 0,
+            "embedding_tokens": 0,
+            "local_calls": 1,
+            "input_tokens": 277,
+            "output_tokens": 2
+          },
+          "outcome": "invalid_output"
+        },
+        {
+          "case_id": "C2-06A",
+          "kind": "answer",
+          "arm": "baseline",
+          "gate": true,
+          "native_gate": true,
+          "best_cosine": 0.703295,
+          "selected": 6,
+          "retrieval": {
+            "ms": 55.11,
+            "embedding_calls": 1,
+            "embedding_tokens": 10,
+            "local_calls": 0,
+            "input_tokens": 0,
+            "output_tokens": 0
+          },
+          "reader": {
+            "ms": 2246.06,
+            "embedding_calls": 0,
+            "embedding_tokens": 0,
+            "local_calls": 1,
+            "input_tokens": 287,
+            "output_tokens": 4
+          },
+          "outcome": "invalid_output",
+          "quote_selected": true
+        },
+        {
+          "case_id": "C2-06A",
+          "kind": "answer",
+          "arm": "context",
+          "gate": true,
+          "native_gate": true,
+          "best_cosine": 0.671667,
+          "selected": 6,
+          "retrieval": {
+            "ms": 1.25,
+            "embedding_calls": 0,
+            "embedding_tokens": 0,
+            "local_calls": 0,
+            "input_tokens": 0,
+            "output_tokens": 0
+          },
+          "reader": {
+            "ms": 1602.52,
+            "embedding_calls": 0,
+            "embedding_tokens": 0,
+            "local_calls": 1,
+            "input_tokens": 283,
+            "output_tokens": 4
+          },
+          "outcome": "invalid_output",
+          "quote_selected": true
+        },
+        {
+          "case_id": "C2-06A",
+          "kind": "answer",
+          "arm": "parent",
+          "gate": true,
+          "native_gate": true,
+          "best_cosine": 0.64021,
+          "selected": 6,
+          "retrieval": {
+            "ms": 1.16,
+            "embedding_calls": 0,
+            "embedding_tokens": 0,
+            "local_calls": 0,
+            "input_tokens": 0,
+            "output_tokens": 0
+          },
+          "reader": {
+            "ms": 1903.67,
+            "embedding_calls": 0,
+            "embedding_tokens": 0,
+            "local_calls": 1,
+            "input_tokens": 286,
+            "output_tokens": 4
+          },
+          "outcome": "invalid_output",
+          "quote_selected": true
+        },
+        {
+          "case_id": "C2-06A",
+          "kind": "answer",
+          "arm": "query",
+          "gate": true,
+          "native_gate": true,
+          "best_cosine": 0.689956,
+          "selected": 6,
+          "retrieval": {
+            "ms": 627.42,
+            "embedding_calls": 1,
+            "embedding_tokens": 18,
+            "local_calls": 1,
+            "input_tokens": 59,
+            "output_tokens": 7
+          },
+          "reader": {
+            "ms": 2377.11,
+            "embedding_calls": 0,
+            "embedding_tokens": 0,
+            "local_calls": 1,
+            "input_tokens": 287,
+            "output_tokens": 4
+          },
+          "outcome": "invalid_output",
+          "quote_selected": true
+        },
+        {
+          "case_id": "C2-06R",
+          "kind": "refusal",
+          "arm": "baseline",
+          "gate": true,
+          "native_gate": true,
+          "best_cosine": 0.548725,
+          "selected": 6,
+          "retrieval": {
+            "ms": 72.31,
+            "embedding_calls": 1,
+            "embedding_tokens": 11,
+            "local_calls": 0,
+            "input_tokens": 0,
+            "output_tokens": 0
+          },
+          "reader": {
+            "ms": 1176.55,
+            "embedding_calls": 0,
+            "embedding_tokens": 0,
+            "local_calls": 1,
+            "input_tokens": 258,
+            "output_tokens": 1
+          },
+          "outcome": "reader_refusal"
+        },
+        {
+          "case_id": "C2-06R",
+          "kind": "refusal",
+          "arm": "context",
+          "gate": true,
+          "native_gate": false,
+          "best_cosine": 0.519967,
+          "selected": 6,
+          "retrieval": {
+            "ms": 1.46,
+            "embedding_calls": 0,
+            "embedding_tokens": 0,
+            "local_calls": 0,
+            "input_tokens": 0,
+            "output_tokens": 0
+          },
+          "reader": {
+            "ms": 1361.28,
+            "embedding_calls": 0,
+            "embedding_tokens": 0,
+            "local_calls": 1,
+            "input_tokens": 286,
+            "output_tokens": 1
+          },
+          "outcome": "reader_refusal"
+        },
+        {
+          "case_id": "C2-06R",
+          "kind": "refusal",
+          "arm": "parent",
+          "gate": true,
+          "native_gate": false,
+          "best_cosine": 0.47643,
+          "selected": 6,
+          "retrieval": {
+            "ms": 1.01,
+            "embedding_calls": 0,
+            "embedding_tokens": 0,
+            "local_calls": 0,
+            "input_tokens": 0,
+            "output_tokens": 0
+          },
+          "reader": {
+            "ms": 1727.85,
+            "embedding_calls": 0,
+            "embedding_tokens": 0,
+            "local_calls": 1,
+            "input_tokens": 287,
+            "output_tokens": 1
+          },
+          "outcome": "reader_refusal"
+        },
+        {
+          "case_id": "C2-06R",
+          "kind": "refusal",
+          "arm": "query",
+          "gate": true,
+          "native_gate": true,
+          "best_cosine": 0.550477,
+          "selected": 6,
+          "retrieval": {
+            "ms": 672.36,
+            "embedding_calls": 1,
+            "embedding_tokens": 20,
+            "local_calls": 1,
+            "input_tokens": 60,
+            "output_tokens": 8
+          },
+          "reader": {
+            "ms": 2176.64,
+            "embedding_calls": 0,
+            "embedding_tokens": 0,
+            "local_calls": 1,
+            "input_tokens": 258,
+            "output_tokens": 1
+          },
+          "outcome": "reader_refusal"
+        }
+      ]
+    }
+  ]
+}
