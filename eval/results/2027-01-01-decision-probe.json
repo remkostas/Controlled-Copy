@@ -1,0 +1,1756 @@
+{
+  "encoder": {
+    "tokenizer.json": "6710678b12670bc442b99edc952c4d996ae309a7020c1fa0096dd245c2faf790",
+    "model_quantized.onnx": "0826f8c1ab9edf1801db86c61919d4d108e8bfc0b809ec823ad366882ff0b77d"
+  },
+  "ranker": {
+    "tokenizer.json": "d241a60d5e8f04cc1b2b3e9ef7a4921b27bf526d9f6050ab90f9267a1f9e5c66",
+    "model_quantized.onnx": "e9d8ebf845c413e981c175bfe49a3bfa9b3dcce2a3ba54875ee5df5a58639fbe"
+  },
+  "ort": "1.32.0",
+  "runs": [
+    {
+      "source": "orchard",
+      "provenance": {
+        "commit": "617906bc9043c55df50d5f74e24c931dbc0b4b7e",
+        "dirty": false,
+        "cases_sha256": "bbbbbd24177a2f67"
+      },
+      "passages": 26,
+      "cost": {
+        "index": {
+          "calls": 26,
+          "tokens": 402,
+          "ms": 2475.672
+        }
+      },
+      "rows": [
+        {
+          "case_id": "orchard0A",
+          "kind": "cross",
+          "gate": true,
+          "best": 0.8422389626502991,
+          "anchor_verified_and_marked": true,
+          "semantic_rank": 1,
+          "rescue_logit": null,
+          "alternative_gate": true,
+          "span": [
+            185,
+            215
+          ],
+          "target": 3,
+          "pool_size": 20,
+          "ranks": [
+            null,
+            17,
+            17
+          ],
+          "ordinals": {
+            "original": [
+              2,
+              8,
+              14,
+              4,
+              22,
+              0
+            ],
+            "same": [
+              3,
+              2,
+              8,
+              14,
+              15,
+              4
+            ],
+            "all": [
+              3,
+              2,
+              9,
+              8,
+              14,
+              15
+            ]
+          },
+          "hits": {
+            "original": false,
+            "same": true,
+            "all": true
+          },
+          "cost": {
+            "retrieve": {
+              "calls": 1,
+              "tokens": 14,
+              "ms": 88.177
+            },
+            "pool": {
+              "calls": 20,
+              "tokens": 725,
+              "ms": 241.93
+            },
+            "extra": {
+              "calls": 6,
+              "tokens": 204,
+              "ms": 63.7
+            }
+          }
+        },
+        {
+          "case_id": "orchard0R",
+          "kind": "unsupported",
+          "gate": true,
+          "best": 0.8558932542800903,
+          "anchor_verified_and_marked": null,
+          "semantic_rank": null,
+          "rescue_logit": null,
+          "alternative_gate": true,
+          "span": null,
+          "target": null,
+          "pool_size": 20,
+          "ranks": [
+            null,
+            null,
+            null
+          ],
+          "ordinals": {
+            "original": [
+              2,
+              8,
+              14,
+              22,
+              19,
+              4
+            ],
+            "same": [
+              3,
+              2,
+              8,
+              15,
+              14,
+              4
+            ],
+            "all": [
+              3,
+              2,
+              9,
+              8,
+              15,
+              14
+            ]
+          },
+          "hits": {
+            "original": null,
+            "same": null,
+            "all": null
+          },
+          "cost": {
+            "retrieve": {
+              "calls": 1,
+              "tokens": 16,
+              "ms": 95.498
+            },
+            "pool": {
+              "calls": 20,
+              "tokens": 742,
+              "ms": 175.555
+            },
+            "extra": {
+              "calls": 6,
+              "tokens": 213,
+              "ms": 49.528
+            }
+          }
+        },
+        {
+          "case_id": "orchard1A",
+          "kind": "cross",
+          "gate": true,
+          "best": 0.8087875843048096,
+          "anchor_verified_and_marked": true,
+          "semantic_rank": 1,
+          "rescue_logit": null,
+          "alternative_gate": true,
+          "span": [
+            407,
+            437
+          ],
+          "target": 7,
+          "pool_size": 20,
+          "ranks": [
+            null,
+            20,
+            20
+          ],
+          "ordinals": {
+            "original": [
+              6,
+              21,
+              17,
+              19,
+              5,
+              3
+            ],
+            "same": [
+              7,
+              6,
+              21,
+              22,
+              0,
+              17
+            ],
+            "all": [
+              7,
+              6,
+              21,
+              22,
+              18,
+              17
+            ]
+          },
+          "hits": {
+            "original": false,
+            "same": true,
+            "all": true
+          },
+          "cost": {
+            "retrieve": {
+              "calls": 1,
+              "tokens": 13,
+              "ms": 69.627
+            },
+            "pool": {
+              "calls": 20,
+              "tokens": 705,
+              "ms": 227.419
+            },
+            "extra": {
+              "calls": 6,
+              "tokens": 198,
+              "ms": 66.435
+            }
+          }
+        },
+        {
+          "case_id": "orchard1R",
+          "kind": "unsupported",
+          "gate": true,
+          "best": 0.7337314486503601,
+          "anchor_verified_and_marked": null,
+          "semantic_rank": null,
+          "rescue_logit": null,
+          "alternative_gate": true,
+          "span": null,
+          "target": null,
+          "pool_size": 20,
+          "ranks": [
+            null,
+            null,
+            null
+          ],
+          "ordinals": {
+            "original": [
+              6,
+              21,
+              19,
+              17,
+              5,
+              7
+            ],
+            "same": [
+              7,
+              6,
+              21,
+              22,
+              8,
+              19
+            ],
+            "all": [
+              7,
+              6,
+              21,
+              22,
+              8,
+              19
+            ]
+          },
+          "hits": {
+            "original": null,
+            "same": null,
+            "all": null
+          },
+          "cost": {
+            "retrieve": {
+              "calls": 1,
+              "tokens": 13,
+              "ms": 111.113
+            },
+            "pool": {
+              "calls": 20,
+              "tokens": 683,
+              "ms": 229.733
+            },
+            "extra": {
+              "calls": 6,
+              "tokens": 194,
+              "ms": 65.354
+            }
+          }
+        },
+        {
+          "case_id": "orchard2A",
+          "kind": "cross",
+          "gate": true,
+          "best": 0.6946133971214294,
+          "anchor_verified_and_marked": true,
+          "semantic_rank": 13,
+          "rescue_logit": null,
+          "alternative_gate": true,
+          "span": [
+            650,
+            675
+          ],
+          "target": 12,
+          "pool_size": 20,
+          "ranks": [
+            null,
+            12,
+            12
+          ],
+          "ordinals": {
+            "original": [
+              10,
+              13,
+              1,
+              5,
+              25,
+              19
+            ],
+            "same": [
+              10,
+              11,
+              14,
+              13,
+              9,
+              2
+            ],
+            "all": [
+              10,
+              11,
+              14,
+              13,
+              9,
+              2
+            ]
+          },
+          "hits": {
+            "original": false,
+            "same": false,
+            "all": false
+          },
+          "cost": {
+            "retrieve": {
+              "calls": 1,
+              "tokens": 10,
+              "ms": 70.652
+            },
+            "pool": {
+              "calls": 20,
+              "tokens": 667,
+              "ms": 216.346
+            },
+            "extra": {
+              "calls": 6,
+              "tokens": 184,
+              "ms": 62.453
+            }
+          }
+        },
+        {
+          "case_id": "orchard2R",
+          "kind": "unsupported",
+          "gate": true,
+          "best": 0.6461358666419983,
+          "anchor_verified_and_marked": null,
+          "semantic_rank": null,
+          "rescue_logit": null,
+          "alternative_gate": true,
+          "span": null,
+          "target": null,
+          "pool_size": 20,
+          "ranks": [
+            null,
+            null,
+            null
+          ],
+          "ordinals": {
+            "original": [
+              10,
+              13,
+              6,
+              1,
+              19,
+              3
+            ],
+            "same": [
+              10,
+              13,
+              14,
+              8,
+              0,
+              9
+            ],
+            "all": [
+              10,
+              11,
+              13,
+              14,
+              8,
+              0
+            ]
+          },
+          "hits": {
+            "original": null,
+            "same": null,
+            "all": null
+          },
+          "cost": {
+            "retrieve": {
+              "calls": 1,
+              "tokens": 11,
+              "ms": 74.823
+            },
+            "pool": {
+              "calls": 20,
+              "tokens": 687,
+              "ms": 189.482
+            },
+            "extra": {
+              "calls": 6,
+              "tokens": 190,
+              "ms": 49.501
+            }
+          }
+        },
+        {
+          "case_id": "orchard3A",
+          "kind": "cross",
+          "gate": true,
+          "best": 0.6595674753189087,
+          "anchor_verified_and_marked": true,
+          "semantic_rank": 1,
+          "rescue_logit": null,
+          "alternative_gate": true,
+          "span": [
+            793,
+            813
+          ],
+          "target": 15,
+          "pool_size": 20,
+          "ranks": [
+            null,
+            3,
+            4
+          ],
+          "ordinals": {
+            "original": [
+              14,
+              6,
+              9,
+              15,
+              2,
+              4
+            ],
+            "same": [
+              15,
+              14,
+              0,
+              8,
+              9,
+              6
+            ],
+            "all": [
+              15,
+              14,
+              0,
+              8,
+              9,
+              6
+            ]
+          },
+          "hits": {
+            "original": true,
+            "same": true,
+            "all": true
+          },
+          "cost": {
+            "retrieve": {
+              "calls": 1,
+              "tokens": 14,
+              "ms": 93.412
+            },
+            "pool": {
+              "calls": 20,
+              "tokens": 723,
+              "ms": 290.553
+            },
+            "extra": {
+              "calls": 6,
+              "tokens": 206,
+              "ms": 71.75
+            }
+          }
+        },
+        {
+          "case_id": "orchard3R",
+          "kind": "unsupported",
+          "gate": true,
+          "best": 0.5899682641029358,
+          "anchor_verified_and_marked": null,
+          "semantic_rank": null,
+          "rescue_logit": null,
+          "alternative_gate": true,
+          "span": null,
+          "target": null,
+          "pool_size": 20,
+          "ranks": [
+            null,
+            null,
+            null
+          ],
+          "ordinals": {
+            "original": [
+              14,
+              8,
+              15,
+              3,
+              5,
+              1
+            ],
+            "same": [
+              14,
+              15,
+              8,
+              9,
+              12,
+              0
+            ],
+            "all": [
+              14,
+              15,
+              8,
+              9,
+              12,
+              0
+            ]
+          },
+          "hits": {
+            "original": null,
+            "same": null,
+            "all": null
+          },
+          "cost": {
+            "retrieve": {
+              "calls": 1,
+              "tokens": 13,
+              "ms": 120.939
+            },
+            "pool": {
+              "calls": 20,
+              "tokens": 724,
+              "ms": 295.974
+            },
+            "extra": {
+              "calls": 6,
+              "tokens": 205,
+              "ms": 64.404
+            }
+          }
+        },
+        {
+          "case_id": "orchard4A",
+          "kind": "literal",
+          "gate": true,
+          "best": 0.775225818157196,
+          "anchor_verified_and_marked": true,
+          "semantic_rank": 2,
+          "rescue_logit": null,
+          "alternative_gate": true,
+          "span": [
+            1148,
+            1184
+          ],
+          "target": 22,
+          "pool_size": 20,
+          "ranks": [
+            1,
+            1,
+            1
+          ],
+          "ordinals": {
+            "original": [
+              22,
+              23,
+              2,
+              4,
+              21,
+              12
+            ],
+            "same": [
+              23,
+              22,
+              24,
+              4,
+              18,
+              2
+            ],
+            "all": [
+              23,
+              22,
+              24,
+              4,
+              18,
+              2
+            ]
+          },
+          "hits": {
+            "original": true,
+            "same": true,
+            "all": true
+          },
+          "cost": {
+            "retrieve": {
+              "calls": 1,
+              "tokens": 10,
+              "ms": 66.021
+            },
+            "pool": {
+              "calls": 20,
+              "tokens": 656,
+              "ms": 232.423
+            },
+            "extra": {
+              "calls": 6,
+              "tokens": 195,
+              "ms": 67.529
+            }
+          }
+        },
+        {
+          "case_id": "orchard4R",
+          "kind": "unsupported",
+          "gate": true,
+          "best": 0.6812757253646851,
+          "anchor_verified_and_marked": null,
+          "semantic_rank": null,
+          "rescue_logit": null,
+          "alternative_gate": true,
+          "span": null,
+          "target": null,
+          "pool_size": 20,
+          "ranks": [
+            null,
+            null,
+            null
+          ],
+          "ordinals": {
+            "original": [
+              22,
+              23,
+              21,
+              4,
+              12,
+              2
+            ],
+            "same": [
+              23,
+              22,
+              24,
+              4,
+              1,
+              0
+            ],
+            "all": [
+              23,
+              22,
+              24,
+              4,
+              1,
+              18
+            ]
+          },
+          "hits": {
+            "original": null,
+            "same": null,
+            "all": null
+          },
+          "cost": {
+            "retrieve": {
+              "calls": 1,
+              "tokens": 12,
+              "ms": 76.787
+            },
+            "pool": {
+              "calls": 20,
+              "tokens": 685,
+              "ms": 281.884
+            },
+            "extra": {
+              "calls": 6,
+              "tokens": 218,
+              "ms": 76.992
+            }
+          }
+        },
+        {
+          "case_id": "orchard5A",
+          "kind": "literal",
+          "gate": true,
+          "best": 0.6607726812362671,
+          "anchor_verified_and_marked": true,
+          "semantic_rank": 2,
+          "rescue_logit": null,
+          "alternative_gate": true,
+          "span": [
+            1237,
+            1270
+          ],
+          "target": 24,
+          "pool_size": 20,
+          "ranks": [
+            1,
+            1,
+            1
+          ],
+          "ordinals": {
+            "original": [
+              24,
+              19,
+              0,
+              8,
+              12,
+              1
+            ],
+            "same": [
+              25,
+              24,
+              9,
+              1,
+              8,
+              19
+            ],
+            "all": [
+              25,
+              24,
+              9,
+              1,
+              8,
+              19
+            ]
+          },
+          "hits": {
+            "original": true,
+            "same": true,
+            "all": true
+          },
+          "cost": {
+            "retrieve": {
+              "calls": 1,
+              "tokens": 9,
+              "ms": 93.135
+            },
+            "pool": {
+              "calls": 20,
+              "tokens": 661,
+              "ms": 187.781
+            },
+            "extra": {
+              "calls": 6,
+              "tokens": 190,
+              "ms": 134.897
+            }
+          }
+        },
+        {
+          "case_id": "orchard5R",
+          "kind": "unsupported",
+          "gate": true,
+          "best": 0.5726681351661682,
+          "anchor_verified_and_marked": null,
+          "semantic_rank": null,
+          "rescue_logit": null,
+          "alternative_gate": true,
+          "span": null,
+          "target": null,
+          "pool_size": 20,
+          "ranks": [
+            null,
+            null,
+            null
+          ],
+          "ordinals": {
+            "original": [
+              24,
+              1,
+              22,
+              19,
+              25,
+              8
+            ],
+            "same": [
+              25,
+              24,
+              1,
+              0,
+              4,
+              18
+            ],
+            "all": [
+              25,
+              24,
+              1,
+              0,
+              4,
+              18
+            ]
+          },
+          "hits": {
+            "original": null,
+            "same": null,
+            "all": null
+          },
+          "cost": {
+            "retrieve": {
+              "calls": 1,
+              "tokens": 10,
+              "ms": 103.52
+            },
+            "pool": {
+              "calls": 20,
+              "tokens": 675,
+              "ms": 407.211
+            },
+            "extra": {
+              "calls": 6,
+              "tokens": 202,
+              "ms": 384.075
+            }
+          }
+        }
+      ]
+    },
+    {
+      "source": "observatory",
+      "provenance": {
+        "commit": "617906bc9043c55df50d5f74e24c931dbc0b4b7e",
+        "dirty": false,
+        "cases_sha256": "78671b9ffd001f67"
+      },
+      "passages": 27,
+      "cost": {
+        "index": {
+          "calls": 27,
+          "tokens": 479,
+          "ms": 3495.589
+        }
+      },
+      "rows": [
+        {
+          "case_id": "observatory0A",
+          "kind": "cross",
+          "gate": true,
+          "best": 0.7523975968360901,
+          "anchor_verified_and_marked": true,
+          "semantic_rank": 1,
+          "rescue_logit": null,
+          "alternative_gate": true,
+          "span": [
+            212,
+            242
+          ],
+          "target": 3,
+          "pool_size": 20,
+          "ranks": [
+            null,
+            3,
+            4
+          ],
+          "ordinals": {
+            "original": [
+              2,
+              18,
+              10,
+              3,
+              25,
+              1
+            ],
+            "same": [
+              3,
+              2,
+              19,
+              18,
+              12,
+              10
+            ],
+            "all": [
+              3,
+              2,
+              19,
+              18,
+              12,
+              10
+            ]
+          },
+          "hits": {
+            "original": true,
+            "same": true,
+            "all": true
+          },
+          "cost": {
+            "retrieve": {
+              "calls": 1,
+              "tokens": 12,
+              "ms": 88.849
+            },
+            "pool": {
+              "calls": 20,
+              "tokens": 820,
+              "ms": 301.549
+            },
+            "extra": {
+              "calls": 7,
+              "tokens": 285,
+              "ms": 106.266
+            }
+          }
+        },
+        {
+          "case_id": "observatory0R",
+          "kind": "unsupported",
+          "gate": true,
+          "best": 0.6723408699035645,
+          "anchor_verified_and_marked": null,
+          "semantic_rank": null,
+          "rescue_logit": null,
+          "alternative_gate": true,
+          "span": null,
+          "target": null,
+          "pool_size": 20,
+          "ranks": [
+            null,
+            null,
+            null
+          ],
+          "ordinals": {
+            "original": [
+              2,
+              18,
+              10,
+              3,
+              24,
+              25
+            ],
+            "same": [
+              2,
+              3,
+              19,
+              18,
+              12,
+              10
+            ],
+            "all": [
+              2,
+              3,
+              19,
+              18,
+              12,
+              10
+            ]
+          },
+          "hits": {
+            "original": null,
+            "same": null,
+            "all": null
+          },
+          "cost": {
+            "retrieve": {
+              "calls": 1,
+              "tokens": 18,
+              "ms": 118.133
+            },
+            "pool": {
+              "calls": 20,
+              "tokens": 915,
+              "ms": 288.3
+            },
+            "extra": {
+              "calls": 7,
+              "tokens": 325,
+              "ms": 99.887
+            }
+          }
+        },
+        {
+          "case_id": "observatory1A",
+          "kind": "cross",
+          "gate": true,
+          "best": 0.7670359015464783,
+          "anchor_verified_and_marked": true,
+          "semantic_rank": 1,
+          "rescue_logit": null,
+          "alternative_gate": true,
+          "span": [
+            408,
+            429
+          ],
+          "target": 6,
+          "pool_size": 20,
+          "ranks": [
+            null,
+            17,
+            17
+          ],
+          "ordinals": {
+            "original": [
+              5,
+              25,
+              19,
+              14,
+              8,
+              16
+            ],
+            "same": [
+              6,
+              5,
+              25,
+              26,
+              20,
+              19
+            ],
+            "all": [
+              6,
+              5,
+              25,
+              26,
+              20,
+              19
+            ]
+          },
+          "hits": {
+            "original": false,
+            "same": true,
+            "all": true
+          },
+          "cost": {
+            "retrieve": {
+              "calls": 1,
+              "tokens": 13,
+              "ms": 70.994
+            },
+            "pool": {
+              "calls": 20,
+              "tokens": 903,
+              "ms": 267.915
+            },
+            "extra": {
+              "calls": 7,
+              "tokens": 283,
+              "ms": 85.616
+            }
+          }
+        },
+        {
+          "case_id": "observatory1R",
+          "kind": "unsupported",
+          "gate": true,
+          "best": 0.6866687536239624,
+          "anchor_verified_and_marked": null,
+          "semantic_rank": null,
+          "rescue_logit": null,
+          "alternative_gate": true,
+          "span": null,
+          "target": null,
+          "pool_size": 20,
+          "ranks": [
+            null,
+            null,
+            null
+          ],
+          "ordinals": {
+            "original": [
+              5,
+              25,
+              19,
+              20,
+              14,
+              10
+            ],
+            "same": [
+              5,
+              25,
+              26,
+              20,
+              19,
+              12
+            ],
+            "all": [
+              6,
+              5,
+              25,
+              26,
+              20,
+              19
+            ]
+          },
+          "hits": {
+            "original": null,
+            "same": null,
+            "all": null
+          },
+          "cost": {
+            "retrieve": {
+              "calls": 1,
+              "tokens": 14,
+              "ms": 82.417
+            },
+            "pool": {
+              "calls": 20,
+              "tokens": 907,
+              "ms": 261.335
+            },
+            "extra": {
+              "calls": 7,
+              "tokens": 279,
+              "ms": 85.258
+            }
+          }
+        },
+        {
+          "case_id": "observatory2A",
+          "kind": "cross",
+          "gate": true,
+          "best": 0.7392916679382324,
+          "anchor_verified_and_marked": true,
+          "semantic_rank": 6,
+          "rescue_logit": null,
+          "alternative_gate": true,
+          "span": [
+            699,
+            720
+          ],
+          "target": 12,
+          "pool_size": 20,
+          "ranks": [
+            null,
+            4,
+            4
+          ],
+          "ordinals": {
+            "original": [
+              9,
+              14,
+              10,
+              12,
+              11,
+              4
+            ],
+            "same": [
+              10,
+              9,
+              14,
+              0,
+              12,
+              13
+            ],
+            "all": [
+              10,
+              9,
+              14,
+              15,
+              0,
+              12
+            ]
+          },
+          "hits": {
+            "original": true,
+            "same": true,
+            "all": true
+          },
+          "cost": {
+            "retrieve": {
+              "calls": 1,
+              "tokens": 11,
+              "ms": 82.983
+            },
+            "pool": {
+              "calls": 20,
+              "tokens": 812,
+              "ms": 256.195
+            },
+            "extra": {
+              "calls": 7,
+              "tokens": 293,
+              "ms": 89.965
+            }
+          }
+        },
+        {
+          "case_id": "observatory2R",
+          "kind": "unsupported",
+          "gate": true,
+          "best": 0.6819361448287964,
+          "anchor_verified_and_marked": null,
+          "semantic_rank": null,
+          "rescue_logit": null,
+          "alternative_gate": true,
+          "span": null,
+          "target": null,
+          "pool_size": 20,
+          "ranks": [
+            null,
+            null,
+            null
+          ],
+          "ordinals": {
+            "original": [
+              9,
+              14,
+              10,
+              12,
+              13,
+              21
+            ],
+            "same": [
+              10,
+              9,
+              14,
+              12,
+              0,
+              13
+            ],
+            "all": [
+              10,
+              9,
+              14,
+              12,
+              15,
+              0
+            ]
+          },
+          "hits": {
+            "original": null,
+            "same": null,
+            "all": null
+          },
+          "cost": {
+            "retrieve": {
+              "calls": 1,
+              "tokens": 13,
+              "ms": 99.659
+            },
+            "pool": {
+              "calls": 20,
+              "tokens": 854,
+              "ms": 192.378
+            },
+            "extra": {
+              "calls": 7,
+              "tokens": 305,
+              "ms": 65.393
+            }
+          }
+        },
+        {
+          "case_id": "observatory3A",
+          "kind": "cross",
+          "gate": true,
+          "best": 0.6910392045974731,
+          "anchor_verified_and_marked": true,
+          "semantic_rank": 1,
+          "rescue_logit": null,
+          "alternative_gate": true,
+          "span": [
+            947,
+            984
+          ],
+          "target": 16,
+          "pool_size": 20,
+          "ranks": [
+            null,
+            8,
+            8
+          ],
+          "ordinals": {
+            "original": [
+              15,
+              17,
+              22,
+              1,
+              23,
+              3
+            ],
+            "same": [
+              16,
+              15,
+              17,
+              4,
+              23,
+              5
+            ],
+            "all": [
+              16,
+              15,
+              18,
+              17,
+              4,
+              12
+            ]
+          },
+          "hits": {
+            "original": false,
+            "same": true,
+            "all": true
+          },
+          "cost": {
+            "retrieve": {
+              "calls": 1,
+              "tokens": 15,
+              "ms": 104.573
+            },
+            "pool": {
+              "calls": 20,
+              "tokens": 925,
+              "ms": 248.082
+            },
+            "extra": {
+              "calls": 7,
+              "tokens": 315,
+              "ms": 69.208
+            }
+          }
+        },
+        {
+          "case_id": "observatory3R",
+          "kind": "unsupported",
+          "gate": true,
+          "best": 0.5811055302619934,
+          "anchor_verified_and_marked": null,
+          "semantic_rank": null,
+          "rescue_logit": null,
+          "alternative_gate": true,
+          "span": null,
+          "target": null,
+          "pool_size": 20,
+          "ranks": [
+            null,
+            null,
+            null
+          ],
+          "ordinals": {
+            "original": [
+              15,
+              3,
+              16,
+              10,
+              22,
+              0
+            ],
+            "same": [
+              16,
+              15,
+              20,
+              11,
+              12,
+              3
+            ],
+            "all": [
+              16,
+              15,
+              20,
+              11,
+              12,
+              3
+            ]
+          },
+          "hits": {
+            "original": null,
+            "same": null,
+            "all": null
+          },
+          "cost": {
+            "retrieve": {
+              "calls": 1,
+              "tokens": 15,
+              "ms": 108.217
+            },
+            "pool": {
+              "calls": 20,
+              "tokens": 914,
+              "ms": 269.828
+            },
+            "extra": {
+              "calls": 7,
+              "tokens": 326,
+              "ms": 108.101
+            }
+          }
+        },
+        {
+          "case_id": "observatory4A",
+          "kind": "literal",
+          "gate": true,
+          "best": 0.8066774010658264,
+          "anchor_verified_and_marked": true,
+          "semantic_rank": 2,
+          "rescue_logit": null,
+          "alternative_gate": true,
+          "span": [
+            1189,
+            1232
+          ],
+          "target": 20,
+          "pool_size": 20,
+          "ranks": [
+            1,
+            1,
+            1
+          ],
+          "ordinals": {
+            "original": [
+              20,
+              21,
+              10,
+              19,
+              4,
+              1
+            ],
+            "same": [
+              21,
+              20,
+              22,
+              12,
+              11,
+              0
+            ],
+            "all": [
+              21,
+              20,
+              22,
+              12,
+              11,
+              0
+            ]
+          },
+          "hits": {
+            "original": true,
+            "same": true,
+            "all": true
+          },
+          "cost": {
+            "retrieve": {
+              "calls": 1,
+              "tokens": 11,
+              "ms": 91.158
+            },
+            "pool": {
+              "calls": 20,
+              "tokens": 842,
+              "ms": 214.828
+            },
+            "extra": {
+              "calls": 7,
+              "tokens": 290,
+              "ms": 68.462
+            }
+          }
+        },
+        {
+          "case_id": "observatory4R",
+          "kind": "unsupported",
+          "gate": true,
+          "best": 0.6731123924255371,
+          "anchor_verified_and_marked": null,
+          "semantic_rank": null,
+          "rescue_logit": null,
+          "alternative_gate": true,
+          "span": null,
+          "target": null,
+          "pool_size": 20,
+          "ranks": [
+            null,
+            null,
+            null
+          ],
+          "ordinals": {
+            "original": [
+              20,
+              21,
+              10,
+              19,
+              14,
+              9
+            ],
+            "same": [
+              21,
+              20,
+              22,
+              11,
+              25,
+              4
+            ],
+            "all": [
+              21,
+              20,
+              22,
+              12,
+              11,
+              25
+            ]
+          },
+          "hits": {
+            "original": null,
+            "same": null,
+            "all": null
+          },
+          "cost": {
+            "retrieve": {
+              "calls": 1,
+              "tokens": 11,
+              "ms": 64.308
+            },
+            "pool": {
+              "calls": 20,
+              "tokens": 849,
+              "ms": 251.834
+            },
+            "extra": {
+              "calls": 7,
+              "tokens": 283,
+              "ms": 56.211
+            }
+          }
+        },
+        {
+          "case_id": "observatory5A",
+          "kind": "literal",
+          "gate": true,
+          "best": 0.7490562200546265,
+          "anchor_verified_and_marked": true,
+          "semantic_rank": 2,
+          "rescue_logit": null,
+          "alternative_gate": true,
+          "span": [
+            1363,
+            1403
+          ],
+          "target": 23,
+          "pool_size": 20,
+          "ranks": [
+            1,
+            1,
+            1
+          ],
+          "ordinals": {
+            "original": [
+              23,
+              24,
+              14,
+              1,
+              8,
+              16
+            ],
+            "same": [
+              24,
+              23,
+              25,
+              12,
+              22,
+              8
+            ],
+            "all": [
+              24,
+              23,
+              25,
+              12,
+              22,
+              8
+            ]
+          },
+          "hits": {
+            "original": true,
+            "same": true,
+            "all": true
+          },
+          "cost": {
+            "retrieve": {
+              "calls": 1,
+              "tokens": 8,
+              "ms": 66.583
+            },
+            "pool": {
+              "calls": 20,
+              "tokens": 796,
+              "ms": 197.523
+            },
+            "extra": {
+              "calls": 7,
+              "tokens": 255,
+              "ms": 80.351
+            }
+          }
+        },
+        {
+          "case_id": "observatory5R",
+          "kind": "unsupported",
+          "gate": true,
+          "best": 0.6403430104255676,
+          "anchor_verified_and_marked": null,
+          "semantic_rank": null,
+          "rescue_logit": null,
+          "alternative_gate": true,
+          "span": null,
+          "target": null,
+          "pool_size": 20,
+          "ranks": [
+            null,
+            null,
+            null
+          ],
+          "ordinals": {
+            "original": [
+              23,
+              24,
+              20,
+              5,
+              15,
+              1
+            ],
+            "same": [
+              24,
+              23,
+              22,
+              21,
+              0,
+              20
+            ],
+            "all": [
+              24,
+              23,
+              25,
+              12,
+              22,
+              21
+            ]
+          },
+          "hits": {
+            "original": null,
+            "same": null,
+            "all": null
+          },
+          "cost": {
+            "retrieve": {
+              "calls": 1,
+              "tokens": 10,
+              "ms": 79.256
+            },
+            "pool": {
+              "calls": 20,
+              "tokens": 816,
+              "ms": 266.833
+            },
+            "extra": {
+              "calls": 7,
+              "tokens": 262,
+              "ms": 81.892
+            }
+          }
+        }
+      ]
+    },
+    {
+      "source": "apollo93",
+      "provenance": {
+        "commit": "617906bc9043c55df50d5f74e24c931dbc0b4b7e",
+        "dirty": false,
+        "cases_sha256": "ae93bf7e9f9f20ed"
+      },
+      "passages": 56,
+      "cost": {
+        "index": {
+          "calls": 56,
+          "tokens": 10747,
+          "ms": 52422.76
+        }
+      },
+      "rows": [
+        {
+          "case_id": "replay",
+          "kind": "answer",
+          "gate": true,
+          "best": 0.5222789645195007,
+          "anchor_verified_and_marked": true,
+          "semantic_rank": 39,
+          "rescue_logit": null,
+          "alternative_gate": true,
+          "span": [
+            16036,
+            16098
+          ],
+          "target": 24,
+          "pool_size": 28,
+          "ranks": [
+            null,
+            null,
+            null
+          ],
+          "ordinals": {
+            "original": [
+              44,
+              18,
+              47,
+              19,
+              9,
+              50
+            ],
+            "same": [
+              44,
+              19,
+              38,
+              42,
+              48,
+              18
+            ],
+            "all": [
+              45,
+              44,
+              19,
+              38,
+              42,
+              18
+            ]
+          },
+          "hits": {
+            "original": false,
+            "same": false,
+            "all": false
+          },
+          "cost": {
+            "retrieve": {
+              "calls": 1,
+              "tokens": 13,
+              "ms": 104.534
+            },
+            "pool": {
+              "calls": 28,
+              "tokens": 10625,
+              "ms": 3447.097
+            },
+            "extra": {
+              "calls": 28,
+              "tokens": 10551,
+              "ms": 3227.106
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
