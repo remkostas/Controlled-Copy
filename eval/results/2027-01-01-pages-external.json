@@ -1,0 +1,81 @@
+{
+  "weights": {
+    "tokenizer.json": "6710678b12670bc442b99edc952c4d996ae309a7020c1fa0096dd245c2faf790",
+    "model_quantized.onnx": "0826f8c1ab9edf1801db86c61919d4d108e8bfc0b809ec823ad366882ff0b77d"
+  },
+  "ort": "1.32.0",
+  "runs": [
+    {
+      "provenance": {
+        "commit": "9f47f9ed3966a2965df9bf52b3d543a0c6d0ddc1",
+        "dirty": false,
+        "cases_sha256": "ae93bf7e9f9f20ed"
+      },
+      "source": "apollo93",
+      "passages": 56,
+      "indexes": {
+        "baseline": {
+          "calls": 56,
+          "tokens": 10747,
+          "seconds": 62.67
+        },
+        "pair": {
+          "calls": 55,
+          "tokens": 21114,
+          "seconds": 120.849
+        }
+      },
+      "query_tokens": 13,
+      "rows": [
+        {
+          "case_id": "replay",
+          "kind": "answer",
+          "arm": "baseline",
+          "index": "baseline",
+          "gate": true,
+          "index_gate": true,
+          "index_ms": 9.008,
+          "index_ranks": [
+            null,
+            null,
+            null
+          ],
+          "ordinals": [
+            44,
+            18,
+            47,
+            19,
+            9,
+            50
+          ],
+          "chars": 3869,
+          "quote_selected": false
+        },
+        {
+          "case_id": "replay",
+          "kind": "answer",
+          "arm": "blend",
+          "index": "pair",
+          "gate": true,
+          "index_gate": true,
+          "index_ms": 2.513,
+          "index_ranks": [
+            13,
+            null,
+            25
+          ],
+          "ordinals": [
+            44,
+            43,
+            18,
+            47,
+            45,
+            19
+          ],
+          "chars": 4672,
+          "quote_selected": false
+        }
+      ]
+    }
+  ]
+}

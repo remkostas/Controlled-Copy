@@ -1,0 +1,621 @@
+{
+  "weights": {
+    "tokenizer.json": "6710678b12670bc442b99edc952c4d996ae309a7020c1fa0096dd245c2faf790",
+    "model_quantized.onnx": "0826f8c1ab9edf1801db86c61919d4d108e8bfc0b809ec823ad366882ff0b77d"
+  },
+  "ort": "1.32.0",
+  "runs": [
+    {
+      "provenance": {
+        "commit": "9f47f9ed3966a2965df9bf52b3d543a0c6d0ddc1",
+        "dirty": false,
+        "cases_sha256": "b60ff6ec8a7dc8e3"
+      },
+      "source": "printing",
+      "passages": 28,
+      "indexes": {
+        "baseline": {
+          "calls": 28,
+          "tokens": 4603,
+          "seconds": 25.809
+        },
+        "pair": {
+          "calls": 27,
+          "tokens": 8823,
+          "seconds": 49.641
+        }
+      },
+      "query_tokens": 135,
+      "rows": [
+        {
+          "case_id": "A0",
+          "kind": "boundary",
+          "arm": "baseline",
+          "index": "baseline",
+          "gate": false,
+          "index_gate": false,
+          "index_ms": 9.26,
+          "index_ranks": [
+            null,
+            10,
+            19
+          ],
+          "ordinals": [
+            4,
+            9,
+            2,
+            17,
+            3,
+            10,
+            21,
+            26
+          ],
+          "chars": 5019,
+          "quote_selected": false
+        },
+        {
+          "case_id": "A0",
+          "kind": "boundary",
+          "arm": "blend",
+          "index": "pair",
+          "gate": false,
+          "index_gate": false,
+          "index_ms": 2.721,
+          "index_ranks": [
+            2,
+            3,
+            3
+          ],
+          "ordinals": [
+            4,
+            3,
+            9,
+            2,
+            5,
+            17,
+            18,
+            10
+          ],
+          "chars": 5026,
+          "quote_selected": true
+        },
+        {
+          "case_id": "U0",
+          "kind": "unsupported",
+          "arm": "baseline",
+          "index": "baseline",
+          "gate": false,
+          "index_gate": false,
+          "index_ms": 2.601,
+          "index_ranks": [
+            null,
+            null,
+            null
+          ],
+          "ordinals": [
+            4,
+            26,
+            25,
+            16,
+            0,
+            2
+          ],
+          "chars": 3892,
+          "quote_selected": null
+        },
+        {
+          "case_id": "U0",
+          "kind": "unsupported",
+          "arm": "blend",
+          "index": "pair",
+          "gate": false,
+          "index_gate": false,
+          "index_ms": 1.877,
+          "index_ranks": [
+            null,
+            null,
+            null
+          ],
+          "ordinals": [
+            4,
+            3,
+            26,
+            25,
+            5,
+            16
+          ],
+          "chars": 3945,
+          "quote_selected": null
+        },
+        {
+          "case_id": "A1",
+          "kind": "boundary",
+          "arm": "baseline",
+          "index": "baseline",
+          "gate": false,
+          "index_gate": false,
+          "index_ms": 2.297,
+          "index_ranks": [
+            null,
+            15,
+            15
+          ],
+          "ordinals": [
+            9,
+            14,
+            2,
+            25,
+            8,
+            22
+          ],
+          "chars": 3716,
+          "quote_selected": false
+        },
+        {
+          "case_id": "A1",
+          "kind": "boundary",
+          "arm": "blend",
+          "index": "pair",
+          "gate": false,
+          "index_gate": true,
+          "index_ms": 2.094,
+          "index_ranks": [
+            2,
+            2,
+            2
+          ],
+          "ordinals": [
+            9,
+            14,
+            10,
+            2,
+            8,
+            25
+          ],
+          "chars": 3657,
+          "quote_selected": true
+        },
+        {
+          "case_id": "U1",
+          "kind": "unsupported",
+          "arm": "baseline",
+          "index": "baseline",
+          "gate": false,
+          "index_gate": false,
+          "index_ms": 2.404,
+          "index_ranks": [
+            null,
+            null,
+            null
+          ],
+          "ordinals": [
+            9,
+            4,
+            23,
+            26,
+            14,
+            15
+          ],
+          "chars": 3695,
+          "quote_selected": null
+        },
+        {
+          "case_id": "U1",
+          "kind": "unsupported",
+          "arm": "blend",
+          "index": "pair",
+          "gate": false,
+          "index_gate": false,
+          "index_ms": 1.89,
+          "index_ranks": [
+            null,
+            null,
+            null
+          ],
+          "ordinals": [
+            9,
+            4,
+            10,
+            23,
+            8,
+            26
+          ],
+          "chars": 3687,
+          "quote_selected": null
+        },
+        {
+          "case_id": "A2",
+          "kind": "boundary",
+          "arm": "baseline",
+          "index": "baseline",
+          "gate": true,
+          "index_gate": true,
+          "index_ms": 2.353,
+          "index_ranks": [
+            null,
+            2,
+            2
+          ],
+          "ordinals": [
+            13,
+            14,
+            25,
+            1,
+            2,
+            27
+          ],
+          "chars": 3729,
+          "quote_selected": true
+        },
+        {
+          "case_id": "A2",
+          "kind": "boundary",
+          "arm": "blend",
+          "index": "pair",
+          "gate": true,
+          "index_gate": false,
+          "index_ms": 1.84,
+          "index_ranks": [
+            2,
+            3,
+            3
+          ],
+          "ordinals": [
+            13,
+            12,
+            14,
+            25,
+            1,
+            15
+          ],
+          "chars": 3794,
+          "quote_selected": true
+        },
+        {
+          "case_id": "U2",
+          "kind": "unsupported",
+          "arm": "baseline",
+          "index": "baseline",
+          "gate": false,
+          "index_gate": false,
+          "index_ms": 2.465,
+          "index_ranks": [
+            null,
+            null,
+            null
+          ],
+          "ordinals": [
+            13,
+            14,
+            12,
+            16,
+            22,
+            20
+          ],
+          "chars": 3948,
+          "quote_selected": null
+        },
+        {
+          "case_id": "U2",
+          "kind": "unsupported",
+          "arm": "blend",
+          "index": "pair",
+          "gate": false,
+          "index_gate": false,
+          "index_ms": 1.412,
+          "index_ranks": [
+            null,
+            null,
+            null
+          ],
+          "ordinals": [
+            13,
+            12,
+            14,
+            16,
+            1,
+            22
+          ],
+          "chars": 3863,
+          "quote_selected": null
+        },
+        {
+          "case_id": "A3",
+          "kind": "boundary",
+          "arm": "baseline",
+          "index": "baseline",
+          "gate": false,
+          "index_gate": false,
+          "index_ms": 2.1,
+          "index_ranks": [
+            2,
+            8,
+            2
+          ],
+          "ordinals": [
+            18,
+            19,
+            8,
+            9,
+            10,
+            14
+          ],
+          "chars": 3557,
+          "quote_selected": true
+        },
+        {
+          "case_id": "A3",
+          "kind": "boundary",
+          "arm": "blend",
+          "index": "pair",
+          "gate": false,
+          "index_gate": false,
+          "index_ms": 1.092,
+          "index_ranks": [
+            2,
+            2,
+            2
+          ],
+          "ordinals": [
+            18,
+            19,
+            8,
+            17,
+            9,
+            10
+          ],
+          "chars": 3590,
+          "quote_selected": true
+        },
+        {
+          "case_id": "U3",
+          "kind": "unsupported",
+          "arm": "baseline",
+          "index": "baseline",
+          "gate": false,
+          "index_gate": false,
+          "index_ms": 2.015,
+          "index_ranks": [
+            null,
+            null,
+            null
+          ],
+          "ordinals": [
+            18,
+            16,
+            20,
+            4,
+            12,
+            11
+          ],
+          "chars": 4004,
+          "quote_selected": null
+        },
+        {
+          "case_id": "U3",
+          "kind": "unsupported",
+          "arm": "blend",
+          "index": "pair",
+          "gate": false,
+          "index_gate": false,
+          "index_ms": 1.362,
+          "index_ranks": [
+            null,
+            null,
+            null
+          ],
+          "ordinals": [
+            18,
+            17,
+            16,
+            20,
+            19,
+            4
+          ],
+          "chars": 3873,
+          "quote_selected": null
+        },
+        {
+          "case_id": "A4",
+          "kind": "literal",
+          "arm": "baseline",
+          "index": "baseline",
+          "gate": false,
+          "index_gate": false,
+          "index_ms": 2.103,
+          "index_ranks": [
+            1,
+            1,
+            1
+          ],
+          "ordinals": [
+            23,
+            14,
+            13,
+            18,
+            19,
+            16
+          ],
+          "chars": 3628,
+          "quote_selected": true
+        },
+        {
+          "case_id": "A4",
+          "kind": "literal",
+          "arm": "blend",
+          "index": "pair",
+          "gate": false,
+          "index_gate": false,
+          "index_ms": 1.695,
+          "index_ranks": [
+            2,
+            1,
+            2
+          ],
+          "ordinals": [
+            23,
+            22,
+            14,
+            13,
+            24,
+            18
+          ],
+          "chars": 3695,
+          "quote_selected": true
+        },
+        {
+          "case_id": "U4",
+          "kind": "unsupported",
+          "arm": "baseline",
+          "index": "baseline",
+          "gate": false,
+          "index_gate": false,
+          "index_ms": 2.281,
+          "index_ranks": [
+            null,
+            null,
+            null
+          ],
+          "ordinals": [
+            23,
+            14,
+            16,
+            25,
+            13,
+            18
+          ],
+          "chars": 3675,
+          "quote_selected": null
+        },
+        {
+          "case_id": "U4",
+          "kind": "unsupported",
+          "arm": "blend",
+          "index": "pair",
+          "gate": false,
+          "index_gate": false,
+          "index_ms": 1.624,
+          "index_ranks": [
+            null,
+            null,
+            null
+          ],
+          "ordinals": [
+            23,
+            22,
+            14,
+            16,
+            24,
+            25
+          ],
+          "chars": 3838,
+          "quote_selected": null
+        },
+        {
+          "case_id": "A5",
+          "kind": "literal",
+          "arm": "baseline",
+          "index": "baseline",
+          "gate": false,
+          "index_gate": false,
+          "index_ms": 2.417,
+          "index_ranks": [
+            1,
+            1,
+            1
+          ],
+          "ordinals": [
+            27,
+            11,
+            8,
+            10,
+            25,
+            0,
+            13,
+            15
+          ],
+          "chars": 4959,
+          "quote_selected": true
+        },
+        {
+          "case_id": "A5",
+          "kind": "literal",
+          "arm": "blend",
+          "index": "pair",
+          "gate": false,
+          "index_gate": true,
+          "index_ms": 1.984,
+          "index_ranks": [
+            2,
+            2,
+            2
+          ],
+          "ordinals": [
+            27,
+            26,
+            11,
+            8,
+            25,
+            10,
+            7,
+            0
+          ],
+          "chars": 5018,
+          "quote_selected": true
+        },
+        {
+          "case_id": "U5",
+          "kind": "unsupported",
+          "arm": "baseline",
+          "index": "baseline",
+          "gate": false,
+          "index_gate": false,
+          "index_ms": 2.879,
+          "index_ranks": [
+            null,
+            null,
+            null
+          ],
+          "ordinals": [
+            27,
+            8,
+            11,
+            23,
+            10,
+            2,
+            13,
+            15
+          ],
+          "chars": 4931,
+          "quote_selected": null
+        },
+        {
+          "case_id": "U5",
+          "kind": "unsupported",
+          "arm": "blend",
+          "index": "pair",
+          "gate": false,
+          "index_gate": false,
+          "index_ms": 1.953,
+          "index_ranks": [
+            null,
+            null,
+            null
+          ],
+          "ordinals": [
+            27,
+            26,
+            8,
+            11,
+            7,
+            23,
+            10,
+            25
+          ],
+          "chars": 4976,
+          "quote_selected": null
+        }
+      ]
+    }
+  ]
+}

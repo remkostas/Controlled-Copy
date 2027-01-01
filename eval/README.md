@@ -10,7 +10,7 @@ Real-model checks, run by hand (never in CI; a few cents per run). The runner dr
 
 Every check is mechanical, no model judging a model: answer or refusal as expected, every quote found word for word in its source, the expected pages and terms, and for cards the status, the documents used and excluded, and the actions a correct card must give and must not give.
 
-The [transcript fixtures](transcripts/README.md) for #93 are separate from these runs. See the [local retrieval comparison](results/2027-01-01-transcripts-comparison.md), [long-source follow-up](results/2027-01-01-long-transcripts-comparison.md) and [context, parent and query comparison](results/2027-01-01-context-comparison.md).
+The [transcript fixtures](transcripts/README.md) for #93 are separate from these runs. See the [local retrieval comparison](results/2027-01-01-transcripts-comparison.md), [long-source follow-up](results/2027-01-01-long-transcripts-comparison.md), [context, parent and query comparison](results/2027-01-01-context-comparison.md) and [page boundary comparison](results/2027-01-01-pages-comparison.md).
 
 ## Newest results
 
