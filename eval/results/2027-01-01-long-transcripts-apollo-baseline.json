@@ -1,0 +1,74 @@
+{
+  "onnxruntime": "1.32.0",
+  "encoder": {
+    "tokenizer.json": "6710678b12670bc442b99edc952c4d996ae309a7020c1fa0096dd245c2faf790",
+    "model_quantized.onnx": "0826f8c1ab9edf1801db86c61919d4d108e8bfc0b809ec823ad366882ff0b77d"
+  },
+  "ranker": null,
+  "floor": 0.52,
+  "candidates": 20,
+  "top_k": 6,
+  "generator": "fake",
+  "runs": [
+    {
+      "commit": "59baf4d90c096d2983a0b8dd405bc01cd6210e12",
+      "dirty": false,
+      "cases_sha256": "ae93bf7e9f9f20ed",
+      "document": "NASA technical transcript sections 365-389",
+      "split": "external",
+      "source_sha256": "1c2d7db2924c8ab0526fbc1eafa8a599904ac3f9c15be1214eeadda9b744c18d",
+      "variant": "baseline",
+      "index": {
+        "tokens": 10747,
+        "calls": 56,
+        "ms": 70509.52
+      },
+      "rows": [
+        {
+          "case_id": "replay",
+          "kind": "answer",
+          "group": "Reported question",
+          "best_cosine": 0.522279,
+          "retrieval_ms": 96.05,
+          "embedding_calls": 1,
+          "embedding_tokens": 13,
+          "reranker_calls": 0,
+          "reranker_tokens": 0,
+          "fake_calls": 1,
+          "fake_input_tokens": 1092,
+          "fake_output_tokens": 74,
+          "outcome": "wrong_answer",
+          "verified_citations": 1,
+          "removed": 0,
+          "total_ms": 105.76,
+          "selected": 6,
+          "above_floor": true,
+          "fts_rank": null,
+          "vector_rank": null,
+          "fused_rank": null,
+          "quote_selected": false,
+          "candidate_sweep": {
+            "40": {
+              "selected": 6,
+              "above_floor": true,
+              "fts_rank": null,
+              "vector_rank": 35,
+              "fused_rank": 40,
+              "quote_selected": false,
+              "search_ms": 7.54
+            },
+            "all": {
+              "selected": 6,
+              "above_floor": true,
+              "fts_rank": null,
+              "vector_rank": 35,
+              "fused_rank": 40,
+              "quote_selected": false,
+              "search_ms": 12.96
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

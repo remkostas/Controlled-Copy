@@ -1,0 +1,3752 @@
+{
+  "onnxruntime": "1.32.0",
+  "encoder": {
+    "tokenizer.json": "6710678b12670bc442b99edc952c4d996ae309a7020c1fa0096dd245c2faf790",
+    "model_quantized.onnx": "0826f8c1ab9edf1801db86c61919d4d108e8bfc0b809ec823ad366882ff0b77d"
+  },
+  "ranker": null,
+  "floor": 0.52,
+  "candidates": 20,
+  "top_k": 6,
+  "generator": "fake",
+  "runs": [
+    {
+      "commit": "59baf4d90c096d2983a0b8dd405bc01cd6210e12",
+      "dirty": false,
+      "cases_sha256": "c414f1b422dcbf09",
+      "document": "transcripts/rail.md",
+      "split": "development",
+      "source_sha256": "51ed904f7e3f74d8ba8a53f21c1bee2f0b03df18c02628910d09edcaf48e23d0",
+      "variant": "baseline",
+      "index": {
+        "tokens": 2052,
+        "calls": 50,
+        "ms": 12828.78
+      },
+      "rows": [
+        {
+          "case_id": "L1-01A",
+          "kind": "answer",
+          "group": "Context across sections",
+          "best_cosine": 0.696468,
+          "retrieval_ms": 81.24,
+          "embedding_calls": 1,
+          "embedding_tokens": 13,
+          "reranker_calls": 0,
+          "reranker_tokens": 0,
+          "fake_calls": 1,
+          "fake_input_tokens": 311,
+          "fake_output_tokens": 58,
+          "outcome": "wrong_answer",
+          "verified_citations": 1,
+          "removed": 0,
+          "total_ms": 90.44,
+          "selected": 6,
+          "above_floor": true,
+          "fts_rank": null,
+          "vector_rank": 3,
+          "fused_rank": 4,
+          "quote_selected": true,
+          "candidate_sweep": {
+            "40": {
+              "selected": 6,
+              "above_floor": true,
+              "fts_rank": null,
+              "vector_rank": 3,
+              "fused_rank": 4,
+              "quote_selected": true,
+              "search_ms": 5.09
+            },
+            "all": {
+              "selected": 6,
+              "above_floor": true,
+              "fts_rank": null,
+              "vector_rank": 3,
+              "fused_rank": 4,
+              "quote_selected": true,
+              "search_ms": 2.53
+            }
+          }
+        },
+        {
+          "case_id": "L1-01R",
+          "kind": "refusal",
+          "group": "Unsupported contrast",
+          "best_cosine": 0.606972,
+          "retrieval_ms": 106.45,
+          "embedding_calls": 1,
+          "embedding_tokens": 16,
+          "reranker_calls": 0,
+          "reranker_tokens": 0,
+          "fake_calls": 1,
+          "fake_input_tokens": 306,
+          "fake_output_tokens": 58,
+          "outcome": "unsupported_answer",
+          "verified_citations": 1,
+          "removed": 0,
+          "total_ms": 111.04,
+          "selected": 6,
+          "above_floor": true,
+          "candidate_sweep": {
+            "40": {
+              "selected": 6,
+              "above_floor": true,
+              "search_ms": 2.95
+            },
+            "all": {
+              "selected": 6,
+              "above_floor": true,
+              "search_ms": 1.61
+            }
+          }
+        },
+        {
+          "case_id": "L1-02A",
+          "kind": "answer",
+          "group": "Context across sections",
+          "best_cosine": 0.647741,
+          "retrieval_ms": 135.88,
+          "embedding_calls": 1,
+          "embedding_tokens": 17,
+          "reranker_calls": 0,
+          "reranker_tokens": 0,
+          "fake_calls": 1,
+          "fake_input_tokens": 317,
+          "fake_output_tokens": 74,
+          "outcome": "wrong_answer",
+          "verified_citations": 1,
+          "removed": 0,
+          "total_ms": 140.87,
+          "selected": 6,
+          "above_floor": true,
+          "fts_rank": null,
+          "vector_rank": null,
+          "fused_rank": null,
+          "quote_selected": false,
+          "candidate_sweep": {
+            "40": {
+              "selected": 6,
+              "above_floor": true,
+              "fts_rank": null,
+              "vector_rank": 26,
+              "fused_rank": 28,
+              "quote_selected": false,
+              "search_ms": 2.37
+            },
+            "all": {
+              "selected": 6,
+              "above_floor": true,
+              "fts_rank": null,
+              "vector_rank": 26,
+              "fused_rank": 28,
+              "quote_selected": false,
+              "search_ms": 6.46
+            }
+          }
+        },
+        {
+          "case_id": "L1-02R",
+          "kind": "refusal",
+          "group": "Unsupported contrast",
+          "best_cosine": 0.600278,
+          "retrieval_ms": 174.16,
+          "embedding_calls": 1,
+          "embedding_tokens": 21,
+          "reranker_calls": 0,
+          "reranker_tokens": 0,
+          "fake_calls": 1,
+          "fake_input_tokens": 353,
+          "fake_output_tokens": 74,
+          "outcome": "unsupported_answer",
+          "verified_citations": 1,
+          "removed": 0,
+          "total_ms": 175.7,
+          "selected": 6,
+          "above_floor": true,
+          "candidate_sweep": {
+            "40": {
+              "selected": 6,
+              "above_floor": true,
+              "search_ms": 2.94
+            },
+            "all": {
+              "selected": 6,
+              "above_floor": true,
+              "search_ms": 2.18
+            }
+          }
+        },
+        {
+          "case_id": "L1-03A",
+          "kind": "answer",
+          "group": "Context across sections",
+          "best_cosine": 0.765883,
+          "retrieval_ms": 110.79,
+          "embedding_calls": 1,
+          "embedding_tokens": 18,
+          "reranker_calls": 0,
+          "reranker_tokens": 0,
+          "fake_calls": 1,
+          "fake_input_tokens": 332,
+          "fake_output_tokens": 69,
+          "outcome": "wrong_answer",
+          "verified_citations": 1,
+          "removed": 0,
+          "total_ms": 112.24,
+          "selected": 6,
+          "above_floor": true,
+          "fts_rank": null,
+          "vector_rank": 12,
+          "fused_rank": 12,
+          "quote_selected": false,
+          "candidate_sweep": {
+            "40": {
+              "selected": 6,
+              "above_floor": true,
+              "fts_rank": null,
+              "vector_rank": 12,
+              "fused_rank": 12,
+              "quote_selected": false,
+              "search_ms": 2.88
+            },
+            "all": {
+              "selected": 6,
+              "above_floor": true,
+              "fts_rank": null,
+              "vector_rank": 12,
+              "fused_rank": 12,
+              "quote_selected": false,
+              "search_ms": 2.67
+            }
+          }
+        },
+        {
+          "case_id": "L1-03R",
+          "kind": "refusal",
+          "group": "Unsupported contrast",
+          "best_cosine": 0.651621,
+          "retrieval_ms": 127.44,
+          "embedding_calls": 1,
+          "embedding_tokens": 19,
+          "reranker_calls": 0,
+          "reranker_tokens": 0,
+          "fake_calls": 1,
+          "fake_input_tokens": 369,
+          "fake_output_tokens": 69,
+          "outcome": "unsupported_answer",
+          "verified_citations": 1,
+          "removed": 0,
+          "total_ms": 134.93,
+          "selected": 6,
+          "above_floor": true,
+          "candidate_sweep": {
+            "40": {
+              "selected": 6,
+              "above_floor": true,
+              "search_ms": 18.99
+            },
+            "all": {
+              "selected": 6,
+              "above_floor": true,
+              "search_ms": 8.5
+            }
+          }
+        },
+        {
+          "case_id": "L1-04A",
+          "kind": "answer",
+          "group": "Context across sections",
+          "best_cosine": 0.668413,
+          "retrieval_ms": 152.9,
+          "embedding_calls": 1,
+          "embedding_tokens": 19,
+          "reranker_calls": 0,
+          "reranker_tokens": 0,
+          "fake_calls": 1,
+          "fake_input_tokens": 334,
+          "fake_output_tokens": 70,
+          "outcome": "wrong_answer",
+          "verified_citations": 1,
+          "removed": 0,
+          "total_ms": 154.55,
+          "selected": 6,
+          "above_floor": true,
+          "fts_rank": null,
+          "vector_rank": null,
+          "fused_rank": null,
+          "quote_selected": false,
+          "candidate_sweep": {
+            "40": {
+              "selected": 6,
+              "above_floor": true,
+              "fts_rank": null,
+              "vector_rank": 34,
+              "fused_rank": 34,
+              "quote_selected": false,
+              "search_ms": 9.44
+            },
+            "all": {
+              "selected": 6,
+              "above_floor": true,
+              "fts_rank": null,
+              "vector_rank": 34,
+              "fused_rank": 34,
+              "quote_selected": false,
+              "search_ms": 9.35
+            }
+          }
+        },
+        {
+          "case_id": "L1-04R",
+          "kind": "refusal",
+          "group": "Unsupported contrast",
+          "best_cosine": 0.647149,
+          "retrieval_ms": 208.74,
+          "embedding_calls": 1,
+          "embedding_tokens": 21,
+          "reranker_calls": 0,
+          "reranker_tokens": 0,
+          "fake_calls": 1,
+          "fake_input_tokens": 326,
+          "fake_output_tokens": 70,
+          "outcome": "unsupported_answer",
+          "verified_citations": 1,
+          "removed": 0,
+          "total_ms": 210.3,
+          "selected": 6,
+          "above_floor": true,
+          "candidate_sweep": {
+            "40": {
+              "selected": 6,
+              "above_floor": true,
+              "search_ms": 3.03
+            },
+            "all": {
+              "selected": 6,
+              "above_floor": true,
+              "search_ms": 2.56
+            }
+          }
+        },
+        {
+          "case_id": "L1-05A",
+          "kind": "answer",
+          "group": "Context across sections",
+          "best_cosine": 0.733527,
+          "retrieval_ms": 136.8,
+          "embedding_calls": 1,
+          "embedding_tokens": 18,
+          "reranker_calls": 0,
+          "reranker_tokens": 0,
+          "fake_calls": 1,
+          "fake_input_tokens": 347,
+          "fake_output_tokens": 59,
+          "outcome": "wrong_answer",
+          "verified_citations": 1,
+          "removed": 0,
+          "total_ms": 138.07,
+          "selected": 6,
+          "above_floor": true,
+          "fts_rank": null,
+          "vector_rank": null,
+          "fused_rank": null,
+          "quote_selected": false,
+          "candidate_sweep": {
+            "40": {
+              "selected": 6,
+              "above_floor": true,
+              "fts_rank": null,
+              "vector_rank": 31,
+              "fused_rank": 31,
+              "quote_selected": false,
+              "search_ms": 2.49
+            },
+            "all": {
+              "selected": 6,
+              "above_floor": true,
+              "fts_rank": null,
+              "vector_rank": 31,
+              "fused_rank": 31,
+              "quote_selected": false,
+              "search_ms": 1.8
+            }
+          }
+        },
+        {
+          "case_id": "L1-05R",
+          "kind": "refusal",
+          "group": "Unsupported contrast",
+          "best_cosine": 0.579845,
+          "retrieval_ms": 122.78,
+          "embedding_calls": 1,
+          "embedding_tokens": 18,
+          "reranker_calls": 0,
+          "reranker_tokens": 0,
+          "fake_calls": 1,
+          "fake_input_tokens": 339,
+          "fake_output_tokens": 59,
+          "outcome": "unsupported_answer",
+          "verified_citations": 1,
+          "removed": 0,
+          "total_ms": 124.76,
+          "selected": 6,
+          "above_floor": true,
+          "candidate_sweep": {
+            "40": {
+              "selected": 6,
+              "above_floor": true,
+              "search_ms": 2.92
+            },
+            "all": {
+              "selected": 6,
+              "above_floor": true,
+              "search_ms": 2.14
+            }
+          }
+        },
+        {
+          "case_id": "L1-06A",
+          "kind": "answer",
+          "group": "Context across sections",
+          "best_cosine": 0.703264,
+          "retrieval_ms": 133.72,
+          "embedding_calls": 1,
+          "embedding_tokens": 21,
+          "reranker_calls": 0,
+          "reranker_tokens": 0,
+          "fake_calls": 1,
+          "fake_input_tokens": 337,
+          "fake_output_tokens": 78,
+          "outcome": "wrong_answer",
+          "verified_citations": 1,
+          "removed": 0,
+          "total_ms": 135.71,
+          "selected": 6,
+          "above_floor": true,
+          "fts_rank": null,
+          "vector_rank": 4,
+          "fused_rank": 6,
+          "quote_selected": true,
+          "candidate_sweep": {
+            "40": {
+              "selected": 6,
+              "above_floor": true,
+              "fts_rank": null,
+              "vector_rank": 4,
+              "fused_rank": 8,
+              "quote_selected": false,
+              "search_ms": 9.75
+            },
+            "all": {
+              "selected": 6,
+              "above_floor": true,
+              "fts_rank": null,
+              "vector_rank": 4,
+              "fused_rank": 8,
+              "quote_selected": false,
+              "search_ms": 6.64
+            }
+          }
+        },
+        {
+          "case_id": "L1-06R",
+          "kind": "refusal",
+          "group": "Unsupported contrast",
+          "best_cosine": 0.742514,
+          "retrieval_ms": 220.94,
+          "embedding_calls": 1,
+          "embedding_tokens": 25,
+          "reranker_calls": 0,
+          "reranker_tokens": 0,
+          "fake_calls": 1,
+          "fake_input_tokens": 326,
+          "fake_output_tokens": 78,
+          "outcome": "unsupported_answer",
+          "verified_citations": 1,
+          "removed": 0,
+          "total_ms": 222.21,
+          "selected": 6,
+          "above_floor": true,
+          "candidate_sweep": {
+            "40": {
+              "selected": 6,
+              "above_floor": true,
+              "search_ms": 2.99
+            },
+            "all": {
+              "selected": 6,
+              "above_floor": true,
+              "search_ms": 3.26
+            }
+          }
+        },
+        {
+          "case_id": "L1-07A",
+          "kind": "answer",
+          "group": "Within-section control",
+          "best_cosine": 0.693616,
+          "retrieval_ms": 136.32,
+          "embedding_calls": 1,
+          "embedding_tokens": 16,
+          "reranker_calls": 0,
+          "reranker_tokens": 0,
+          "fake_calls": 1,
+          "fake_input_tokens": 350,
+          "fake_output_tokens": 64,
+          "outcome": "wrong_answer",
+          "verified_citations": 1,
+          "removed": 0,
+          "total_ms": 137.48,
+          "selected": 6,
+          "above_floor": true,
+          "fts_rank": 1,
+          "vector_rank": 1,
+          "fused_rank": 1,
+          "quote_selected": true,
+          "candidate_sweep": {
+            "40": {
+              "selected": 6,
+              "above_floor": true,
+              "fts_rank": 1,
+              "vector_rank": 1,
+              "fused_rank": 1,
+              "quote_selected": true,
+              "search_ms": 3.38
+            },
+            "all": {
+              "selected": 6,
+              "above_floor": true,
+              "fts_rank": 1,
+              "vector_rank": 1,
+              "fused_rank": 1,
+              "quote_selected": true,
+              "search_ms": 2.5
+            }
+          }
+        },
+        {
+          "case_id": "L1-07R",
+          "kind": "refusal",
+          "group": "Unsupported contrast",
+          "best_cosine": 0.591666,
+          "retrieval_ms": 153.43,
+          "embedding_calls": 1,
+          "embedding_tokens": 17,
+          "reranker_calls": 0,
+          "reranker_tokens": 0,
+          "fake_calls": 1,
+          "fake_input_tokens": 380,
+          "fake_output_tokens": 77,
+          "outcome": "unsupported_answer",
+          "verified_citations": 1,
+          "removed": 0,
+          "total_ms": 155.03,
+          "selected": 6,
+          "above_floor": true,
+          "candidate_sweep": {
+            "40": {
+              "selected": 6,
+              "above_floor": true,
+              "search_ms": 2.55
+            },
+            "all": {
+              "selected": 6,
+              "above_floor": true,
+              "search_ms": 2.52
+            }
+          }
+        },
+        {
+          "case_id": "L1-08A",
+          "kind": "answer",
+          "group": "Within-section control",
+          "best_cosine": 0.769619,
+          "retrieval_ms": 131.89,
+          "embedding_calls": 1,
+          "embedding_tokens": 14,
+          "reranker_calls": 0,
+          "reranker_tokens": 0,
+          "fake_calls": 1,
+          "fake_input_tokens": 331,
+          "fake_output_tokens": 56,
+          "outcome": "wrong_answer",
+          "verified_citations": 1,
+          "removed": 0,
+          "total_ms": 134.45,
+          "selected": 6,
+          "above_floor": true,
+          "fts_rank": 1,
+          "vector_rank": 1,
+          "fused_rank": 1,
+          "quote_selected": true,
+          "candidate_sweep": {
+            "40": {
+              "selected": 6,
+              "above_floor": true,
+              "fts_rank": 1,
+              "vector_rank": 1,
+              "fused_rank": 1,
+              "quote_selected": true,
+              "search_ms": 2.81
+            },
+            "all": {
+              "selected": 6,
+              "above_floor": true,
+              "fts_rank": 1,
+              "vector_rank": 1,
+              "fused_rank": 1,
+              "quote_selected": true,
+              "search_ms": 3.17
+            }
+          }
+        },
+        {
+          "case_id": "L1-08R",
+          "kind": "refusal",
+          "group": "Unsupported contrast",
+          "best_cosine": 0.674285,
+          "retrieval_ms": 180.12,
+          "embedding_calls": 1,
+          "embedding_tokens": 15,
+          "reranker_calls": 0,
+          "reranker_tokens": 0,
+          "fake_calls": 1,
+          "fake_input_tokens": 332,
+          "fake_output_tokens": 56,
+          "outcome": "unsupported_answer",
+          "verified_citations": 1,
+          "removed": 0,
+          "total_ms": 181.43,
+          "selected": 6,
+          "above_floor": true,
+          "candidate_sweep": {
+            "40": {
+              "selected": 6,
+              "above_floor": true,
+              "search_ms": 2.84
+            },
+            "all": {
+              "selected": 6,
+              "above_floor": true,
+              "search_ms": 2.46
+            }
+          }
+        }
+      ]
+    },
+    {
+      "commit": "59baf4d90c096d2983a0b8dd405bc01cd6210e12",
+      "dirty": false,
+      "cases_sha256": "0a41154ac7c63470",
+      "document": "transcripts/greenhouse.md",
+      "split": "development",
+      "source_sha256": "4f4cae6538ca129c96c7dec6239f61c3177a7e434d446046dae3e5919a55de07",
+      "variant": "baseline",
+      "index": {
+        "tokens": 2041,
+        "calls": 48,
+        "ms": 13598.91
+      },
+      "rows": [
+        {
+          "case_id": "L2-01A",
+          "kind": "answer",
+          "group": "Context across sections",
+          "best_cosine": 0.760522,
+          "retrieval_ms": 92.14,
+          "embedding_calls": 1,
+          "embedding_tokens": 15,
+          "reranker_calls": 0,
+          "reranker_tokens": 0,
+          "fake_calls": 1,
+          "fake_input_tokens": 288,
+          "fake_output_tokens": 53,
+          "outcome": "wrong_answer",
+          "verified_citations": 1,
+          "removed": 0,
+          "total_ms": 96.19,
+          "selected": 6,
+          "above_floor": true,
+          "fts_rank": null,
+          "vector_rank": 13,
+          "fused_rank": 13,
+          "quote_selected": false,
+          "candidate_sweep": {
+            "40": {
+              "selected": 6,
+              "above_floor": true,
+              "fts_rank": null,
+              "vector_rank": 13,
+              "fused_rank": 13,
+              "quote_selected": false,
+              "search_ms": 2.07
+            },
+            "all": {
+              "selected": 6,
+              "above_floor": true,
+              "fts_rank": null,
+              "vector_rank": 13,
+              "fused_rank": 13,
+              "quote_selected": false,
+              "search_ms": 1.81
+            }
+          }
+        },
+        {
+          "case_id": "L2-01R",
+          "kind": "refusal",
+          "group": "Unsupported contrast",
+          "best_cosine": 0.659068,
+          "retrieval_ms": 85.49,
+          "embedding_calls": 1,
+          "embedding_tokens": 15,
+          "reranker_calls": 0,
+          "reranker_tokens": 0,
+          "fake_calls": 1,
+          "fake_input_tokens": 302,
+          "fake_output_tokens": 53,
+          "outcome": "unsupported_answer",
+          "verified_citations": 1,
+          "removed": 0,
+          "total_ms": 98.49,
+          "selected": 6,
+          "above_floor": true,
+          "candidate_sweep": {
+            "40": {
+              "selected": 6,
+              "above_floor": true,
+              "search_ms": 1.94
+            },
+            "all": {
+              "selected": 6,
+              "above_floor": true,
+              "search_ms": 1.24
+            }
+          }
+        },
+        {
+          "case_id": "L2-02A",
+          "kind": "answer",
+          "group": "Context across sections",
+          "best_cosine": 0.732051,
+          "retrieval_ms": 149.87,
+          "embedding_calls": 1,
+          "embedding_tokens": 15,
+          "reranker_calls": 0,
+          "reranker_tokens": 0,
+          "fake_calls": 1,
+          "fake_input_tokens": 344,
+          "fake_output_tokens": 60,
+          "outcome": "wrong_answer",
+          "verified_citations": 1,
+          "removed": 0,
+          "total_ms": 151.05,
+          "selected": 6,
+          "above_floor": true,
+          "fts_rank": null,
+          "vector_rank": 10,
+          "fused_rank": 12,
+          "quote_selected": false,
+          "candidate_sweep": {
+            "40": {
+              "selected": 6,
+              "above_floor": true,
+              "fts_rank": null,
+              "vector_rank": 10,
+              "fused_rank": 12,
+              "quote_selected": false,
+              "search_ms": 1.58
+            },
+            "all": {
+              "selected": 6,
+              "above_floor": true,
+              "fts_rank": null,
+              "vector_rank": 10,
+              "fused_rank": 12,
+              "quote_selected": false,
+              "search_ms": 1.36
+            }
+          }
+        },
+        {
+          "case_id": "L2-02R",
+          "kind": "refusal",
+          "group": "Unsupported contrast",
+          "best_cosine": 0.611364,
+          "retrieval_ms": 89.69,
+          "embedding_calls": 1,
+          "embedding_tokens": 15,
+          "reranker_calls": 0,
+          "reranker_tokens": 0,
+          "fake_calls": 1,
+          "fake_input_tokens": 341,
+          "fake_output_tokens": 60,
+          "outcome": "unsupported_answer",
+          "verified_citations": 1,
+          "removed": 0,
+          "total_ms": 91.27,
+          "selected": 6,
+          "above_floor": true,
+          "candidate_sweep": {
+            "40": {
+              "selected": 6,
+              "above_floor": true,
+              "search_ms": 1.63
+            },
+            "all": {
+              "selected": 6,
+              "above_floor": true,
+              "search_ms": 5.6
+            }
+          }
+        },
+        {
+          "case_id": "L2-03A",
+          "kind": "answer",
+          "group": "Context across sections",
+          "best_cosine": 0.728262,
+          "retrieval_ms": 101.23,
+          "embedding_calls": 1,
+          "embedding_tokens": 13,
+          "reranker_calls": 0,
+          "reranker_tokens": 0,
+          "fake_calls": 1,
+          "fake_input_tokens": 321,
+          "fake_output_tokens": 50,
+          "outcome": "wrong_answer",
+          "verified_citations": 1,
+          "removed": 0,
+          "total_ms": 104.8,
+          "selected": 6,
+          "above_floor": true,
+          "fts_rank": null,
+          "vector_rank": 4,
+          "fused_rank": 6,
+          "quote_selected": true,
+          "candidate_sweep": {
+            "40": {
+              "selected": 6,
+              "above_floor": true,
+              "fts_rank": null,
+              "vector_rank": 4,
+              "fused_rank": 6,
+              "quote_selected": true,
+              "search_ms": 6.57
+            },
+            "all": {
+              "selected": 6,
+              "above_floor": true,
+              "fts_rank": null,
+              "vector_rank": 4,
+              "fused_rank": 6,
+              "quote_selected": true,
+              "search_ms": 1.99
+            }
+          }
+        },
+        {
+          "case_id": "L2-03R",
+          "kind": "refusal",
+          "group": "Unsupported contrast",
+          "best_cosine": 0.703193,
+          "retrieval_ms": 152.0,
+          "embedding_calls": 1,
+          "embedding_tokens": 13,
+          "reranker_calls": 0,
+          "reranker_tokens": 0,
+          "fake_calls": 1,
+          "fake_input_tokens": 321,
+          "fake_output_tokens": 50,
+          "outcome": "unsupported_answer",
+          "verified_citations": 1,
+          "removed": 0,
+          "total_ms": 157.21,
+          "selected": 6,
+          "above_floor": true,
+          "candidate_sweep": {
+            "40": {
+              "selected": 6,
+              "above_floor": true,
+              "search_ms": 1.79
+            },
+            "all": {
+              "selected": 6,
+              "above_floor": true,
+              "search_ms": 4.62
+            }
+          }
+        },
+        {
+          "case_id": "L2-04A",
+          "kind": "answer",
+          "group": "Context across sections",
+          "best_cosine": 0.621062,
+          "retrieval_ms": 78.16,
+          "embedding_calls": 1,
+          "embedding_tokens": 12,
+          "reranker_calls": 0,
+          "reranker_tokens": 0,
+          "fake_calls": 1,
+          "fake_input_tokens": 323,
+          "fake_output_tokens": 50,
+          "outcome": "wrong_answer",
+          "verified_citations": 1,
+          "removed": 0,
+          "total_ms": 79.52,
+          "selected": 6,
+          "above_floor": true,
+          "fts_rank": null,
+          "vector_rank": 3,
+          "fused_rank": 3,
+          "quote_selected": true,
+          "candidate_sweep": {
+            "40": {
+              "selected": 6,
+              "above_floor": true,
+              "fts_rank": null,
+              "vector_rank": 3,
+              "fused_rank": 3,
+              "quote_selected": true,
+              "search_ms": 1.54
+            },
+            "all": {
+              "selected": 6,
+              "above_floor": true,
+              "fts_rank": null,
+              "vector_rank": 3,
+              "fused_rank": 3,
+              "quote_selected": true,
+              "search_ms": 1.44
+            }
+          }
+        },
+        {
+          "case_id": "L2-04R",
+          "kind": "refusal",
+          "group": "Unsupported contrast",
+          "best_cosine": 0.535493,
+          "retrieval_ms": 64.69,
+          "embedding_calls": 1,
+          "embedding_tokens": 12,
+          "reranker_calls": 0,
+          "reranker_tokens": 0,
+          "fake_calls": 1,
+          "fake_input_tokens": 321,
+          "fake_output_tokens": 50,
+          "outcome": "unsupported_answer",
+          "verified_citations": 1,
+          "removed": 0,
+          "total_ms": 65.96,
+          "selected": 6,
+          "above_floor": true,
+          "candidate_sweep": {
+            "40": {
+              "selected": 6,
+              "above_floor": true,
+              "search_ms": 1.62
+            },
+            "all": {
+              "selected": 6,
+              "above_floor": true,
+              "search_ms": 1.51
+            }
+          }
+        },
+        {
+          "case_id": "L2-05A",
+          "kind": "answer",
+          "group": "Context across sections",
+          "best_cosine": 0.733847,
+          "retrieval_ms": 76.11,
+          "embedding_calls": 1,
+          "embedding_tokens": 15,
+          "reranker_calls": 0,
+          "reranker_tokens": 0,
+          "fake_calls": 1,
+          "fake_input_tokens": 383,
+          "fake_output_tokens": 61,
+          "outcome": "wrong_answer",
+          "verified_citations": 1,
+          "removed": 0,
+          "total_ms": 77.5,
+          "selected": 7,
+          "above_floor": true,
+          "fts_rank": null,
+          "vector_rank": 2,
+          "fused_rank": 9,
+          "quote_selected": true,
+          "candidate_sweep": {
+            "40": {
+              "selected": 7,
+              "above_floor": true,
+              "fts_rank": null,
+              "vector_rank": 2,
+              "fused_rank": 10,
+              "quote_selected": true,
+              "search_ms": 1.91
+            },
+            "all": {
+              "selected": 7,
+              "above_floor": true,
+              "fts_rank": null,
+              "vector_rank": 2,
+              "fused_rank": 10,
+              "quote_selected": true,
+              "search_ms": 1.6
+            }
+          }
+        },
+        {
+          "case_id": "L2-05R",
+          "kind": "refusal",
+          "group": "Unsupported contrast",
+          "best_cosine": 0.613226,
+          "retrieval_ms": 67.56,
+          "embedding_calls": 1,
+          "embedding_tokens": 13,
+          "reranker_calls": 0,
+          "reranker_tokens": 0,
+          "fake_calls": 1,
+          "fake_input_tokens": 386,
+          "fake_output_tokens": 61,
+          "outcome": "unsupported_answer",
+          "verified_citations": 1,
+          "removed": 0,
+          "total_ms": 69.02,
+          "selected": 7,
+          "above_floor": true,
+          "candidate_sweep": {
+            "40": {
+              "selected": 7,
+              "above_floor": true,
+              "search_ms": 1.74
+            },
+            "all": {
+              "selected": 7,
+              "above_floor": true,
+              "search_ms": 1.56
+            }
+          }
+        },
+        {
+          "case_id": "L2-06A",
+          "kind": "answer",
+          "group": "Context across sections",
+          "best_cosine": 0.672706,
+          "retrieval_ms": 80.21,
+          "embedding_calls": 1,
+          "embedding_tokens": 16,
+          "reranker_calls": 0,
+          "reranker_tokens": 0,
+          "fake_calls": 1,
+          "fake_input_tokens": 334,
+          "fake_output_tokens": 69,
+          "outcome": "wrong_answer",
+          "verified_citations": 1,
+          "removed": 0,
+          "total_ms": 81.49,
+          "selected": 6,
+          "above_floor": true,
+          "fts_rank": null,
+          "vector_rank": 2,
+          "fused_rank": 2,
+          "quote_selected": true,
+          "candidate_sweep": {
+            "40": {
+              "selected": 6,
+              "above_floor": true,
+              "fts_rank": null,
+              "vector_rank": 2,
+              "fused_rank": 2,
+              "quote_selected": true,
+              "search_ms": 1.76
+            },
+            "all": {
+              "selected": 6,
+              "above_floor": true,
+              "fts_rank": null,
+              "vector_rank": 2,
+              "fused_rank": 2,
+              "quote_selected": true,
+              "search_ms": 1.57
+            }
+          }
+        },
+        {
+          "case_id": "L2-06R",
+          "kind": "refusal",
+          "group": "Unsupported contrast",
+          "best_cosine": 0.650156,
+          "retrieval_ms": 90.05,
+          "embedding_calls": 1,
+          "embedding_tokens": 16,
+          "reranker_calls": 0,
+          "reranker_tokens": 0,
+          "fake_calls": 1,
+          "fake_input_tokens": 330,
+          "fake_output_tokens": 69,
+          "outcome": "unsupported_answer",
+          "verified_citations": 1,
+          "removed": 0,
+          "total_ms": 94.05,
+          "selected": 6,
+          "above_floor": true,
+          "candidate_sweep": {
+            "40": {
+              "selected": 6,
+              "above_floor": true,
+              "search_ms": 1.96
+            },
+            "all": {
+              "selected": 6,
+              "above_floor": true,
+              "search_ms": 1.85
+            }
+          }
+        },
+        {
+          "case_id": "L2-07A",
+          "kind": "answer",
+          "group": "Within-section control",
+          "best_cosine": 0.73793,
+          "retrieval_ms": 79.53,
+          "embedding_calls": 1,
+          "embedding_tokens": 13,
+          "reranker_calls": 0,
+          "reranker_tokens": 0,
+          "fake_calls": 1,
+          "fake_input_tokens": 341,
+          "fake_output_tokens": 54,
+          "outcome": "wrong_answer",
+          "verified_citations": 1,
+          "removed": 0,
+          "total_ms": 80.71,
+          "selected": 6,
+          "above_floor": true,
+          "fts_rank": 1,
+          "vector_rank": 1,
+          "fused_rank": 1,
+          "quote_selected": true,
+          "candidate_sweep": {
+            "40": {
+              "selected": 6,
+              "above_floor": true,
+              "fts_rank": 1,
+              "vector_rank": 1,
+              "fused_rank": 1,
+              "quote_selected": true,
+              "search_ms": 3.42
+            },
+            "all": {
+              "selected": 6,
+              "above_floor": true,
+              "fts_rank": 1,
+              "vector_rank": 1,
+              "fused_rank": 1,
+              "quote_selected": true,
+              "search_ms": 1.74
+            }
+          }
+        },
+        {
+          "case_id": "L2-07R",
+          "kind": "refusal",
+          "group": "Unsupported contrast",
+          "best_cosine": 0.688336,
+          "retrieval_ms": 83.63,
+          "embedding_calls": 1,
+          "embedding_tokens": 13,
+          "reranker_calls": 0,
+          "reranker_tokens": 0,
+          "fake_calls": 1,
+          "fake_input_tokens": 331,
+          "fake_output_tokens": 54,
+          "outcome": "unsupported_answer",
+          "verified_citations": 1,
+          "removed": 0,
+          "total_ms": 89.75,
+          "selected": 6,
+          "above_floor": true,
+          "candidate_sweep": {
+            "40": {
+              "selected": 6,
+              "above_floor": true,
+              "search_ms": 1.99
+            },
+            "all": {
+              "selected": 6,
+              "above_floor": true,
+              "search_ms": 1.49
+            }
+          }
+        },
+        {
+          "case_id": "L2-08A",
+          "kind": "answer",
+          "group": "Within-section control",
+          "best_cosine": 0.710692,
+          "retrieval_ms": 86.96,
+          "embedding_calls": 1,
+          "embedding_tokens": 17,
+          "reranker_calls": 0,
+          "reranker_tokens": 0,
+          "fake_calls": 1,
+          "fake_input_tokens": 352,
+          "fake_output_tokens": 50,
+          "outcome": "wrong_answer",
+          "verified_citations": 1,
+          "removed": 0,
+          "total_ms": 109.2,
+          "selected": 6,
+          "above_floor": true,
+          "fts_rank": 1,
+          "vector_rank": 1,
+          "fused_rank": 1,
+          "quote_selected": true,
+          "candidate_sweep": {
+            "40": {
+              "selected": 6,
+              "above_floor": true,
+              "fts_rank": 1,
+              "vector_rank": 1,
+              "fused_rank": 1,
+              "quote_selected": true,
+              "search_ms": 2.16
+            },
+            "all": {
+              "selected": 6,
+              "above_floor": true,
+              "fts_rank": 1,
+              "vector_rank": 1,
+              "fused_rank": 1,
+              "quote_selected": true,
+              "search_ms": 8.08
+            }
+          }
+        },
+        {
+          "case_id": "L2-08R",
+          "kind": "refusal",
+          "group": "Unsupported contrast",
+          "best_cosine": 0.598522,
+          "retrieval_ms": 383.66,
+          "embedding_calls": 1,
+          "embedding_tokens": 17,
+          "reranker_calls": 0,
+          "reranker_tokens": 0,
+          "fake_calls": 1,
+          "fake_input_tokens": 353,
+          "fake_output_tokens": 50,
+          "outcome": "unsupported_answer",
+          "verified_citations": 1,
+          "removed": 0,
+          "total_ms": 385.02,
+          "selected": 6,
+          "above_floor": true,
+          "candidate_sweep": {
+            "40": {
+              "selected": 6,
+              "above_floor": true,
+              "search_ms": 2.17
+            },
+            "all": {
+              "selected": 6,
+              "above_floor": true,
+              "search_ms": 2.22
+            }
+          }
+        }
+      ]
+    },
+    {
+      "commit": "59baf4d90c096d2983a0b8dd405bc01cd6210e12",
+      "dirty": false,
+      "cases_sha256": "c414f1b422dcbf09",
+      "document": "transcripts/rail.md",
+      "split": "development",
+      "source_sha256": "51ed904f7e3f74d8ba8a53f21c1bee2f0b03df18c02628910d09edcaf48e23d0",
+      "variant": "previous",
+      "index": {
+        "tokens": 3956,
+        "calls": 50,
+        "ms": 24845.6
+      },
+      "rows": [
+        {
+          "case_id": "L1-01A",
+          "kind": "answer",
+          "group": "Context across sections",
+          "best_cosine": 0.662352,
+          "retrieval_ms": 214.98,
+          "embedding_calls": 1,
+          "embedding_tokens": 13,
+          "reranker_calls": 0,
+          "reranker_tokens": 0,
+          "fake_calls": 1,
+          "fake_input_tokens": 315,
+          "fake_output_tokens": 58,
+          "outcome": "wrong_answer",
+          "verified_citations": 1,
+          "removed": 0,
+          "total_ms": 222.55,
+          "selected": 6,
+          "above_floor": true,
+          "fts_rank": null,
+          "vector_rank": 1,
+          "fused_rank": 3,
+          "quote_selected": true,
+          "candidate_sweep": {
+            "40": {
+              "selected": 6,
+              "above_floor": true,
+              "fts_rank": null,
+              "vector_rank": 1,
+              "fused_rank": 4,
+              "quote_selected": true,
+              "search_ms": 4.64
+            },
+            "all": {
+              "selected": 6,
+              "above_floor": true,
+              "fts_rank": null,
+              "vector_rank": 1,
+              "fused_rank": 4,
+              "quote_selected": true,
+              "search_ms": 6.64
+            }
+          }
+        },
+        {
+          "case_id": "L1-01R",
+          "kind": "refusal",
+          "group": "Unsupported contrast",
+          "best_cosine": 0.579723,
+          "retrieval_ms": 141.83,
+          "embedding_calls": 1,
+          "embedding_tokens": 16,
+          "reranker_calls": 0,
+          "reranker_tokens": 0,
+          "fake_calls": 1,
+          "fake_input_tokens": 313,
+          "fake_output_tokens": 58,
+          "outcome": "unsupported_answer",
+          "verified_citations": 1,
+          "removed": 0,
+          "total_ms": 142.97,
+          "selected": 6,
+          "above_floor": true,
+          "candidate_sweep": {
+            "40": {
+              "selected": 7,
+              "above_floor": true,
+              "search_ms": 3.0
+            },
+            "all": {
+              "selected": 7,
+              "above_floor": true,
+              "search_ms": 2.57
+            }
+          }
+        },
+        {
+          "case_id": "L1-02A",
+          "kind": "answer",
+          "group": "Context across sections",
+          "best_cosine": 0.612041,
+          "retrieval_ms": 123.55,
+          "embedding_calls": 1,
+          "embedding_tokens": 17,
+          "reranker_calls": 0,
+          "reranker_tokens": 0,
+          "fake_calls": 1,
+          "fake_input_tokens": 287,
+          "fake_output_tokens": 74,
+          "outcome": "wrong_answer",
+          "verified_citations": 1,
+          "removed": 0,
+          "total_ms": 124.81,
+          "selected": 6,
+          "above_floor": true,
+          "fts_rank": null,
+          "vector_rank": 12,
+          "fused_rank": 16,
+          "quote_selected": false,
+          "candidate_sweep": {
+            "40": {
+              "selected": 6,
+              "above_floor": true,
+              "fts_rank": null,
+              "vector_rank": 12,
+              "fused_rank": 16,
+              "quote_selected": false,
+              "search_ms": 3.05
+            },
+            "all": {
+              "selected": 7,
+              "above_floor": true,
+              "fts_rank": null,
+              "vector_rank": 12,
+              "fused_rank": 16,
+              "quote_selected": false,
+              "search_ms": 2.75
+            }
+          }
+        },
+        {
+          "case_id": "L1-02R",
+          "kind": "refusal",
+          "group": "Unsupported contrast",
+          "best_cosine": 0.577407,
+          "retrieval_ms": 155.84,
+          "embedding_calls": 1,
+          "embedding_tokens": 21,
+          "reranker_calls": 0,
+          "reranker_tokens": 0,
+          "fake_calls": 1,
+          "fake_input_tokens": 379,
+          "fake_output_tokens": 74,
+          "outcome": "unsupported_answer",
+          "verified_citations": 1,
+          "removed": 0,
+          "total_ms": 157.08,
+          "selected": 7,
+          "above_floor": true,
+          "candidate_sweep": {
+            "40": {
+              "selected": 7,
+              "above_floor": true,
+              "search_ms": 2.8
+            },
+            "all": {
+              "selected": 7,
+              "above_floor": true,
+              "search_ms": 3.44
+            }
+          }
+        },
+        {
+          "case_id": "L1-03A",
+          "kind": "answer",
+          "group": "Context across sections",
+          "best_cosine": 0.676256,
+          "retrieval_ms": 138.87,
+          "embedding_calls": 1,
+          "embedding_tokens": 18,
+          "reranker_calls": 0,
+          "reranker_tokens": 0,
+          "fake_calls": 1,
+          "fake_input_tokens": 350,
+          "fake_output_tokens": 69,
+          "outcome": "wrong_answer",
+          "verified_citations": 1,
+          "removed": 0,
+          "total_ms": 140.35,
+          "selected": 6,
+          "above_floor": true,
+          "fts_rank": null,
+          "vector_rank": 1,
+          "fused_rank": 4,
+          "quote_selected": true,
+          "candidate_sweep": {
+            "40": {
+              "selected": 6,
+              "above_floor": true,
+              "fts_rank": null,
+              "vector_rank": 1,
+              "fused_rank": 4,
+              "quote_selected": true,
+              "search_ms": 4.09
+            },
+            "all": {
+              "selected": 6,
+              "above_floor": true,
+              "fts_rank": null,
+              "vector_rank": 1,
+              "fused_rank": 4,
+              "quote_selected": true,
+              "search_ms": 3.07
+            }
+          }
+        },
+        {
+          "case_id": "L1-03R",
+          "kind": "refusal",
+          "group": "Unsupported contrast",
+          "best_cosine": 0.607313,
+          "retrieval_ms": 136.3,
+          "embedding_calls": 1,
+          "embedding_tokens": 19,
+          "reranker_calls": 0,
+          "reranker_tokens": 0,
+          "fake_calls": 1,
+          "fake_input_tokens": 358,
+          "fake_output_tokens": 69,
+          "outcome": "unsupported_answer",
+          "verified_citations": 1,
+          "removed": 0,
+          "total_ms": 137.65,
+          "selected": 6,
+          "above_floor": true,
+          "candidate_sweep": {
+            "40": {
+              "selected": 6,
+              "above_floor": true,
+              "search_ms": 3.07
+            },
+            "all": {
+              "selected": 6,
+              "above_floor": true,
+              "search_ms": 2.9
+            }
+          }
+        },
+        {
+          "case_id": "L1-04A",
+          "kind": "answer",
+          "group": "Context across sections",
+          "best_cosine": 0.675196,
+          "retrieval_ms": 124.45,
+          "embedding_calls": 1,
+          "embedding_tokens": 19,
+          "reranker_calls": 0,
+          "reranker_tokens": 0,
+          "fake_calls": 1,
+          "fake_input_tokens": 341,
+          "fake_output_tokens": 70,
+          "outcome": "wrong_answer",
+          "verified_citations": 1,
+          "removed": 0,
+          "total_ms": 125.66,
+          "selected": 6,
+          "above_floor": true,
+          "fts_rank": null,
+          "vector_rank": null,
+          "fused_rank": null,
+          "quote_selected": false,
+          "candidate_sweep": {
+            "40": {
+              "selected": 6,
+              "above_floor": true,
+              "fts_rank": null,
+              "vector_rank": 35,
+              "fused_rank": 35,
+              "quote_selected": false,
+              "search_ms": 2.71
+            },
+            "all": {
+              "selected": 6,
+              "above_floor": true,
+              "fts_rank": null,
+              "vector_rank": 35,
+              "fused_rank": 35,
+              "quote_selected": false,
+              "search_ms": 2.42
+            }
+          }
+        },
+        {
+          "case_id": "L1-04R",
+          "kind": "refusal",
+          "group": "Unsupported contrast",
+          "best_cosine": 0.648409,
+          "retrieval_ms": 134.05,
+          "embedding_calls": 1,
+          "embedding_tokens": 21,
+          "reranker_calls": 0,
+          "reranker_tokens": 0,
+          "fake_calls": 1,
+          "fake_input_tokens": 336,
+          "fake_output_tokens": 70,
+          "outcome": "unsupported_answer",
+          "verified_citations": 1,
+          "removed": 0,
+          "total_ms": 135.26,
+          "selected": 6,
+          "above_floor": true,
+          "candidate_sweep": {
+            "40": {
+              "selected": 7,
+              "above_floor": true,
+              "search_ms": 2.86
+            },
+            "all": {
+              "selected": 7,
+              "above_floor": true,
+              "search_ms": 2.66
+            }
+          }
+        },
+        {
+          "case_id": "L1-05A",
+          "kind": "answer",
+          "group": "Context across sections",
+          "best_cosine": 0.700375,
+          "retrieval_ms": 284.85,
+          "embedding_calls": 1,
+          "embedding_tokens": 18,
+          "reranker_calls": 0,
+          "reranker_tokens": 0,
+          "fake_calls": 1,
+          "fake_input_tokens": 337,
+          "fake_output_tokens": 59,
+          "outcome": "wrong_answer",
+          "verified_citations": 1,
+          "removed": 0,
+          "total_ms": 286.25,
+          "selected": 6,
+          "above_floor": true,
+          "fts_rank": null,
+          "vector_rank": 2,
+          "fused_rank": 5,
+          "quote_selected": true,
+          "candidate_sweep": {
+            "40": {
+              "selected": 7,
+              "above_floor": true,
+              "fts_rank": null,
+              "vector_rank": 2,
+              "fused_rank": 8,
+              "quote_selected": true,
+              "search_ms": 3.08
+            },
+            "all": {
+              "selected": 7,
+              "above_floor": true,
+              "fts_rank": null,
+              "vector_rank": 2,
+              "fused_rank": 8,
+              "quote_selected": true,
+              "search_ms": 2.96
+            }
+          }
+        },
+        {
+          "case_id": "L1-05R",
+          "kind": "refusal",
+          "group": "Unsupported contrast",
+          "best_cosine": 0.590788,
+          "retrieval_ms": 260.79,
+          "embedding_calls": 1,
+          "embedding_tokens": 18,
+          "reranker_calls": 0,
+          "reranker_tokens": 0,
+          "fake_calls": 1,
+          "fake_input_tokens": 338,
+          "fake_output_tokens": 59,
+          "outcome": "unsupported_answer",
+          "verified_citations": 1,
+          "removed": 0,
+          "total_ms": 262.01,
+          "selected": 6,
+          "above_floor": true,
+          "candidate_sweep": {
+            "40": {
+              "selected": 7,
+              "above_floor": true,
+              "search_ms": 2.72
+            },
+            "all": {
+              "selected": 7,
+              "above_floor": true,
+              "search_ms": 2.76
+            }
+          }
+        },
+        {
+          "case_id": "L1-06A",
+          "kind": "answer",
+          "group": "Context across sections",
+          "best_cosine": 0.637544,
+          "retrieval_ms": 216.1,
+          "embedding_calls": 1,
+          "embedding_tokens": 21,
+          "reranker_calls": 0,
+          "reranker_tokens": 0,
+          "fake_calls": 1,
+          "fake_input_tokens": 315,
+          "fake_output_tokens": 78,
+          "outcome": "wrong_answer",
+          "verified_citations": 1,
+          "removed": 0,
+          "total_ms": 217.59,
+          "selected": 6,
+          "above_floor": true,
+          "fts_rank": null,
+          "vector_rank": 7,
+          "fused_rank": 11,
+          "quote_selected": false,
+          "candidate_sweep": {
+            "40": {
+              "selected": 7,
+              "above_floor": true,
+              "fts_rank": null,
+              "vector_rank": 7,
+              "fused_rank": 11,
+              "quote_selected": false,
+              "search_ms": 3.35
+            },
+            "all": {
+              "selected": 7,
+              "above_floor": true,
+              "fts_rank": null,
+              "vector_rank": 7,
+              "fused_rank": 11,
+              "quote_selected": false,
+              "search_ms": 3.56
+            }
+          }
+        },
+        {
+          "case_id": "L1-06R",
+          "kind": "refusal",
+          "group": "Unsupported contrast",
+          "best_cosine": 0.669388,
+          "retrieval_ms": 229.09,
+          "embedding_calls": 1,
+          "embedding_tokens": 25,
+          "reranker_calls": 0,
+          "reranker_tokens": 0,
+          "fake_calls": 1,
+          "fake_input_tokens": 384,
+          "fake_output_tokens": 78,
+          "outcome": "unsupported_answer",
+          "verified_citations": 1,
+          "removed": 0,
+          "total_ms": 230.42,
+          "selected": 7,
+          "above_floor": true,
+          "candidate_sweep": {
+            "40": {
+              "selected": 7,
+              "above_floor": true,
+              "search_ms": 4.26
+            },
+            "all": {
+              "selected": 7,
+              "above_floor": true,
+              "search_ms": 3.55
+            }
+          }
+        },
+        {
+          "case_id": "L1-07A",
+          "kind": "answer",
+          "group": "Within-section control",
+          "best_cosine": 0.635175,
+          "retrieval_ms": 139.72,
+          "embedding_calls": 1,
+          "embedding_tokens": 16,
+          "reranker_calls": 0,
+          "reranker_tokens": 0,
+          "fake_calls": 1,
+          "fake_input_tokens": 334,
+          "fake_output_tokens": 64,
+          "outcome": "wrong_answer",
+          "verified_citations": 1,
+          "removed": 0,
+          "total_ms": 140.86,
+          "selected": 6,
+          "above_floor": true,
+          "fts_rank": 1,
+          "vector_rank": 2,
+          "fused_rank": 1,
+          "quote_selected": true,
+          "candidate_sweep": {
+            "40": {
+              "selected": 6,
+              "above_floor": true,
+              "fts_rank": 1,
+              "vector_rank": 2,
+              "fused_rank": 1,
+              "quote_selected": true,
+              "search_ms": 2.6
+            },
+            "all": {
+              "selected": 6,
+              "above_floor": true,
+              "fts_rank": 1,
+              "vector_rank": 2,
+              "fused_rank": 1,
+              "quote_selected": true,
+              "search_ms": 2.15
+            }
+          }
+        },
+        {
+          "case_id": "L1-07R",
+          "kind": "refusal",
+          "group": "Unsupported contrast",
+          "best_cosine": 0.562249,
+          "retrieval_ms": 152.98,
+          "embedding_calls": 1,
+          "embedding_tokens": 17,
+          "reranker_calls": 0,
+          "reranker_tokens": 0,
+          "fake_calls": 1,
+          "fake_input_tokens": 437,
+          "fake_output_tokens": 64,
+          "outcome": "unsupported_answer",
+          "verified_citations": 1,
+          "removed": 0,
+          "total_ms": 154.34,
+          "selected": 7,
+          "above_floor": true,
+          "candidate_sweep": {
+            "40": {
+              "selected": 7,
+              "above_floor": true,
+              "search_ms": 3.09
+            },
+            "all": {
+              "selected": 7,
+              "above_floor": true,
+              "search_ms": 2.48
+            }
+          }
+        },
+        {
+          "case_id": "L1-08A",
+          "kind": "answer",
+          "group": "Within-section control",
+          "best_cosine": 0.712856,
+          "retrieval_ms": 93.95,
+          "embedding_calls": 1,
+          "embedding_tokens": 14,
+          "reranker_calls": 0,
+          "reranker_tokens": 0,
+          "fake_calls": 1,
+          "fake_input_tokens": 371,
+          "fake_output_tokens": 56,
+          "outcome": "wrong_answer",
+          "verified_citations": 1,
+          "removed": 0,
+          "total_ms": 95.13,
+          "selected": 7,
+          "above_floor": true,
+          "fts_rank": 1,
+          "vector_rank": 2,
+          "fused_rank": 1,
+          "quote_selected": true,
+          "candidate_sweep": {
+            "40": {
+              "selected": 7,
+              "above_floor": true,
+              "fts_rank": 1,
+              "vector_rank": 2,
+              "fused_rank": 1,
+              "quote_selected": true,
+              "search_ms": 2.47
+            },
+            "all": {
+              "selected": 7,
+              "above_floor": true,
+              "fts_rank": 1,
+              "vector_rank": 2,
+              "fused_rank": 1,
+              "quote_selected": true,
+              "search_ms": 2.32
+            }
+          }
+        },
+        {
+          "case_id": "L1-08R",
+          "kind": "refusal",
+          "group": "Unsupported contrast",
+          "best_cosine": 0.646343,
+          "retrieval_ms": 173.38,
+          "embedding_calls": 1,
+          "embedding_tokens": 15,
+          "reranker_calls": 0,
+          "reranker_tokens": 0,
+          "fake_calls": 1,
+          "fake_input_tokens": 376,
+          "fake_output_tokens": 56,
+          "outcome": "unsupported_answer",
+          "verified_citations": 1,
+          "removed": 0,
+          "total_ms": 174.49,
+          "selected": 7,
+          "above_floor": true,
+          "candidate_sweep": {
+            "40": {
+              "selected": 7,
+              "above_floor": true,
+              "search_ms": 2.2
+            },
+            "all": {
+              "selected": 7,
+              "above_floor": true,
+              "search_ms": 2.0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "commit": "59baf4d90c096d2983a0b8dd405bc01cd6210e12",
+      "dirty": false,
+      "cases_sha256": "0a41154ac7c63470",
+      "document": "transcripts/greenhouse.md",
+      "split": "development",
+      "source_sha256": "4f4cae6538ca129c96c7dec6239f61c3177a7e434d446046dae3e5919a55de07",
+      "variant": "previous",
+      "index": {
+        "tokens": 3947,
+        "calls": 48,
+        "ms": 31771.0
+      },
+      "rows": [
+        {
+          "case_id": "L2-01A",
+          "kind": "answer",
+          "group": "Context across sections",
+          "best_cosine": 0.626236,
+          "retrieval_ms": 93.17,
+          "embedding_calls": 1,
+          "embedding_tokens": 15,
+          "reranker_calls": 0,
+          "reranker_tokens": 0,
+          "fake_calls": 1,
+          "fake_input_tokens": 317,
+          "fake_output_tokens": 53,
+          "outcome": "wrong_answer",
+          "verified_citations": 1,
+          "removed": 0,
+          "total_ms": 94.92,
+          "selected": 6,
+          "above_floor": true,
+          "fts_rank": null,
+          "vector_rank": 1,
+          "fused_rank": 2,
+          "quote_selected": true,
+          "candidate_sweep": {
+            "40": {
+              "selected": 6,
+              "above_floor": true,
+              "fts_rank": null,
+              "vector_rank": 1,
+              "fused_rank": 2,
+              "quote_selected": true,
+              "search_ms": 1.87
+            },
+            "all": {
+              "selected": 6,
+              "above_floor": true,
+              "fts_rank": null,
+              "vector_rank": 1,
+              "fused_rank": 2,
+              "quote_selected": true,
+              "search_ms": 1.71
+            }
+          }
+        },
+        {
+          "case_id": "L2-01R",
+          "kind": "refusal",
+          "group": "Unsupported contrast",
+          "best_cosine": 0.567367,
+          "retrieval_ms": 93.32,
+          "embedding_calls": 1,
+          "embedding_tokens": 15,
+          "reranker_calls": 0,
+          "reranker_tokens": 0,
+          "fake_calls": 1,
+          "fake_input_tokens": 321,
+          "fake_output_tokens": 53,
+          "outcome": "unsupported_answer",
+          "verified_citations": 1,
+          "removed": 0,
+          "total_ms": 94.54,
+          "selected": 6,
+          "above_floor": true,
+          "candidate_sweep": {
+            "40": {
+              "selected": 6,
+              "above_floor": true,
+              "search_ms": 1.91
+            },
+            "all": {
+              "selected": 6,
+              "above_floor": true,
+              "search_ms": 1.52
+            }
+          }
+        },
+        {
+          "case_id": "L2-02A",
+          "kind": "answer",
+          "group": "Context across sections",
+          "best_cosine": 0.693423,
+          "retrieval_ms": 96.13,
+          "embedding_calls": 1,
+          "embedding_tokens": 15,
+          "reranker_calls": 0,
+          "reranker_tokens": 0,
+          "fake_calls": 1,
+          "fake_input_tokens": 397,
+          "fake_output_tokens": 60,
+          "outcome": "wrong_answer",
+          "verified_citations": 1,
+          "removed": 0,
+          "total_ms": 97.39,
+          "selected": 7,
+          "above_floor": true,
+          "fts_rank": null,
+          "vector_rank": 9,
+          "fused_rank": 12,
+          "quote_selected": false,
+          "candidate_sweep": {
+            "40": {
+              "selected": 7,
+              "above_floor": true,
+              "fts_rank": null,
+              "vector_rank": 9,
+              "fused_rank": 12,
+              "quote_selected": false,
+              "search_ms": 2.7
+            },
+            "all": {
+              "selected": 7,
+              "above_floor": true,
+              "fts_rank": null,
+              "vector_rank": 9,
+              "fused_rank": 12,
+              "quote_selected": false,
+              "search_ms": 1.78
+            }
+          }
+        },
+        {
+          "case_id": "L2-02R",
+          "kind": "refusal",
+          "group": "Unsupported contrast",
+          "best_cosine": 0.600704,
+          "retrieval_ms": 127.77,
+          "embedding_calls": 1,
+          "embedding_tokens": 15,
+          "reranker_calls": 0,
+          "reranker_tokens": 0,
+          "fake_calls": 1,
+          "fake_input_tokens": 344,
+          "fake_output_tokens": 60,
+          "outcome": "unsupported_answer",
+          "verified_citations": 1,
+          "removed": 0,
+          "total_ms": 129.32,
+          "selected": 6,
+          "above_floor": true,
+          "candidate_sweep": {
+            "40": {
+              "selected": 6,
+              "above_floor": true,
+              "search_ms": 2.09
+            },
+            "all": {
+              "selected": 6,
+              "above_floor": true,
+              "search_ms": 2.21
+            }
+          }
+        },
+        {
+          "case_id": "L2-03A",
+          "kind": "answer",
+          "group": "Context across sections",
+          "best_cosine": 0.667701,
+          "retrieval_ms": 107.4,
+          "embedding_calls": 1,
+          "embedding_tokens": 13,
+          "reranker_calls": 0,
+          "reranker_tokens": 0,
+          "fake_calls": 1,
+          "fake_input_tokens": 339,
+          "fake_output_tokens": 50,
+          "outcome": "wrong_answer",
+          "verified_citations": 1,
+          "removed": 0,
+          "total_ms": 108.62,
+          "selected": 6,
+          "above_floor": true,
+          "fts_rank": null,
+          "vector_rank": 1,
+          "fused_rank": 3,
+          "quote_selected": true,
+          "candidate_sweep": {
+            "40": {
+              "selected": 6,
+              "above_floor": true,
+              "fts_rank": null,
+              "vector_rank": 1,
+              "fused_rank": 4,
+              "quote_selected": true,
+              "search_ms": 2.12
+            },
+            "all": {
+              "selected": 6,
+              "above_floor": true,
+              "fts_rank": null,
+              "vector_rank": 1,
+              "fused_rank": 4,
+              "quote_selected": true,
+              "search_ms": 1.78
+            }
+          }
+        },
+        {
+          "case_id": "L2-03R",
+          "kind": "refusal",
+          "group": "Unsupported contrast",
+          "best_cosine": 0.676143,
+          "retrieval_ms": 118.35,
+          "embedding_calls": 1,
+          "embedding_tokens": 13,
+          "reranker_calls": 0,
+          "reranker_tokens": 0,
+          "fake_calls": 1,
+          "fake_input_tokens": 339,
+          "fake_output_tokens": 50,
+          "outcome": "unsupported_answer",
+          "verified_citations": 1,
+          "removed": 0,
+          "total_ms": 121.09,
+          "selected": 6,
+          "above_floor": true,
+          "candidate_sweep": {
+            "40": {
+              "selected": 6,
+              "above_floor": true,
+              "search_ms": 3.85
+            },
+            "all": {
+              "selected": 6,
+              "above_floor": true,
+              "search_ms": 2.29
+            }
+          }
+        },
+        {
+          "case_id": "L2-04A",
+          "kind": "answer",
+          "group": "Context across sections",
+          "best_cosine": 0.56318,
+          "retrieval_ms": 85.08,
+          "embedding_calls": 1,
+          "embedding_tokens": 12,
+          "reranker_calls": 0,
+          "reranker_tokens": 0,
+          "fake_calls": 1,
+          "fake_input_tokens": 319,
+          "fake_output_tokens": 50,
+          "outcome": "wrong_answer",
+          "verified_citations": 1,
+          "removed": 0,
+          "total_ms": 86.39,
+          "selected": 6,
+          "above_floor": true,
+          "fts_rank": null,
+          "vector_rank": 5,
+          "fused_rank": 5,
+          "quote_selected": true,
+          "candidate_sweep": {
+            "40": {
+              "selected": 6,
+              "above_floor": true,
+              "fts_rank": null,
+              "vector_rank": 5,
+              "fused_rank": 5,
+              "quote_selected": true,
+              "search_ms": 1.99
+            },
+            "all": {
+              "selected": 6,
+              "above_floor": true,
+              "fts_rank": null,
+              "vector_rank": 5,
+              "fused_rank": 5,
+              "quote_selected": true,
+              "search_ms": 9.44
+            }
+          }
+        },
+        {
+          "case_id": "L2-04R",
+          "kind": "refusal",
+          "group": "Unsupported contrast",
+          "best_cosine": 0.49683,
+          "retrieval_ms": 143.68,
+          "embedding_calls": 1,
+          "embedding_tokens": 12,
+          "reranker_calls": 0,
+          "reranker_tokens": 0,
+          "fake_calls": 0,
+          "fake_input_tokens": 0,
+          "fake_output_tokens": 0,
+          "outcome": "floor_refusal",
+          "total_ms": 143.7,
+          "selected": 6,
+          "above_floor": false,
+          "candidate_sweep": {
+            "40": {
+              "selected": 6,
+              "above_floor": false,
+              "search_ms": 1.96
+            },
+            "all": {
+              "selected": 6,
+              "above_floor": false,
+              "search_ms": 1.94
+            }
+          }
+        },
+        {
+          "case_id": "L2-05A",
+          "kind": "answer",
+          "group": "Context across sections",
+          "best_cosine": 0.686794,
+          "retrieval_ms": 89.29,
+          "embedding_calls": 1,
+          "embedding_tokens": 15,
+          "reranker_calls": 0,
+          "reranker_tokens": 0,
+          "fake_calls": 1,
+          "fake_input_tokens": 436,
+          "fake_output_tokens": 61,
+          "outcome": "wrong_answer",
+          "verified_citations": 1,
+          "removed": 0,
+          "total_ms": 90.67,
+          "selected": 8,
+          "above_floor": true,
+          "fts_rank": null,
+          "vector_rank": 1,
+          "fused_rank": 7,
+          "quote_selected": true,
+          "candidate_sweep": {
+            "40": {
+              "selected": 8,
+              "above_floor": true,
+              "fts_rank": null,
+              "vector_rank": 1,
+              "fused_rank": 10,
+              "quote_selected": true,
+              "search_ms": 1.68
+            },
+            "all": {
+              "selected": 8,
+              "above_floor": true,
+              "fts_rank": null,
+              "vector_rank": 1,
+              "fused_rank": 10,
+              "quote_selected": true,
+              "search_ms": 2.85
+            }
+          }
+        },
+        {
+          "case_id": "L2-05R",
+          "kind": "refusal",
+          "group": "Unsupported contrast",
+          "best_cosine": 0.611134,
+          "retrieval_ms": 80.79,
+          "embedding_calls": 1,
+          "embedding_tokens": 13,
+          "reranker_calls": 0,
+          "reranker_tokens": 0,
+          "fake_calls": 1,
+          "fake_input_tokens": 389,
+          "fake_output_tokens": 61,
+          "outcome": "unsupported_answer",
+          "verified_citations": 1,
+          "removed": 0,
+          "total_ms": 82.4,
+          "selected": 7,
+          "above_floor": true,
+          "candidate_sweep": {
+            "40": {
+              "selected": 7,
+              "above_floor": true,
+              "search_ms": 2.12
+            },
+            "all": {
+              "selected": 7,
+              "above_floor": true,
+              "search_ms": 1.85
+            }
+          }
+        },
+        {
+          "case_id": "L2-06A",
+          "kind": "answer",
+          "group": "Context across sections",
+          "best_cosine": 0.637782,
+          "retrieval_ms": 166.97,
+          "embedding_calls": 1,
+          "embedding_tokens": 16,
+          "reranker_calls": 0,
+          "reranker_tokens": 0,
+          "fake_calls": 1,
+          "fake_input_tokens": 341,
+          "fake_output_tokens": 69,
+          "outcome": "wrong_answer",
+          "verified_citations": 1,
+          "removed": 0,
+          "total_ms": 169.31,
+          "selected": 6,
+          "above_floor": true,
+          "fts_rank": null,
+          "vector_rank": 4,
+          "fused_rank": 4,
+          "quote_selected": true,
+          "candidate_sweep": {
+            "40": {
+              "selected": 6,
+              "above_floor": true,
+              "fts_rank": null,
+              "vector_rank": 4,
+              "fused_rank": 4,
+              "quote_selected": true,
+              "search_ms": 2.52
+            },
+            "all": {
+              "selected": 6,
+              "above_floor": true,
+              "fts_rank": null,
+              "vector_rank": 4,
+              "fused_rank": 4,
+              "quote_selected": true,
+              "search_ms": 1.64
+            }
+          }
+        },
+        {
+          "case_id": "L2-06R",
+          "kind": "refusal",
+          "group": "Unsupported contrast",
+          "best_cosine": 0.616753,
+          "retrieval_ms": 137.46,
+          "embedding_calls": 1,
+          "embedding_tokens": 16,
+          "reranker_calls": 0,
+          "reranker_tokens": 0,
+          "fake_calls": 1,
+          "fake_input_tokens": 341,
+          "fake_output_tokens": 69,
+          "outcome": "unsupported_answer",
+          "verified_citations": 1,
+          "removed": 0,
+          "total_ms": 138.98,
+          "selected": 6,
+          "above_floor": true,
+          "candidate_sweep": {
+            "40": {
+              "selected": 6,
+              "above_floor": true,
+              "search_ms": 2.22
+            },
+            "all": {
+              "selected": 6,
+              "above_floor": true,
+              "search_ms": 2.17
+            }
+          }
+        },
+        {
+          "case_id": "L2-07A",
+          "kind": "answer",
+          "group": "Within-section control",
+          "best_cosine": 0.762767,
+          "retrieval_ms": 83.93,
+          "embedding_calls": 1,
+          "embedding_tokens": 13,
+          "reranker_calls": 0,
+          "reranker_tokens": 0,
+          "fake_calls": 1,
+          "fake_input_tokens": 338,
+          "fake_output_tokens": 54,
+          "outcome": "wrong_answer",
+          "verified_citations": 1,
+          "removed": 0,
+          "total_ms": 85.75,
+          "selected": 6,
+          "above_floor": true,
+          "fts_rank": 1,
+          "vector_rank": 2,
+          "fused_rank": 1,
+          "quote_selected": true,
+          "candidate_sweep": {
+            "40": {
+              "selected": 6,
+              "above_floor": true,
+              "fts_rank": 1,
+              "vector_rank": 2,
+              "fused_rank": 1,
+              "quote_selected": true,
+              "search_ms": 1.94
+            },
+            "all": {
+              "selected": 6,
+              "above_floor": true,
+              "fts_rank": 1,
+              "vector_rank": 2,
+              "fused_rank": 1,
+              "quote_selected": true,
+              "search_ms": 1.69
+            }
+          }
+        },
+        {
+          "case_id": "L2-07R",
+          "kind": "refusal",
+          "group": "Unsupported contrast",
+          "best_cosine": 0.715079,
+          "retrieval_ms": 80.45,
+          "embedding_calls": 1,
+          "embedding_tokens": 13,
+          "reranker_calls": 0,
+          "reranker_tokens": 0,
+          "fake_calls": 1,
+          "fake_input_tokens": 332,
+          "fake_output_tokens": 54,
+          "outcome": "unsupported_answer",
+          "verified_citations": 1,
+          "removed": 0,
+          "total_ms": 81.72,
+          "selected": 6,
+          "above_floor": true,
+          "candidate_sweep": {
+            "40": {
+              "selected": 6,
+              "above_floor": true,
+              "search_ms": 1.89
+            },
+            "all": {
+              "selected": 6,
+              "above_floor": true,
+              "search_ms": 1.5
+            }
+          }
+        },
+        {
+          "case_id": "L2-08A",
+          "kind": "answer",
+          "group": "Within-section control",
+          "best_cosine": 0.708749,
+          "retrieval_ms": 110.59,
+          "embedding_calls": 1,
+          "embedding_tokens": 17,
+          "reranker_calls": 0,
+          "reranker_tokens": 0,
+          "fake_calls": 1,
+          "fake_input_tokens": 341,
+          "fake_output_tokens": 50,
+          "outcome": "wrong_answer",
+          "verified_citations": 1,
+          "removed": 0,
+          "total_ms": 113.27,
+          "selected": 6,
+          "above_floor": true,
+          "fts_rank": 1,
+          "vector_rank": 2,
+          "fused_rank": 1,
+          "quote_selected": true,
+          "candidate_sweep": {
+            "40": {
+              "selected": 6,
+              "above_floor": true,
+              "fts_rank": 1,
+              "vector_rank": 2,
+              "fused_rank": 1,
+              "quote_selected": true,
+              "search_ms": 5.85
+            },
+            "all": {
+              "selected": 6,
+              "above_floor": true,
+              "fts_rank": 1,
+              "vector_rank": 2,
+              "fused_rank": 1,
+              "quote_selected": true,
+              "search_ms": 4.9
+            }
+          }
+        },
+        {
+          "case_id": "L2-08R",
+          "kind": "refusal",
+          "group": "Unsupported contrast",
+          "best_cosine": 0.619949,
+          "retrieval_ms": 162.0,
+          "embedding_calls": 1,
+          "embedding_tokens": 17,
+          "reranker_calls": 0,
+          "reranker_tokens": 0,
+          "fake_calls": 1,
+          "fake_input_tokens": 347,
+          "fake_output_tokens": 50,
+          "outcome": "unsupported_answer",
+          "verified_citations": 1,
+          "removed": 0,
+          "total_ms": 163.56,
+          "selected": 6,
+          "above_floor": true,
+          "candidate_sweep": {
+            "40": {
+              "selected": 6,
+              "above_floor": true,
+              "search_ms": 1.98
+            },
+            "all": {
+              "selected": 6,
+              "above_floor": true,
+              "search_ms": 1.82
+            }
+          }
+        }
+      ]
+    },
+    {
+      "commit": "59baf4d90c096d2983a0b8dd405bc01cd6210e12",
+      "dirty": false,
+      "cases_sha256": "c414f1b422dcbf09",
+      "document": "transcripts/rail.md",
+      "split": "development",
+      "source_sha256": "51ed904f7e3f74d8ba8a53f21c1bee2f0b03df18c02628910d09edcaf48e23d0",
+      "variant": "previous_two",
+      "index": {
+        "tokens": 5826,
+        "calls": 50,
+        "ms": 30769.18
+      },
+      "rows": [
+        {
+          "case_id": "L1-01A",
+          "kind": "answer",
+          "group": "Context across sections",
+          "best_cosine": 0.60079,
+          "retrieval_ms": 85.8,
+          "embedding_calls": 1,
+          "embedding_tokens": 13,
+          "reranker_calls": 0,
+          "reranker_tokens": 0,
+          "fake_calls": 1,
+          "fake_input_tokens": 306,
+          "fake_output_tokens": 58,
+          "outcome": "wrong_answer",
+          "verified_citations": 1,
+          "removed": 0,
+          "total_ms": 87.56,
+          "selected": 6,
+          "above_floor": true,
+          "fts_rank": null,
+          "vector_rank": 1,
+          "fused_rank": 3,
+          "quote_selected": true,
+          "candidate_sweep": {
+            "40": {
+              "selected": 6,
+              "above_floor": true,
+              "fts_rank": null,
+              "vector_rank": 1,
+              "fused_rank": 4,
+              "quote_selected": true,
+              "search_ms": 4.39
+            },
+            "all": {
+              "selected": 6,
+              "above_floor": true,
+              "fts_rank": null,
+              "vector_rank": 1,
+              "fused_rank": 4,
+              "quote_selected": true,
+              "search_ms": 3.2
+            }
+          }
+        },
+        {
+          "case_id": "L1-01R",
+          "kind": "refusal",
+          "group": "Unsupported contrast",
+          "best_cosine": 0.554457,
+          "retrieval_ms": 115.5,
+          "embedding_calls": 1,
+          "embedding_tokens": 16,
+          "reranker_calls": 0,
+          "reranker_tokens": 0,
+          "fake_calls": 1,
+          "fake_input_tokens": 323,
+          "fake_output_tokens": 58,
+          "outcome": "unsupported_answer",
+          "verified_citations": 1,
+          "removed": 0,
+          "total_ms": 117.03,
+          "selected": 6,
+          "above_floor": true,
+          "candidate_sweep": {
+            "40": {
+              "selected": 8,
+              "above_floor": true,
+              "search_ms": 6.03
+            },
+            "all": {
+              "selected": 8,
+              "above_floor": true,
+              "search_ms": 2.3
+            }
+          }
+        },
+        {
+          "case_id": "L1-02A",
+          "kind": "answer",
+          "group": "Context across sections",
+          "best_cosine": 0.592541,
+          "retrieval_ms": 104.88,
+          "embedding_calls": 1,
+          "embedding_tokens": 17,
+          "reranker_calls": 0,
+          "reranker_tokens": 0,
+          "fake_calls": 1,
+          "fake_input_tokens": 307,
+          "fake_output_tokens": 74,
+          "outcome": "wrong_answer",
+          "verified_citations": 1,
+          "removed": 0,
+          "total_ms": 106.98,
+          "selected": 6,
+          "above_floor": true,
+          "fts_rank": null,
+          "vector_rank": null,
+          "fused_rank": null,
+          "quote_selected": false,
+          "candidate_sweep": {
+            "40": {
+              "selected": 6,
+              "above_floor": true,
+              "fts_rank": null,
+              "vector_rank": null,
+              "fused_rank": null,
+              "quote_selected": false,
+              "search_ms": 5.39
+            },
+            "all": {
+              "selected": 8,
+              "above_floor": true,
+              "fts_rank": null,
+              "vector_rank": 45,
+              "fused_rank": 47,
+              "quote_selected": false,
+              "search_ms": 1.9
+            }
+          }
+        },
+        {
+          "case_id": "L1-02R",
+          "kind": "refusal",
+          "group": "Unsupported contrast",
+          "best_cosine": 0.589582,
+          "retrieval_ms": 148.55,
+          "embedding_calls": 1,
+          "embedding_tokens": 21,
+          "reranker_calls": 0,
+          "reranker_tokens": 0,
+          "fake_calls": 1,
+          "fake_input_tokens": 379,
+          "fake_output_tokens": 74,
+          "outcome": "unsupported_answer",
+          "verified_citations": 1,
+          "removed": 0,
+          "total_ms": 149.96,
+          "selected": 7,
+          "above_floor": true,
+          "candidate_sweep": {
+            "40": {
+              "selected": 7,
+              "above_floor": true,
+              "search_ms": 2.47
+            },
+            "all": {
+              "selected": 7,
+              "above_floor": true,
+              "search_ms": 2.35
+            }
+          }
+        },
+        {
+          "case_id": "L1-03A",
+          "kind": "answer",
+          "group": "Context across sections",
+          "best_cosine": 0.667705,
+          "retrieval_ms": 103.04,
+          "embedding_calls": 1,
+          "embedding_tokens": 18,
+          "reranker_calls": 0,
+          "reranker_tokens": 0,
+          "fake_calls": 1,
+          "fake_input_tokens": 332,
+          "fake_output_tokens": 69,
+          "outcome": "wrong_answer",
+          "verified_citations": 1,
+          "removed": 0,
+          "total_ms": 104.28,
+          "selected": 6,
+          "above_floor": true,
+          "fts_rank": null,
+          "vector_rank": 3,
+          "fused_rank": 5,
+          "quote_selected": true,
+          "candidate_sweep": {
+            "40": {
+              "selected": 6,
+              "above_floor": true,
+              "fts_rank": null,
+              "vector_rank": 3,
+              "fused_rank": 5,
+              "quote_selected": true,
+              "search_ms": 2.37
+            },
+            "all": {
+              "selected": 6,
+              "above_floor": true,
+              "fts_rank": null,
+              "vector_rank": 3,
+              "fused_rank": 5,
+              "quote_selected": true,
+              "search_ms": 2.06
+            }
+          }
+        },
+        {
+          "case_id": "L1-03R",
+          "kind": "refusal",
+          "group": "Unsupported contrast",
+          "best_cosine": 0.596722,
+          "retrieval_ms": 110.01,
+          "embedding_calls": 1,
+          "embedding_tokens": 19,
+          "reranker_calls": 0,
+          "reranker_tokens": 0,
+          "fake_calls": 1,
+          "fake_input_tokens": 337,
+          "fake_output_tokens": 69,
+          "outcome": "unsupported_answer",
+          "verified_citations": 1,
+          "removed": 0,
+          "total_ms": 111.09,
+          "selected": 6,
+          "above_floor": true,
+          "candidate_sweep": {
+            "40": {
+              "selected": 6,
+              "above_floor": true,
+              "search_ms": 2.26
+            },
+            "all": {
+              "selected": 6,
+              "above_floor": true,
+              "search_ms": 2.11
+            }
+          }
+        },
+        {
+          "case_id": "L1-04A",
+          "kind": "answer",
+          "group": "Context across sections",
+          "best_cosine": 0.668088,
+          "retrieval_ms": 124.97,
+          "embedding_calls": 1,
+          "embedding_tokens": 19,
+          "reranker_calls": 0,
+          "reranker_tokens": 0,
+          "fake_calls": 1,
+          "fake_input_tokens": 341,
+          "fake_output_tokens": 70,
+          "outcome": "wrong_answer",
+          "verified_citations": 1,
+          "removed": 0,
+          "total_ms": 126.26,
+          "selected": 6,
+          "above_floor": true,
+          "fts_rank": null,
+          "vector_rank": null,
+          "fused_rank": null,
+          "quote_selected": false,
+          "candidate_sweep": {
+            "40": {
+              "selected": 6,
+              "above_floor": true,
+              "fts_rank": null,
+              "vector_rank": 30,
+              "fused_rank": 31,
+              "quote_selected": false,
+              "search_ms": 2.99
+            },
+            "all": {
+              "selected": 6,
+              "above_floor": true,
+              "fts_rank": null,
+              "vector_rank": 30,
+              "fused_rank": 31,
+              "quote_selected": false,
+              "search_ms": 5.77
+            }
+          }
+        },
+        {
+          "case_id": "L1-04R",
+          "kind": "refusal",
+          "group": "Unsupported contrast",
+          "best_cosine": 0.644025,
+          "retrieval_ms": 166.91,
+          "embedding_calls": 1,
+          "embedding_tokens": 21,
+          "reranker_calls": 0,
+          "reranker_tokens": 0,
+          "fake_calls": 1,
+          "fake_input_tokens": 333,
+          "fake_output_tokens": 70,
+          "outcome": "unsupported_answer",
+          "verified_citations": 1,
+          "removed": 0,
+          "total_ms": 169.29,
+          "selected": 6,
+          "above_floor": true,
+          "candidate_sweep": {
+            "40": {
+              "selected": 7,
+              "above_floor": true,
+              "search_ms": 2.66
+            },
+            "all": {
+              "selected": 7,
+              "above_floor": true,
+              "search_ms": 2.0
+            }
+          }
+        },
+        {
+          "case_id": "L1-05A",
+          "kind": "answer",
+          "group": "Context across sections",
+          "best_cosine": 0.672961,
+          "retrieval_ms": 142.63,
+          "embedding_calls": 1,
+          "embedding_tokens": 18,
+          "reranker_calls": 0,
+          "reranker_tokens": 0,
+          "fake_calls": 1,
+          "fake_input_tokens": 349,
+          "fake_output_tokens": 59,
+          "outcome": "wrong_answer",
+          "verified_citations": 1,
+          "removed": 0,
+          "total_ms": 144.02,
+          "selected": 6,
+          "above_floor": true,
+          "fts_rank": null,
+          "vector_rank": 1,
+          "fused_rank": 6,
+          "quote_selected": true,
+          "candidate_sweep": {
+            "40": {
+              "selected": 7,
+              "above_floor": true,
+              "fts_rank": null,
+              "vector_rank": 1,
+              "fused_rank": 8,
+              "quote_selected": true,
+              "search_ms": 2.59
+            },
+            "all": {
+              "selected": 7,
+              "above_floor": true,
+              "fts_rank": null,
+              "vector_rank": 1,
+              "fused_rank": 8,
+              "quote_selected": true,
+              "search_ms": 2.82
+            }
+          }
+        },
+        {
+          "case_id": "L1-05R",
+          "kind": "refusal",
+          "group": "Unsupported contrast",
+          "best_cosine": 0.591878,
+          "retrieval_ms": 134.9,
+          "embedding_calls": 1,
+          "embedding_tokens": 18,
+          "reranker_calls": 0,
+          "reranker_tokens": 0,
+          "fake_calls": 1,
+          "fake_input_tokens": 404,
+          "fake_output_tokens": 59,
+          "outcome": "unsupported_answer",
+          "verified_citations": 1,
+          "removed": 0,
+          "total_ms": 136.25,
+          "selected": 7,
+          "above_floor": true,
+          "candidate_sweep": {
+            "40": {
+              "selected": 7,
+              "above_floor": true,
+              "search_ms": 2.48
+            },
+            "all": {
+              "selected": 7,
+              "above_floor": true,
+              "search_ms": 2.28
+            }
+          }
+        },
+        {
+          "case_id": "L1-06A",
+          "kind": "answer",
+          "group": "Context across sections",
+          "best_cosine": 0.595911,
+          "retrieval_ms": 168.21,
+          "embedding_calls": 1,
+          "embedding_tokens": 21,
+          "reranker_calls": 0,
+          "reranker_tokens": 0,
+          "fake_calls": 1,
+          "fake_input_tokens": 333,
+          "fake_output_tokens": 78,
+          "outcome": "wrong_answer",
+          "verified_citations": 1,
+          "removed": 0,
+          "total_ms": 171.01,
+          "selected": 6,
+          "above_floor": true,
+          "fts_rank": null,
+          "vector_rank": 10,
+          "fused_rank": 14,
+          "quote_selected": false,
+          "candidate_sweep": {
+            "40": {
+              "selected": 7,
+              "above_floor": true,
+              "fts_rank": null,
+              "vector_rank": 10,
+              "fused_rank": 14,
+              "quote_selected": false,
+              "search_ms": 2.32
+            },
+            "all": {
+              "selected": 7,
+              "above_floor": true,
+              "fts_rank": null,
+              "vector_rank": 10,
+              "fused_rank": 14,
+              "quote_selected": false,
+              "search_ms": 2.46
+            }
+          }
+        },
+        {
+          "case_id": "L1-06R",
+          "kind": "refusal",
+          "group": "Unsupported contrast",
+          "best_cosine": 0.625168,
+          "retrieval_ms": 208.42,
+          "embedding_calls": 1,
+          "embedding_tokens": 25,
+          "reranker_calls": 0,
+          "reranker_tokens": 0,
+          "fake_calls": 1,
+          "fake_input_tokens": 385,
+          "fake_output_tokens": 78,
+          "outcome": "unsupported_answer",
+          "verified_citations": 1,
+          "removed": 0,
+          "total_ms": 211.41,
+          "selected": 7,
+          "above_floor": true,
+          "candidate_sweep": {
+            "40": {
+              "selected": 7,
+              "above_floor": true,
+              "search_ms": 3.83
+            },
+            "all": {
+              "selected": 7,
+              "above_floor": true,
+              "search_ms": 2.33
+            }
+          }
+        },
+        {
+          "case_id": "L1-07A",
+          "kind": "answer",
+          "group": "Within-section control",
+          "best_cosine": 0.590865,
+          "retrieval_ms": 155.57,
+          "embedding_calls": 1,
+          "embedding_tokens": 16,
+          "reranker_calls": 0,
+          "reranker_tokens": 0,
+          "fake_calls": 1,
+          "fake_input_tokens": 354,
+          "fake_output_tokens": 64,
+          "outcome": "wrong_answer",
+          "verified_citations": 1,
+          "removed": 0,
+          "total_ms": 159.4,
+          "selected": 6,
+          "above_floor": true,
+          "fts_rank": 1,
+          "vector_rank": 2,
+          "fused_rank": 1,
+          "quote_selected": true,
+          "candidate_sweep": {
+            "40": {
+              "selected": 6,
+              "above_floor": true,
+              "fts_rank": 1,
+              "vector_rank": 2,
+              "fused_rank": 1,
+              "quote_selected": true,
+              "search_ms": 2.04
+            },
+            "all": {
+              "selected": 6,
+              "above_floor": true,
+              "fts_rank": 1,
+              "vector_rank": 2,
+              "fused_rank": 1,
+              "quote_selected": true,
+              "search_ms": 1.76
+            }
+          }
+        },
+        {
+          "case_id": "L1-07R",
+          "kind": "refusal",
+          "group": "Unsupported contrast",
+          "best_cosine": 0.595037,
+          "retrieval_ms": 165.8,
+          "embedding_calls": 1,
+          "embedding_tokens": 17,
+          "reranker_calls": 0,
+          "reranker_tokens": 0,
+          "fake_calls": 1,
+          "fake_input_tokens": 431,
+          "fake_output_tokens": 64,
+          "outcome": "unsupported_answer",
+          "verified_citations": 1,
+          "removed": 0,
+          "total_ms": 170.42,
+          "selected": 7,
+          "above_floor": true,
+          "candidate_sweep": {
+            "40": {
+              "selected": 7,
+              "above_floor": true,
+              "search_ms": 5.41
+            },
+            "all": {
+              "selected": 7,
+              "above_floor": true,
+              "search_ms": 2.21
+            }
+          }
+        },
+        {
+          "case_id": "L1-08A",
+          "kind": "answer",
+          "group": "Within-section control",
+          "best_cosine": 0.711235,
+          "retrieval_ms": 183.03,
+          "embedding_calls": 1,
+          "embedding_tokens": 14,
+          "reranker_calls": 0,
+          "reranker_tokens": 0,
+          "fake_calls": 1,
+          "fake_input_tokens": 391,
+          "fake_output_tokens": 56,
+          "outcome": "wrong_answer",
+          "verified_citations": 1,
+          "removed": 0,
+          "total_ms": 186.69,
+          "selected": 7,
+          "above_floor": true,
+          "fts_rank": 1,
+          "vector_rank": 2,
+          "fused_rank": 1,
+          "quote_selected": true,
+          "candidate_sweep": {
+            "40": {
+              "selected": 7,
+              "above_floor": true,
+              "fts_rank": 1,
+              "vector_rank": 2,
+              "fused_rank": 1,
+              "quote_selected": true,
+              "search_ms": 1.91
+            },
+            "all": {
+              "selected": 7,
+              "above_floor": true,
+              "fts_rank": 1,
+              "vector_rank": 2,
+              "fused_rank": 1,
+              "quote_selected": true,
+              "search_ms": 2.57
+            }
+          }
+        },
+        {
+          "case_id": "L1-08R",
+          "kind": "refusal",
+          "group": "Unsupported contrast",
+          "best_cosine": 0.639698,
+          "retrieval_ms": 133.98,
+          "embedding_calls": 1,
+          "embedding_tokens": 15,
+          "reranker_calls": 0,
+          "reranker_tokens": 0,
+          "fake_calls": 1,
+          "fake_input_tokens": 392,
+          "fake_output_tokens": 56,
+          "outcome": "unsupported_answer",
+          "verified_citations": 1,
+          "removed": 0,
+          "total_ms": 136.24,
+          "selected": 7,
+          "above_floor": true,
+          "candidate_sweep": {
+            "40": {
+              "selected": 7,
+              "above_floor": true,
+              "search_ms": 3.98
+            },
+            "all": {
+              "selected": 7,
+              "above_floor": true,
+              "search_ms": 8.79
+            }
+          }
+        }
+      ]
+    },
+    {
+      "commit": "59baf4d90c096d2983a0b8dd405bc01cd6210e12",
+      "dirty": false,
+      "cases_sha256": "0a41154ac7c63470",
+      "document": "transcripts/greenhouse.md",
+      "split": "development",
+      "source_sha256": "4f4cae6538ca129c96c7dec6239f61c3177a7e434d446046dae3e5919a55de07",
+      "variant": "previous_two",
+      "index": {
+        "tokens": 5810,
+        "calls": 48,
+        "ms": 33898.27
+      },
+      "rows": [
+        {
+          "case_id": "L2-01A",
+          "kind": "answer",
+          "group": "Context across sections",
+          "best_cosine": 0.582416,
+          "retrieval_ms": 143.36,
+          "embedding_calls": 1,
+          "embedding_tokens": 15,
+          "reranker_calls": 0,
+          "reranker_tokens": 0,
+          "fake_calls": 1,
+          "fake_input_tokens": 303,
+          "fake_output_tokens": 53,
+          "outcome": "wrong_answer",
+          "verified_citations": 1,
+          "removed": 0,
+          "total_ms": 146.84,
+          "selected": 6,
+          "above_floor": true,
+          "fts_rank": null,
+          "vector_rank": 2,
+          "fused_rank": 3,
+          "quote_selected": true,
+          "candidate_sweep": {
+            "40": {
+              "selected": 6,
+              "above_floor": true,
+              "fts_rank": null,
+              "vector_rank": 2,
+              "fused_rank": 3,
+              "quote_selected": true,
+              "search_ms": 2.19
+            },
+            "all": {
+              "selected": 6,
+              "above_floor": true,
+              "fts_rank": null,
+              "vector_rank": 2,
+              "fused_rank": 3,
+              "quote_selected": true,
+              "search_ms": 1.48
+            }
+          }
+        },
+        {
+          "case_id": "L2-01R",
+          "kind": "refusal",
+          "group": "Unsupported contrast",
+          "best_cosine": 0.51278,
+          "retrieval_ms": 113.02,
+          "embedding_calls": 1,
+          "embedding_tokens": 15,
+          "reranker_calls": 0,
+          "reranker_tokens": 0,
+          "fake_calls": 0,
+          "fake_input_tokens": 0,
+          "fake_output_tokens": 0,
+          "outcome": "floor_refusal",
+          "total_ms": 113.06,
+          "selected": 6,
+          "above_floor": false,
+          "candidate_sweep": {
+            "40": {
+              "selected": 6,
+              "above_floor": false,
+              "search_ms": 1.97
+            },
+            "all": {
+              "selected": 6,
+              "above_floor": false,
+              "search_ms": 1.32
+            }
+          }
+        },
+        {
+          "case_id": "L2-02A",
+          "kind": "answer",
+          "group": "Context across sections",
+          "best_cosine": 0.649595,
+          "retrieval_ms": 114.14,
+          "embedding_calls": 1,
+          "embedding_tokens": 15,
+          "reranker_calls": 0,
+          "reranker_tokens": 0,
+          "fake_calls": 1,
+          "fake_input_tokens": 349,
+          "fake_output_tokens": 60,
+          "outcome": "wrong_answer",
+          "verified_citations": 1,
+          "removed": 0,
+          "total_ms": 116.98,
+          "selected": 6,
+          "above_floor": true,
+          "fts_rank": null,
+          "vector_rank": null,
+          "fused_rank": null,
+          "quote_selected": false,
+          "candidate_sweep": {
+            "40": {
+              "selected": 7,
+              "above_floor": true,
+              "fts_rank": null,
+              "vector_rank": 22,
+              "fused_rank": 24,
+              "quote_selected": false,
+              "search_ms": 3.36
+            },
+            "all": {
+              "selected": 7,
+              "above_floor": true,
+              "fts_rank": null,
+              "vector_rank": 22,
+              "fused_rank": 24,
+              "quote_selected": false,
+              "search_ms": 2.55
+            }
+          }
+        },
+        {
+          "case_id": "L2-02R",
+          "kind": "refusal",
+          "group": "Unsupported contrast",
+          "best_cosine": 0.601762,
+          "retrieval_ms": 131.32,
+          "embedding_calls": 1,
+          "embedding_tokens": 15,
+          "reranker_calls": 0,
+          "reranker_tokens": 0,
+          "fake_calls": 1,
+          "fake_input_tokens": 348,
+          "fake_output_tokens": 60,
+          "outcome": "unsupported_answer",
+          "verified_citations": 1,
+          "removed": 0,
+          "total_ms": 133.47,
+          "selected": 6,
+          "above_floor": true,
+          "candidate_sweep": {
+            "40": {
+              "selected": 6,
+              "above_floor": true,
+              "search_ms": 2.76
+            },
+            "all": {
+              "selected": 6,
+              "above_floor": true,
+              "search_ms": 2.38
+            }
+          }
+        },
+        {
+          "case_id": "L2-03A",
+          "kind": "answer",
+          "group": "Context across sections",
+          "best_cosine": 0.601174,
+          "retrieval_ms": 119.04,
+          "embedding_calls": 1,
+          "embedding_tokens": 13,
+          "reranker_calls": 0,
+          "reranker_tokens": 0,
+          "fake_calls": 1,
+          "fake_input_tokens": 344,
+          "fake_output_tokens": 50,
+          "outcome": "wrong_answer",
+          "verified_citations": 1,
+          "removed": 0,
+          "total_ms": 127.28,
+          "selected": 6,
+          "above_floor": true,
+          "fts_rank": null,
+          "vector_rank": 2,
+          "fused_rank": 5,
+          "quote_selected": true,
+          "candidate_sweep": {
+            "40": {
+              "selected": 6,
+              "above_floor": true,
+              "fts_rank": null,
+              "vector_rank": 2,
+              "fused_rank": 5,
+              "quote_selected": true,
+              "search_ms": 13.61
+            },
+            "all": {
+              "selected": 6,
+              "above_floor": true,
+              "fts_rank": null,
+              "vector_rank": 2,
+              "fused_rank": 5,
+              "quote_selected": true,
+              "search_ms": 8.29
+            }
+          }
+        },
+        {
+          "case_id": "L2-03R",
+          "kind": "refusal",
+          "group": "Unsupported contrast",
+          "best_cosine": 0.599151,
+          "retrieval_ms": 102.52,
+          "embedding_calls": 1,
+          "embedding_tokens": 13,
+          "reranker_calls": 0,
+          "reranker_tokens": 0,
+          "fake_calls": 1,
+          "fake_input_tokens": 344,
+          "fake_output_tokens": 50,
+          "outcome": "unsupported_answer",
+          "verified_citations": 1,
+          "removed": 0,
+          "total_ms": 103.94,
+          "selected": 6,
+          "above_floor": true,
+          "candidate_sweep": {
+            "40": {
+              "selected": 6,
+              "above_floor": true,
+              "search_ms": 2.35
+            },
+            "all": {
+              "selected": 6,
+              "above_floor": true,
+              "search_ms": 2.07
+            }
+          }
+        },
+        {
+          "case_id": "L2-04A",
+          "kind": "answer",
+          "group": "Context across sections",
+          "best_cosine": 0.548327,
+          "retrieval_ms": 94.68,
+          "embedding_calls": 1,
+          "embedding_tokens": 12,
+          "reranker_calls": 0,
+          "reranker_tokens": 0,
+          "fake_calls": 1,
+          "fake_input_tokens": 329,
+          "fake_output_tokens": 50,
+          "outcome": "wrong_answer",
+          "verified_citations": 1,
+          "removed": 0,
+          "total_ms": 96.46,
+          "selected": 6,
+          "above_floor": true,
+          "fts_rank": null,
+          "vector_rank": 4,
+          "fused_rank": 4,
+          "quote_selected": true,
+          "candidate_sweep": {
+            "40": {
+              "selected": 6,
+              "above_floor": true,
+              "fts_rank": null,
+              "vector_rank": 4,
+              "fused_rank": 4,
+              "quote_selected": true,
+              "search_ms": 3.36
+            },
+            "all": {
+              "selected": 6,
+              "above_floor": true,
+              "fts_rank": null,
+              "vector_rank": 4,
+              "fused_rank": 4,
+              "quote_selected": true,
+              "search_ms": 2.89
+            }
+          }
+        },
+        {
+          "case_id": "L2-04R",
+          "kind": "refusal",
+          "group": "Unsupported contrast",
+          "best_cosine": 0.482585,
+          "retrieval_ms": 111.94,
+          "embedding_calls": 1,
+          "embedding_tokens": 12,
+          "reranker_calls": 0,
+          "reranker_tokens": 0,
+          "fake_calls": 0,
+          "fake_input_tokens": 0,
+          "fake_output_tokens": 0,
+          "outcome": "floor_refusal",
+          "total_ms": 111.97,
+          "selected": 6,
+          "above_floor": false,
+          "candidate_sweep": {
+            "40": {
+              "selected": 6,
+              "above_floor": false,
+              "search_ms": 2.45
+            },
+            "all": {
+              "selected": 6,
+              "above_floor": false,
+              "search_ms": 2.02
+            }
+          }
+        },
+        {
+          "case_id": "L2-05A",
+          "kind": "answer",
+          "group": "Context across sections",
+          "best_cosine": 0.640854,
+          "retrieval_ms": 144.19,
+          "embedding_calls": 1,
+          "embedding_tokens": 15,
+          "reranker_calls": 0,
+          "reranker_tokens": 0,
+          "fake_calls": 1,
+          "fake_input_tokens": 384,
+          "fake_output_tokens": 61,
+          "outcome": "wrong_answer",
+          "verified_citations": 1,
+          "removed": 0,
+          "total_ms": 147.37,
+          "selected": 7,
+          "above_floor": true,
+          "fts_rank": null,
+          "vector_rank": 1,
+          "fused_rank": 7,
+          "quote_selected": true,
+          "candidate_sweep": {
+            "40": {
+              "selected": 7,
+              "above_floor": true,
+              "fts_rank": null,
+              "vector_rank": 1,
+              "fused_rank": 10,
+              "quote_selected": true,
+              "search_ms": 5.35
+            },
+            "all": {
+              "selected": 7,
+              "above_floor": true,
+              "fts_rank": null,
+              "vector_rank": 1,
+              "fused_rank": 10,
+              "quote_selected": true,
+              "search_ms": 6.46
+            }
+          }
+        },
+        {
+          "case_id": "L2-05R",
+          "kind": "refusal",
+          "group": "Unsupported contrast",
+          "best_cosine": 0.570859,
+          "retrieval_ms": 148.04,
+          "embedding_calls": 1,
+          "embedding_tokens": 13,
+          "reranker_calls": 0,
+          "reranker_tokens": 0,
+          "fake_calls": 1,
+          "fake_input_tokens": 389,
+          "fake_output_tokens": 45,
+          "outcome": "unsupported_answer",
+          "verified_citations": 1,
+          "removed": 0,
+          "total_ms": 149.16,
+          "selected": 7,
+          "above_floor": true,
+          "candidate_sweep": {
+            "40": {
+              "selected": 7,
+              "above_floor": true,
+              "search_ms": 2.65
+            },
+            "all": {
+              "selected": 7,
+              "above_floor": true,
+              "search_ms": 2.36
+            }
+          }
+        },
+        {
+          "case_id": "L2-06A",
+          "kind": "answer",
+          "group": "Context across sections",
+          "best_cosine": 0.58586,
+          "retrieval_ms": 115.85,
+          "embedding_calls": 1,
+          "embedding_tokens": 16,
+          "reranker_calls": 0,
+          "reranker_tokens": 0,
+          "fake_calls": 1,
+          "fake_input_tokens": 343,
+          "fake_output_tokens": 69,
+          "outcome": "wrong_answer",
+          "verified_citations": 1,
+          "removed": 0,
+          "total_ms": 117.32,
+          "selected": 6,
+          "above_floor": true,
+          "fts_rank": null,
+          "vector_rank": 4,
+          "fused_rank": 4,
+          "quote_selected": true,
+          "candidate_sweep": {
+            "40": {
+              "selected": 6,
+              "above_floor": true,
+              "fts_rank": null,
+              "vector_rank": 4,
+              "fused_rank": 4,
+              "quote_selected": true,
+              "search_ms": 2.77
+            },
+            "all": {
+              "selected": 6,
+              "above_floor": true,
+              "fts_rank": null,
+              "vector_rank": 4,
+              "fused_rank": 4,
+              "quote_selected": true,
+              "search_ms": 2.04
+            }
+          }
+        },
+        {
+          "case_id": "L2-06R",
+          "kind": "refusal",
+          "group": "Unsupported contrast",
+          "best_cosine": 0.570726,
+          "retrieval_ms": 109.78,
+          "embedding_calls": 1,
+          "embedding_tokens": 16,
+          "reranker_calls": 0,
+          "reranker_tokens": 0,
+          "fake_calls": 1,
+          "fake_input_tokens": 343,
+          "fake_output_tokens": 69,
+          "outcome": "unsupported_answer",
+          "verified_citations": 1,
+          "removed": 0,
+          "total_ms": 111.12,
+          "selected": 6,
+          "above_floor": true,
+          "candidate_sweep": {
+            "40": {
+              "selected": 6,
+              "above_floor": true,
+              "search_ms": 3.16
+            },
+            "all": {
+              "selected": 6,
+              "above_floor": true,
+              "search_ms": 1.9
+            }
+          }
+        },
+        {
+          "case_id": "L2-07A",
+          "kind": "answer",
+          "group": "Within-section control",
+          "best_cosine": 0.728585,
+          "retrieval_ms": 114.77,
+          "embedding_calls": 1,
+          "embedding_tokens": 13,
+          "reranker_calls": 0,
+          "reranker_tokens": 0,
+          "fake_calls": 1,
+          "fake_input_tokens": 338,
+          "fake_output_tokens": 54,
+          "outcome": "wrong_answer",
+          "verified_citations": 1,
+          "removed": 0,
+          "total_ms": 116.69,
+          "selected": 6,
+          "above_floor": true,
+          "fts_rank": 1,
+          "vector_rank": 3,
+          "fused_rank": 1,
+          "quote_selected": true,
+          "candidate_sweep": {
+            "40": {
+              "selected": 6,
+              "above_floor": true,
+              "fts_rank": 1,
+              "vector_rank": 3,
+              "fused_rank": 1,
+              "quote_selected": true,
+              "search_ms": 4.96
+            },
+            "all": {
+              "selected": 7,
+              "above_floor": true,
+              "fts_rank": 1,
+              "vector_rank": 3,
+              "fused_rank": 1,
+              "quote_selected": true,
+              "search_ms": 4.06
+            }
+          }
+        },
+        {
+          "case_id": "L2-07R",
+          "kind": "refusal",
+          "group": "Unsupported contrast",
+          "best_cosine": 0.690016,
+          "retrieval_ms": 125.01,
+          "embedding_calls": 1,
+          "embedding_tokens": 13,
+          "reranker_calls": 0,
+          "reranker_tokens": 0,
+          "fake_calls": 1,
+          "fake_input_tokens": 331,
+          "fake_output_tokens": 54,
+          "outcome": "unsupported_answer",
+          "verified_citations": 1,
+          "removed": 0,
+          "total_ms": 127.56,
+          "selected": 6,
+          "above_floor": true,
+          "candidate_sweep": {
+            "40": {
+              "selected": 6,
+              "above_floor": true,
+              "search_ms": 2.38
+            },
+            "all": {
+              "selected": 6,
+              "above_floor": true,
+              "search_ms": 1.84
+            }
+          }
+        },
+        {
+          "case_id": "L2-08A",
+          "kind": "answer",
+          "group": "Within-section control",
+          "best_cosine": 0.697833,
+          "retrieval_ms": 135.16,
+          "embedding_calls": 1,
+          "embedding_tokens": 17,
+          "reranker_calls": 0,
+          "reranker_tokens": 0,
+          "fake_calls": 1,
+          "fake_input_tokens": 346,
+          "fake_output_tokens": 50,
+          "outcome": "wrong_answer",
+          "verified_citations": 1,
+          "removed": 0,
+          "total_ms": 136.95,
+          "selected": 6,
+          "above_floor": true,
+          "fts_rank": 1,
+          "vector_rank": 3,
+          "fused_rank": 1,
+          "quote_selected": true,
+          "candidate_sweep": {
+            "40": {
+              "selected": 6,
+              "above_floor": true,
+              "fts_rank": 1,
+              "vector_rank": 3,
+              "fused_rank": 1,
+              "quote_selected": true,
+              "search_ms": 2.07
+            },
+            "all": {
+              "selected": 6,
+              "above_floor": true,
+              "fts_rank": 1,
+              "vector_rank": 3,
+              "fused_rank": 1,
+              "quote_selected": true,
+              "search_ms": 1.72
+            }
+          }
+        },
+        {
+          "case_id": "L2-08R",
+          "kind": "refusal",
+          "group": "Unsupported contrast",
+          "best_cosine": 0.619276,
+          "retrieval_ms": 114.53,
+          "embedding_calls": 1,
+          "embedding_tokens": 17,
+          "reranker_calls": 0,
+          "reranker_tokens": 0,
+          "fake_calls": 1,
+          "fake_input_tokens": 347,
+          "fake_output_tokens": 50,
+          "outcome": "unsupported_answer",
+          "verified_citations": 1,
+          "removed": 0,
+          "total_ms": 116.28,
+          "selected": 6,
+          "above_floor": true,
+          "candidate_sweep": {
+            "40": {
+              "selected": 6,
+              "above_floor": true,
+              "search_ms": 1.8
+            },
+            "all": {
+              "selected": 6,
+              "above_floor": true,
+              "search_ms": 1.74
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
