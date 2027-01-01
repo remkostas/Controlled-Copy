@@ -1,0 +1,94 @@
+{
+  "onnxruntime": "1.32.0",
+  "encoder": {
+    "tokenizer.json": "6710678b12670bc442b99edc952c4d996ae309a7020c1fa0096dd245c2faf790",
+    "model_quantized.onnx": "0826f8c1ab9edf1801db86c61919d4d108e8bfc0b809ec823ad366882ff0b77d"
+  },
+  "ranker": null,
+  "floor": 0.52,
+  "candidates": 20,
+  "top_k": 6,
+  "generator": "fake",
+  "runs": [
+    {
+      "commit": "8fbeb1d96425bcb9a95d92bca8decb1b35886c3e",
+      "dirty": false,
+      "cases_sha256": "ae93bf7e9f9f20ed",
+      "document": "NASA technical transcript sections 365-389",
+      "split": "external",
+      "source_sha256": "1c2d7db2924c8ab0526fbc1eafa8a599904ac3f9c15be1214eeadda9b744c18d",
+      "variant": "baseline",
+      "index": {
+        "tokens": 10747,
+        "calls": 56,
+        "ms": 54942.21
+      },
+      "rows": [
+        {
+          "case_id": "replay",
+          "kind": "answer",
+          "group": "Reported question",
+          "selected": 6,
+          "best_cosine": 0.522279,
+          "above_floor": true,
+          "retrieval_ms": 78.18,
+          "embedding_calls": 1,
+          "embedding_tokens": 13,
+          "reranker_calls": 0,
+          "reranker_tokens": 0,
+          "fake_calls": 1,
+          "fake_input_tokens": 1092,
+          "fake_output_tokens": 74,
+          "outcome": "wrong_answer",
+          "verified_citations": 1,
+          "removed": 0,
+          "total_ms": 83.52,
+          "fts_rank": null,
+          "vector_rank": null,
+          "fused_rank": null,
+          "quote_selected": false
+        }
+      ]
+    },
+    {
+      "commit": "8fbeb1d96425bcb9a95d92bca8decb1b35886c3e",
+      "dirty": false,
+      "cases_sha256": "ae93bf7e9f9f20ed",
+      "document": "NASA technical transcript sections 365-389",
+      "split": "external",
+      "source_sha256": "1c2d7db2924c8ab0526fbc1eafa8a599904ac3f9c15be1214eeadda9b744c18d",
+      "variant": "previous",
+      "index": {
+        "tokens": 21366,
+        "calls": 56,
+        "ms": 112372.05
+      },
+      "rows": [
+        {
+          "case_id": "replay",
+          "kind": "answer",
+          "group": "Reported question",
+          "selected": 7,
+          "best_cosine": 0.540695,
+          "above_floor": true,
+          "retrieval_ms": 108.31,
+          "embedding_calls": 1,
+          "embedding_tokens": 13,
+          "reranker_calls": 0,
+          "reranker_tokens": 0,
+          "fake_calls": 1,
+          "fake_input_tokens": 1435,
+          "fake_output_tokens": 74,
+          "outcome": "wrong_answer",
+          "verified_citations": 1,
+          "removed": 0,
+          "total_ms": 117.87,
+          "fts_rank": null,
+          "vector_rank": null,
+          "fused_rank": null,
+          "quote_selected": false
+        }
+      ]
+    }
+  ]
+}
