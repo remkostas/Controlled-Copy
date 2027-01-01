@@ -13,3 +13,30 @@ Each A case has an R contrast asking for an unstated fact. In pairs 01 and 02 th
 - After generation, use the generic statement keywords and verified citation checks. Check the original source slice at each citation offset and confirm the viewer highlights it. Report correct answers, refusals by kind, answers on unsupported questions and errors separately.
 - Record provider calls by operation, token usage and elapsed time per case. Report unavailable values as unknown. Keep misses in the result file. Break out cross-section and control results by source and split.
 - Compare generic and governed evaluations before proposing a default change. Get cost approval before any paid runs.
+
+## Local runner
+
+Run from the repository root in an isolated development environment. In addition to requirements-dev.txt, install onnxruntime==1.32.0 and tokenizers==0.22.2. The runner has no download step. In each model directory put tokenizer.json and onnx/model_quantized.onnx (as model_quantized.onnx) from the indicated Hugging Face revision:
+
+- Encoder: Xenova/bge-m3 at 4de13258303883538bd53b696b452bf8099f0858.
+- Reranker: Xenova/ms-marco-MiniLM-L-6-v2 at a09144355adeed5f58c8ed011d209bf8ee5a1fec.
+
+```sh
+PYTHONPATH=src python eval/run_transcripts.py /path/to/encoder --ranker /path/to/ranker \
+  --variants baseline previous pairs speakers rerank > development.json
+PYTHONPATH=src python eval/run_transcripts.py /path/to/encoder --holdout \
+  --variants baseline previous > holdout.json
+```
+
+The development comparison selected **previous** before the first holdout run. Compare only that variant to baseline on the reserved source. For an independent page replay use --external FILE instead of --holdout. Give it a JSON manifest with document (label), split, cases and pages (ordered array of extracted page strings). The runner joins them using the PDF ingestion functions. Do not commit external source material.
+
+The baseline uses the first BGE-M3 token vector per passage and question, CPU inference, SQLite FTS5, D-009 fusion and the D-034 floor. The other variants are isolated experiments:
+
+- previous: embed the preceding section followed by the current one. The first is unchanged.
+- pairs: embed non-overlapping pairs and assign the same vector to both originals.
+- speakers: expand turn labels for simple role declarations in the opening section. This is a limited pattern check, not general speaker identification.
+- rerank: score each fused candidate with MiniLM and keep as many as the original shortlist, without reserved slots. The floor is still the baseline gate. Fused ranks are before reranking.
+
+No variant rewrites stored text, FTS input or citation offsets. A null rank means outside that candidate list. Selection is measured independently of passing the floor. All timings are elapsed milliseconds, including local inference but excluding model loading. Indexing and question costs are separate. Each local forward pass counts as a call. Token counts for embeddings and reranking include special tokens. The fake provider estimates tokens from characters.
+
+This probes one search and one optional generation, not conversation rewriting or retries. The fake provider quotes the first sentence of the first passage. Its outcomes test scoring and verification, not real model quality. A correct fake answer needs statement keywords and an original verified span containing the target (edge punctuation ignored as in the verifier). The runner checks source slices, not browser rendering. Keep real generation, browser checks and regression evaluations separate.
