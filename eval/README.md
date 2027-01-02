@@ -12,6 +12,65 @@ Every check is mechanical, no model judging a model: answer or refusal as expect
 
 The [transcript fixtures](transcripts/README.md) for #93 are separate from these runs. See the [local retrieval comparison](results/2027-01-01-transcripts-comparison.md), [long-source follow-up](results/2027-01-01-long-transcripts-comparison.md), [context, parent and query comparison](results/2027-01-01-context-comparison.md) and [page boundary comparison](results/2027-01-01-pages-comparison.md).
 
+## Local pilot for #93
+
+Run from the repository root with Python 3.13 and a clean checkout. Use a
+separate virtual environment. On macOS or Linux:
+
+```sh
+python3.13 -m venv .venv
+.venv/bin/python -m pip install --require-hashes -r requirements-dev.txt
+.venv/bin/python -m pip install onnxruntime==1.32.0 tokenizers==0.22.2
+PYTHONPATH=src .venv/bin/python eval/run_pilot.py --suite apollo
+```
+
+This rehearsal downloads public NIST and NASA inputs plus the two pinned
+ranking models into eval/.cache and verifies their hashes. It uses fake
+embedding and answer calls, not OpenRouter. A miss in this mode is not a
+quality result. Omit --suite to exercise everything without a key.
+
+For the paid comparison, create a dedicated [OpenRouter key](https://openrouter.ai/settings/keys)
+with at most **$1 total credit limit, no reset**. Do not use it elsewhere.
+The script prompts in your terminal, not in chat. It does not use a key from
+.env. Run the following once. This sends public and synthetic evaluation
+material, including the demo workspace, to OpenRouter.
+
+```sh
+PYTHONPATH=src .venv/bin/python eval/run_pilot.py --live
+```
+
+The pilot checks the key limit and remaining credit before inference. It pins
+GPT-6 Luna (including retries) and BGE-M3. Per-million price caps in USD are
+0.10 prompt, 0.50 completion and 0.01 embedding. A shared ledger reserves each
+request before sending, including retries, and keeps the reservation if cost
+is unknown. It stops rather than raising the cap. The booked total may exceed
+actual charges. Check OpenRouter for the final bill. On errors, check partial
+results before restarting: a new run does not resume a previous one.
+
+Each suite runs original search, previous-plus-current MiniLM and the same
+scorer with equal-size ColBERT fusion. Retrieval stays inside the app's selected
+source sets, including separate governance searches. Keep the original floor,
+protected hits and passage count. Only the search inputs are truncated for
+local model limits. No production code is changed. The generic Briefing has
+no retrieval step and is a repeated control. These are individual runs, not
+statistically independent samples or proof of answer quality.
+
+The suites are ferry, loom, apollo, generic, governed and governed_holdout.
+Restrict a run with repeated --suite flags. Each question starts fresh. For
+ferry, loom and Apollo we supply page strings at PDF extraction, not a real
+PDF file. Apollo reuses the 56-passage NASA HTML reconstruction, not the
+reported PDF. Its fourth run (oracle) supplies only the known original passage
+and bypasses the floor to isolate answer generation. Never pool that control
+with retrieval scores. The regular transcript answer checks require keywords
+in the statement and the anchor in a verified quote, ignoring its final period.
+A correct paraphrase with a shorter quote can fail this strict test.
+
+The printed eval/runs/pilot-... directory contains run.json (provenance),
+cases.jsonl (one outcome per case and arm, including search checks and elapsed
+seconds with ingestion) and summary.json (completion, costs and pass counts).
+Share those three files for review, not the model cache, local settings or
+terminal history. The directory is ignored by Git.
+
 ## Newest results
 
 2026-12-23, GPT-6 Luna with the default settings:
